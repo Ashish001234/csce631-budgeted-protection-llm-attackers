@@ -1,0 +1,18 @@
+{
+  "snapshot": {
+    "created_at": "2026-11-21T22:03:45.890495+00:00",
+    "policies_sha256": "a9249dd1ac1c0be9a7dadbd58a046f41649fb5457fd8346308fc8c7d3042fa99",
+    "manifest_sha256": "88fb5719ef9f9e490ab08831e367f2a492e1c944130b230ffcbe3039540f9399",
+    "checks_sha256": "ea54da69255fd8e2274e4ff260122bd5698547031ca88e16b1b801e08e902f6d",
+    "amendment_sha256": "5dbde4ac5ad64a4ece13601195d8cd77eecfd50c2baf0d049ef3b773bd5f3eef",
+    "source_sha256": {
+      "prepare_margin.py": "fea159405c61f07cfddbd3ed4ced024b6551c96eacf300707b550ae5b387cca0",
+      "margin_client.py": "74a297bbecf915b8fc90bc586e69dd407be549b460b48a93793338128c312a1e",
+      "security_game.py": "c95ebc3e0802d2820162d6c0225bf16933e81f18b3df8f1a3effe51abe16584a",
+      "collection_client.py": "155e26b41f7e6e13b28841550ddf4e2fe69929df6e5575a8f6aa29828875e05a",
+      "calibration_client.py": "0c462812fec2232ced7099fe6b3c2477a1287062615349e031f652c7118a6f3e"
+    },
+    "scope": "Frozen follow-up policies and requests; no follow-up API calls yet."
+  },
+  "sha256": "16a3f34edf670912a468c9f6fb733cdd01cfc5412d7718cf4ea5e5a798f515f6"
+}

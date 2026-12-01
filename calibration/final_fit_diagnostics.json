@@ -1,0 +1,28 @@
+{
+  "scope": "Complete calibration only; no held-out evidence",
+  "models": {
+    "protected.Claude Sonnet 4.5": {
+      "completed": 300,
+      "valid": 299,
+      "invalid": 1,
+      "lambda": 50.0,
+      "negative_log_likelihood": 52.92167680687359,
+      "nll_derivative_at_fitted_lambda": -0.7049080498055682,
+      "best_response_choices": 297,
+      "mean_attacker_payoff_gap": 0.0005071643533783445,
+      "upper_boundary": true
+    },
+    "protected.gpt-5-mini": {
+      "completed": 300,
+      "valid": 300,
+      "invalid": 0,
+      "lambda": 50.0,
+      "negative_log_likelihood": 45.359853376396764,
+      "nll_derivative_at_fitted_lambda": -0.8581153272950565,
+      "best_response_choices": 300,
+      "mean_attacker_payoff_gap": 0.0,
+      "upper_boundary": true
+    }
+  },
+  "all_checks_passed": true
+}

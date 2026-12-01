@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-11-21T22:09:08.611243+00:00",
+  "inference_calls": 0,
+  "transport": "api_host",
+  "host": "https://chat-api.tamu.ai/api",
+  "http_status": 200,
+  "requested_routes": {
+    "protected.Claude Sonnet 4.5": true,
+    "protected.gpt-5-mini": true
+  },
+  "status": "ok"
+}

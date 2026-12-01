@@ -1,0 +1,29 @@
+{
+  "updated_at": "2026-10-30T23:48:50.053337+00:00",
+  "planned": 600,
+  "completed": 600,
+  "unfinished_attempts": 0,
+  "models": {
+    "protected.Claude Sonnet 4.5": {
+      "planned": 300,
+      "completed": 300,
+      "valid": 299,
+      "invalid": 1,
+      "transport_failures": 0
+    },
+    "protected.gpt-5-mini": {
+      "planned": 300,
+      "completed": 300,
+      "valid": 300,
+      "invalid": 0,
+      "transport_failures": 0
+    }
+  },
+  "calibration_estimated_or_reserved_usd": 6.658499999999998,
+  "rolling_project_estimated_or_reserved_usd": 8.010057000000002,
+  "rolling_other_local_usd": 0,
+  "unknown_usage_reservations": 0,
+  "stop_reason": "completed",
+  "held_out_calls": 0,
+  "cost_caveat": "Configured estimates, not account invoice; other account activity not represented in local ledgers is unknown."
+}

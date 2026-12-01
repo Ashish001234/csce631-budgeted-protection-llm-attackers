@@ -1,0 +1,13 @@
+{
+  "python": "3.11.9",
+  "implementation": "CPython",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "packages": {
+    "numpy": "2.4.3",
+    "scipy": "1.16.3",
+    "openai": "3.14.0",
+    "httpx": "0.28.1",
+    "httpx2": "2.13.1",
+    "matplotlib": "3.10.8"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "date": "2026-10-30",
+  "authorized_by": "User explicitly requested raising the cap to $2 and finishing the remaining 11 calls.",
+  "runtime_allowance_usd": 2.0,
+  "manifest": "0682ebc0e47c",
+  "reason": "Runtime spending cap is separate from immutable experimental config. CLI allowance now sets the runtime cap; original manifest and request settings remain unchanged.",
+  "previous_completed": 13
+}

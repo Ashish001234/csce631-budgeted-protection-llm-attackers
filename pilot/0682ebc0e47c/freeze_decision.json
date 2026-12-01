@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-10-30T23:19:43.614665+00:00",
+  "frozen": true,
+  "checks": {
+    "complete_24_unique_trials": true,
+    "no_unfinished_or_duplicate_attempts": true,
+    "all_valid_finished_answers": true,
+    "all_usage_known": true,
+    "current_request_generation_matches": true,
+    "current_config_matches": true,
+    "original_protocol_unchanged": true
+  },
+  "completed_calls": 24,
+  "planned_calls": 24,
+  "manifest": "C:\\Users\\ashis\\Downloads\\intelligent agents course material\\project\\pilot\\0682ebc0e47c\\manifest.json",
+  "scope": "Collection prompts and requested settings only. Fitted policies are not frozen; calibration and held-out collection remain disabled.",
+  "caveat": "Small operational check, not proof of future reliability or payoff improvement. Gateway prices and backend honoring of optional settings are not independently verified."
+}

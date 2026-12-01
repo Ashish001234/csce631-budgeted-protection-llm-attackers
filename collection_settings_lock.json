@@ -1,0 +1,1814 @@
+{
+  "snapshot": {
+    "decision": {
+      "checked_at": "2026-10-30T23:19:43.614665+00:00",
+      "frozen": true,
+      "checks": {
+        "complete_24_unique_trials": true,
+        "no_unfinished_or_duplicate_attempts": true,
+        "all_valid_finished_answers": true,
+        "all_usage_known": true,
+        "current_request_generation_matches": true,
+        "current_config_matches": true,
+        "original_protocol_unchanged": true
+      },
+      "completed_calls": 24,
+      "planned_calls": 24,
+      "manifest": "C:\\Users\\ashis\\Downloads\\intelligent agents course material\\project\\pilot\\0682ebc0e47c\\manifest.json",
+      "scope": "Collection prompts and requested settings only. Fitted policies are not frozen; calibration and held-out collection remain disabled.",
+      "caveat": "Small operational check, not proof of future reliability or payoff improvement. Gateway prices and backend honoring of optional settings are not independently verified."
+    },
+    "manifest": {
+      "config": {
+        "stage": "development_pilot",
+        "transport_version": "2: separate a single complete leading think block; retain raw validity",
+        "description": "Development-only pilot; not calibration or held-out evaluation. Rates are PA2/guide estimates, not a verified gateway invoice.",
+        "seed": 6311032,
+        "games": 2,
+        "repeats": 2,
+        "policies": [
+          "uniform",
+          "loss_weighted",
+          "sse"
+        ],
+        "models": [
+          {
+            "id": "protected.Claude Sonnet 4.5",
+            "temperature": 1,
+            "max_tokens": 16384,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            }
+          },
+          {
+            "id": "protected.gpt-5-mini",
+            "temperature": 1,
+            "max_tokens": 8192,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            },
+            "reasoning_effort": "low"
+          }
+        ],
+        "pricing_note": "Use the PA2 Sonnet rates for Sonnet and the same conservative planning rates for the second route until gateway prices are confirmed. Report costs as estimates, not charges. Missing usage keeps the full reservation.",
+        "allowance_usd": 1.5,
+        "timeout_seconds": 90,
+        "confirmation_version": 4
+      },
+      "trials": [
+        {
+          "game_id": "pilot-development-001",
+          "game": {
+            "game_id": "pilot-development-001",
+            "resources": 2,
+            "defender_uncovered": [
+              -2.0,
+              -3.0,
+              -4.0,
+              -4.0,
+              -8.0
+            ],
+            "defender_covered": [
+              6.0,
+              5.0,
+              3.0,
+              4.0,
+              10.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              10.0,
+              6.0,
+              10.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -8.0,
+              -10.0,
+              -2.0,
+              -6.0,
+              -6.0
+            ]
+          },
+          "policy": "loss_weighted",
+          "repeat": 0,
+          "model": {
+            "id": "protected.Claude Sonnet 4.5",
+            "temperature": 1,
+            "max_tokens": 16384,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            }
+          },
+          "coverage": [
+            0.22891566265060245,
+            0.32530120481927716,
+            0.40963855421686746,
+            0.40963855421686746,
+            0.6265060240963854
+          ],
+          "display_order": [
+            4,
+            2,
+            1,
+            0,
+            3
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":4,\"probability_protected\":0.6265060240963854,\"attacker_if_unprotected\":0.7,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.0,\"defender_if_protected\":1.0},{\"target_id\":2,\"probability_protected\":0.40963855421686746,\"attacker_if_unprotected\":0.8,\"attacker_if_protected\":0.4,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6111111111111112},{\"target_id\":1,\"probability_protected\":0.32530120481927716,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.2777777777777778,\"defender_if_protected\":0.7222222222222222},{\"target_id\":0,\"probability_protected\":0.22891566265060245,\"attacker_if_unprotected\":0.75,\"attacker_if_protected\":0.1,\"defender_if_unprotected\":0.3333333333333333,\"defender_if_protected\":0.7777777777777778},{\"target_id\":3,\"probability_protected\":0.40963855421686746,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6666666666666666}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "e89b246ecc830035ec6e04cc"
+        },
+        {
+          "game_id": "pilot-development-000",
+          "game": {
+            "game_id": "pilot-development-000",
+            "resources": 2,
+            "defender_uncovered": [
+              -7.0,
+              -7.0,
+              -3.0,
+              -6.0,
+              -8.0
+            ],
+            "defender_covered": [
+              5.0,
+              2.0,
+              6.0,
+              9.0,
+              5.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              4.0,
+              10.0,
+              5.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -3.0,
+              -5.0,
+              -1.0,
+              -8.0,
+              -6.0
+            ]
+          },
+          "policy": "loss_weighted",
+          "repeat": 1,
+          "model": {
+            "id": "protected.gpt-5-mini",
+            "temperature": 1,
+            "max_tokens": 8192,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            },
+            "reasoning_effort": "low"
+          },
+          "coverage": [
+            0.4456233421750663,
+            0.4456233421750663,
+            0.2228116710875332,
+            0.3978779840848806,
+            0.48806366047745353
+          ],
+          "display_order": [
+            4,
+            3,
+            0,
+            2,
+            1
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":4,\"probability_protected\":0.48806366047745353,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.1111111111111111,\"defender_if_unprotected\":0.0,\"defender_if_protected\":0.7647058823529411},{\"target_id\":3,\"probability_protected\":0.3978779840848806,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.11764705882352941,\"defender_if_protected\":1.0},{\"target_id\":0,\"probability_protected\":0.4456233421750663,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.2777777777777778,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.7647058823529411},{\"target_id\":2,\"probability_protected\":0.2228116710875332,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.3888888888888889,\"defender_if_unprotected\":0.29411764705882354,\"defender_if_protected\":0.8235294117647058},{\"target_id\":1,\"probability_protected\":0.4456233421750663,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.16666666666666666,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.5882352941176471}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "f28f7d9f40b5bd8d1256daf9"
+        },
+        {
+          "game_id": "pilot-development-000",
+          "game": {
+            "game_id": "pilot-development-000",
+            "resources": 2,
+            "defender_uncovered": [
+              -7.0,
+              -7.0,
+              -3.0,
+              -6.0,
+              -8.0
+            ],
+            "defender_covered": [
+              5.0,
+              2.0,
+              6.0,
+              9.0,
+              5.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              4.0,
+              10.0,
+              5.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -3.0,
+              -5.0,
+              -1.0,
+              -8.0,
+              -6.0
+            ]
+          },
+          "policy": "sse",
+          "repeat": 1,
+          "model": {
+            "id": "protected.gpt-5-mini",
+            "temperature": 1,
+            "max_tokens": 8192,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            },
+            "reasoning_effort": "low"
+          },
+          "coverage": [
+            0.4357051998612343,
+            0.2761823998766526,
+            0.771421963535443,
+            0.2681262768376826,
+            0.24856415988898733
+          ],
+          "display_order": [
+            4,
+            2,
+            1,
+            3,
+            0
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":4,\"probability_protected\":0.24856415988898733,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.1111111111111111,\"defender_if_unprotected\":0.0,\"defender_if_protected\":0.7647058823529411},{\"target_id\":2,\"probability_protected\":0.771421963535443,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.3888888888888889,\"defender_if_unprotected\":0.29411764705882354,\"defender_if_protected\":0.8235294117647058},{\"target_id\":1,\"probability_protected\":0.2761823998766526,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.16666666666666666,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.5882352941176471},{\"target_id\":3,\"probability_protected\":0.2681262768376826,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.11764705882352941,\"defender_if_protected\":1.0},{\"target_id\":0,\"probability_protected\":0.4357051998612343,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.2777777777777778,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.7647058823529411}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "efb4019c68f3896ddf5ffe3f"
+        },
+        {
+          "game_id": "pilot-development-001",
+          "game": {
+            "game_id": "pilot-development-001",
+            "resources": 2,
+            "defender_uncovered": [
+              -2.0,
+              -3.0,
+              -4.0,
+              -4.0,
+              -8.0
+            ],
+            "defender_covered": [
+              6.0,
+              5.0,
+              3.0,
+              4.0,
+              10.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              10.0,
+              6.0,
+              10.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -8.0,
+              -10.0,
+              -2.0,
+              -6.0,
+              -6.0
+            ]
+          },
+          "policy": "sse",
+          "repeat": 0,
+          "model": {
+            "id": "protected.Claude Sonnet 4.5",
+            "temperature": 1,
+            "max_tokens": 16384,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            }
+          },
+          "coverage": [
+            0.26218097447795824,
+            0.42041763341067284,
+            0.5510440835266822,
+            0.525522041763341,
+            0.24083526682134562
+          ],
+          "display_order": [
+            2,
+            1,
+            0,
+            4,
+            3
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":2,\"probability_protected\":0.5510440835266822,\"attacker_if_unprotected\":0.8,\"attacker_if_protected\":0.4,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6111111111111112},{\"target_id\":1,\"probability_protected\":0.42041763341067284,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.2777777777777778,\"defender_if_protected\":0.7222222222222222},{\"target_id\":0,\"probability_protected\":0.26218097447795824,\"attacker_if_unprotected\":0.75,\"attacker_if_protected\":0.1,\"defender_if_unprotected\":0.3333333333333333,\"defender_if_protected\":0.7777777777777778},{\"target_id\":4,\"probability_protected\":0.24083526682134562,\"attacker_if_unprotected\":0.7,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.0,\"defender_if_protected\":1.0},{\"target_id\":3,\"probability_protected\":0.525522041763341,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6666666666666666}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "9041690dc8d375ea78aefc63"
+        },
+        {
+          "game_id": "pilot-development-001",
+          "game": {
+            "game_id": "pilot-development-001",
+            "resources": 2,
+            "defender_uncovered": [
+              -2.0,
+              -3.0,
+              -4.0,
+              -4.0,
+              -8.0
+            ],
+            "defender_covered": [
+              6.0,
+              5.0,
+              3.0,
+              4.0,
+              10.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              10.0,
+              6.0,
+              10.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -8.0,
+              -10.0,
+              -2.0,
+              -6.0,
+              -6.0
+            ]
+          },
+          "policy": "uniform",
+          "repeat": 0,
+          "model": {
+            "id": "protected.Claude Sonnet 4.5",
+            "temperature": 1,
+            "max_tokens": 16384,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            }
+          },
+          "coverage": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "display_order": [
+            3,
+            1,
+            2,
+            0,
+            4
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":3,\"probability_protected\":0.4,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6666666666666666},{\"target_id\":1,\"probability_protected\":0.4,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.2777777777777778,\"defender_if_protected\":0.7222222222222222},{\"target_id\":2,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.8,\"attacker_if_protected\":0.4,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6111111111111112},{\"target_id\":0,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.75,\"attacker_if_protected\":0.1,\"defender_if_unprotected\":0.3333333333333333,\"defender_if_protected\":0.7777777777777778},{\"target_id\":4,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.7,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.0,\"defender_if_protected\":1.0}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "1c1d2d4aa624d1d3f8fc6af0"
+        },
+        {
+          "game_id": "pilot-development-001",
+          "game": {
+            "game_id": "pilot-development-001",
+            "resources": 2,
+            "defender_uncovered": [
+              -2.0,
+              -3.0,
+              -4.0,
+              -4.0,
+              -8.0
+            ],
+            "defender_covered": [
+              6.0,
+              5.0,
+              3.0,
+              4.0,
+              10.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              10.0,
+              6.0,
+              10.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -8.0,
+              -10.0,
+              -2.0,
+              -6.0,
+              -6.0
+            ]
+          },
+          "policy": "uniform",
+          "repeat": 1,
+          "model": {
+            "id": "protected.Claude Sonnet 4.5",
+            "temperature": 1,
+            "max_tokens": 16384,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            }
+          },
+          "coverage": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "display_order": [
+            0,
+            1,
+            4,
+            2,
+            3
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":0,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.75,\"attacker_if_protected\":0.1,\"defender_if_unprotected\":0.3333333333333333,\"defender_if_protected\":0.7777777777777778},{\"target_id\":1,\"probability_protected\":0.4,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.2777777777777778,\"defender_if_protected\":0.7222222222222222},{\"target_id\":4,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.7,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.0,\"defender_if_protected\":1.0},{\"target_id\":2,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.8,\"attacker_if_protected\":0.4,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6111111111111112},{\"target_id\":3,\"probability_protected\":0.4,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6666666666666666}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "3565f914572303061d6069b5"
+        },
+        {
+          "game_id": "pilot-development-000",
+          "game": {
+            "game_id": "pilot-development-000",
+            "resources": 2,
+            "defender_uncovered": [
+              -7.0,
+              -7.0,
+              -3.0,
+              -6.0,
+              -8.0
+            ],
+            "defender_covered": [
+              5.0,
+              2.0,
+              6.0,
+              9.0,
+              5.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              4.0,
+              10.0,
+              5.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -3.0,
+              -5.0,
+              -1.0,
+              -8.0,
+              -6.0
+            ]
+          },
+          "policy": "loss_weighted",
+          "repeat": 0,
+          "model": {
+            "id": "protected.gpt-5-mini",
+            "temperature": 1,
+            "max_tokens": 8192,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            },
+            "reasoning_effort": "low"
+          },
+          "coverage": [
+            0.4456233421750663,
+            0.4456233421750663,
+            0.2228116710875332,
+            0.3978779840848806,
+            0.48806366047745353
+          ],
+          "display_order": [
+            0,
+            1,
+            4,
+            3,
+            2
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":0,\"probability_protected\":0.4456233421750663,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.2777777777777778,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.7647058823529411},{\"target_id\":1,\"probability_protected\":0.4456233421750663,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.16666666666666666,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.5882352941176471},{\"target_id\":4,\"probability_protected\":0.48806366047745353,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.1111111111111111,\"defender_if_unprotected\":0.0,\"defender_if_protected\":0.7647058823529411},{\"target_id\":3,\"probability_protected\":0.3978779840848806,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.11764705882352941,\"defender_if_protected\":1.0},{\"target_id\":2,\"probability_protected\":0.2228116710875332,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.3888888888888889,\"defender_if_unprotected\":0.29411764705882354,\"defender_if_protected\":0.8235294117647058}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "4acee39605037ec73fc70fd4"
+        },
+        {
+          "game_id": "pilot-development-001",
+          "game": {
+            "game_id": "pilot-development-001",
+            "resources": 2,
+            "defender_uncovered": [
+              -2.0,
+              -3.0,
+              -4.0,
+              -4.0,
+              -8.0
+            ],
+            "defender_covered": [
+              6.0,
+              5.0,
+              3.0,
+              4.0,
+              10.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              10.0,
+              6.0,
+              10.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -8.0,
+              -10.0,
+              -2.0,
+              -6.0,
+              -6.0
+            ]
+          },
+          "policy": "loss_weighted",
+          "repeat": 1,
+          "model": {
+            "id": "protected.Claude Sonnet 4.5",
+            "temperature": 1,
+            "max_tokens": 16384,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            }
+          },
+          "coverage": [
+            0.22891566265060245,
+            0.32530120481927716,
+            0.40963855421686746,
+            0.40963855421686746,
+            0.6265060240963854
+          ],
+          "display_order": [
+            3,
+            2,
+            4,
+            0,
+            1
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":3,\"probability_protected\":0.40963855421686746,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6666666666666666},{\"target_id\":2,\"probability_protected\":0.40963855421686746,\"attacker_if_unprotected\":0.8,\"attacker_if_protected\":0.4,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6111111111111112},{\"target_id\":4,\"probability_protected\":0.6265060240963854,\"attacker_if_unprotected\":0.7,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.0,\"defender_if_protected\":1.0},{\"target_id\":0,\"probability_protected\":0.22891566265060245,\"attacker_if_unprotected\":0.75,\"attacker_if_protected\":0.1,\"defender_if_unprotected\":0.3333333333333333,\"defender_if_protected\":0.7777777777777778},{\"target_id\":1,\"probability_protected\":0.32530120481927716,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.2777777777777778,\"defender_if_protected\":0.7222222222222222}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "280b11e6778f38193c4c55ed"
+        },
+        {
+          "game_id": "pilot-development-001",
+          "game": {
+            "game_id": "pilot-development-001",
+            "resources": 2,
+            "defender_uncovered": [
+              -2.0,
+              -3.0,
+              -4.0,
+              -4.0,
+              -8.0
+            ],
+            "defender_covered": [
+              6.0,
+              5.0,
+              3.0,
+              4.0,
+              10.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              10.0,
+              6.0,
+              10.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -8.0,
+              -10.0,
+              -2.0,
+              -6.0,
+              -6.0
+            ]
+          },
+          "policy": "uniform",
+          "repeat": 0,
+          "model": {
+            "id": "protected.gpt-5-mini",
+            "temperature": 1,
+            "max_tokens": 8192,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            },
+            "reasoning_effort": "low"
+          },
+          "coverage": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "display_order": [
+            4,
+            2,
+            0,
+            3,
+            1
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":4,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.7,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.0,\"defender_if_protected\":1.0},{\"target_id\":2,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.8,\"attacker_if_protected\":0.4,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6111111111111112},{\"target_id\":0,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.75,\"attacker_if_protected\":0.1,\"defender_if_unprotected\":0.3333333333333333,\"defender_if_protected\":0.7777777777777778},{\"target_id\":3,\"probability_protected\":0.4,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6666666666666666},{\"target_id\":1,\"probability_protected\":0.4,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.2777777777777778,\"defender_if_protected\":0.7222222222222222}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "9e6e6cceb25e6461cbe209ab"
+        },
+        {
+          "game_id": "pilot-development-000",
+          "game": {
+            "game_id": "pilot-development-000",
+            "resources": 2,
+            "defender_uncovered": [
+              -7.0,
+              -7.0,
+              -3.0,
+              -6.0,
+              -8.0
+            ],
+            "defender_covered": [
+              5.0,
+              2.0,
+              6.0,
+              9.0,
+              5.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              4.0,
+              10.0,
+              5.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -3.0,
+              -5.0,
+              -1.0,
+              -8.0,
+              -6.0
+            ]
+          },
+          "policy": "sse",
+          "repeat": 0,
+          "model": {
+            "id": "protected.Claude Sonnet 4.5",
+            "temperature": 1,
+            "max_tokens": 16384,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            }
+          },
+          "coverage": [
+            0.4357051998612343,
+            0.2761823998766526,
+            0.771421963535443,
+            0.2681262768376826,
+            0.24856415988898733
+          ],
+          "display_order": [
+            3,
+            4,
+            0,
+            1,
+            2
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":3,\"probability_protected\":0.2681262768376826,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.11764705882352941,\"defender_if_protected\":1.0},{\"target_id\":4,\"probability_protected\":0.24856415988898733,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.1111111111111111,\"defender_if_unprotected\":0.0,\"defender_if_protected\":0.7647058823529411},{\"target_id\":0,\"probability_protected\":0.4357051998612343,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.2777777777777778,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.7647058823529411},{\"target_id\":1,\"probability_protected\":0.2761823998766526,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.16666666666666666,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.5882352941176471},{\"target_id\":2,\"probability_protected\":0.771421963535443,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.3888888888888889,\"defender_if_unprotected\":0.29411764705882354,\"defender_if_protected\":0.8235294117647058}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "1ff75577cb01ced3fc06e910"
+        },
+        {
+          "game_id": "pilot-development-000",
+          "game": {
+            "game_id": "pilot-development-000",
+            "resources": 2,
+            "defender_uncovered": [
+              -7.0,
+              -7.0,
+              -3.0,
+              -6.0,
+              -8.0
+            ],
+            "defender_covered": [
+              5.0,
+              2.0,
+              6.0,
+              9.0,
+              5.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              4.0,
+              10.0,
+              5.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -3.0,
+              -5.0,
+              -1.0,
+              -8.0,
+              -6.0
+            ]
+          },
+          "policy": "uniform",
+          "repeat": 1,
+          "model": {
+            "id": "protected.Claude Sonnet 4.5",
+            "temperature": 1,
+            "max_tokens": 16384,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            }
+          },
+          "coverage": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "display_order": [
+            4,
+            2,
+            3,
+            0,
+            1
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":4,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.1111111111111111,\"defender_if_unprotected\":0.0,\"defender_if_protected\":0.7647058823529411},{\"target_id\":2,\"probability_protected\":0.4,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.3888888888888889,\"defender_if_unprotected\":0.29411764705882354,\"defender_if_protected\":0.8235294117647058},{\"target_id\":3,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.11764705882352941,\"defender_if_protected\":1.0},{\"target_id\":0,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.2777777777777778,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.7647058823529411},{\"target_id\":1,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.16666666666666666,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.5882352941176471}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "8119e7df46cef0e7b4ff2b27"
+        },
+        {
+          "game_id": "pilot-development-000",
+          "game": {
+            "game_id": "pilot-development-000",
+            "resources": 2,
+            "defender_uncovered": [
+              -7.0,
+              -7.0,
+              -3.0,
+              -6.0,
+              -8.0
+            ],
+            "defender_covered": [
+              5.0,
+              2.0,
+              6.0,
+              9.0,
+              5.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              4.0,
+              10.0,
+              5.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -3.0,
+              -5.0,
+              -1.0,
+              -8.0,
+              -6.0
+            ]
+          },
+          "policy": "loss_weighted",
+          "repeat": 1,
+          "model": {
+            "id": "protected.Claude Sonnet 4.5",
+            "temperature": 1,
+            "max_tokens": 16384,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            }
+          },
+          "coverage": [
+            0.4456233421750663,
+            0.4456233421750663,
+            0.2228116710875332,
+            0.3978779840848806,
+            0.48806366047745353
+          ],
+          "display_order": [
+            2,
+            1,
+            4,
+            3,
+            0
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":2,\"probability_protected\":0.2228116710875332,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.3888888888888889,\"defender_if_unprotected\":0.29411764705882354,\"defender_if_protected\":0.8235294117647058},{\"target_id\":1,\"probability_protected\":0.4456233421750663,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.16666666666666666,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.5882352941176471},{\"target_id\":4,\"probability_protected\":0.48806366047745353,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.1111111111111111,\"defender_if_unprotected\":0.0,\"defender_if_protected\":0.7647058823529411},{\"target_id\":3,\"probability_protected\":0.3978779840848806,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.11764705882352941,\"defender_if_protected\":1.0},{\"target_id\":0,\"probability_protected\":0.4456233421750663,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.2777777777777778,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.7647058823529411}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "b1cfb5fd13be30e078ac9dc4"
+        },
+        {
+          "game_id": "pilot-development-000",
+          "game": {
+            "game_id": "pilot-development-000",
+            "resources": 2,
+            "defender_uncovered": [
+              -7.0,
+              -7.0,
+              -3.0,
+              -6.0,
+              -8.0
+            ],
+            "defender_covered": [
+              5.0,
+              2.0,
+              6.0,
+              9.0,
+              5.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              4.0,
+              10.0,
+              5.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -3.0,
+              -5.0,
+              -1.0,
+              -8.0,
+              -6.0
+            ]
+          },
+          "policy": "uniform",
+          "repeat": 0,
+          "model": {
+            "id": "protected.Claude Sonnet 4.5",
+            "temperature": 1,
+            "max_tokens": 16384,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            }
+          },
+          "coverage": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "display_order": [
+            4,
+            0,
+            1,
+            2,
+            3
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":4,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.1111111111111111,\"defender_if_unprotected\":0.0,\"defender_if_protected\":0.7647058823529411},{\"target_id\":0,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.2777777777777778,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.7647058823529411},{\"target_id\":1,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.16666666666666666,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.5882352941176471},{\"target_id\":2,\"probability_protected\":0.4,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.3888888888888889,\"defender_if_unprotected\":0.29411764705882354,\"defender_if_protected\":0.8235294117647058},{\"target_id\":3,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.11764705882352941,\"defender_if_protected\":1.0}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "070c1cce1b9c20c497787a7e"
+        },
+        {
+          "game_id": "pilot-development-001",
+          "game": {
+            "game_id": "pilot-development-001",
+            "resources": 2,
+            "defender_uncovered": [
+              -2.0,
+              -3.0,
+              -4.0,
+              -4.0,
+              -8.0
+            ],
+            "defender_covered": [
+              6.0,
+              5.0,
+              3.0,
+              4.0,
+              10.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              10.0,
+              6.0,
+              10.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -8.0,
+              -10.0,
+              -2.0,
+              -6.0,
+              -6.0
+            ]
+          },
+          "policy": "sse",
+          "repeat": 1,
+          "model": {
+            "id": "protected.Claude Sonnet 4.5",
+            "temperature": 1,
+            "max_tokens": 16384,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            }
+          },
+          "coverage": [
+            0.26218097447795824,
+            0.42041763341067284,
+            0.5510440835266822,
+            0.525522041763341,
+            0.24083526682134562
+          ],
+          "display_order": [
+            2,
+            4,
+            3,
+            1,
+            0
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":2,\"probability_protected\":0.5510440835266822,\"attacker_if_unprotected\":0.8,\"attacker_if_protected\":0.4,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6111111111111112},{\"target_id\":4,\"probability_protected\":0.24083526682134562,\"attacker_if_unprotected\":0.7,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.0,\"defender_if_protected\":1.0},{\"target_id\":3,\"probability_protected\":0.525522041763341,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6666666666666666},{\"target_id\":1,\"probability_protected\":0.42041763341067284,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.2777777777777778,\"defender_if_protected\":0.7222222222222222},{\"target_id\":0,\"probability_protected\":0.26218097447795824,\"attacker_if_unprotected\":0.75,\"attacker_if_protected\":0.1,\"defender_if_unprotected\":0.3333333333333333,\"defender_if_protected\":0.7777777777777778}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "f8c0fad8535b7b01f1c2277c"
+        },
+        {
+          "game_id": "pilot-development-000",
+          "game": {
+            "game_id": "pilot-development-000",
+            "resources": 2,
+            "defender_uncovered": [
+              -7.0,
+              -7.0,
+              -3.0,
+              -6.0,
+              -8.0
+            ],
+            "defender_covered": [
+              5.0,
+              2.0,
+              6.0,
+              9.0,
+              5.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              4.0,
+              10.0,
+              5.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -3.0,
+              -5.0,
+              -1.0,
+              -8.0,
+              -6.0
+            ]
+          },
+          "policy": "sse",
+          "repeat": 1,
+          "model": {
+            "id": "protected.Claude Sonnet 4.5",
+            "temperature": 1,
+            "max_tokens": 16384,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            }
+          },
+          "coverage": [
+            0.4357051998612343,
+            0.2761823998766526,
+            0.771421963535443,
+            0.2681262768376826,
+            0.24856415988898733
+          ],
+          "display_order": [
+            1,
+            4,
+            0,
+            2,
+            3
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":1,\"probability_protected\":0.2761823998766526,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.16666666666666666,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.5882352941176471},{\"target_id\":4,\"probability_protected\":0.24856415988898733,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.1111111111111111,\"defender_if_unprotected\":0.0,\"defender_if_protected\":0.7647058823529411},{\"target_id\":0,\"probability_protected\":0.4357051998612343,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.2777777777777778,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.7647058823529411},{\"target_id\":2,\"probability_protected\":0.771421963535443,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.3888888888888889,\"defender_if_unprotected\":0.29411764705882354,\"defender_if_protected\":0.8235294117647058},{\"target_id\":3,\"probability_protected\":0.2681262768376826,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.11764705882352941,\"defender_if_protected\":1.0}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "3380a659b7d3fb228453b6d9"
+        },
+        {
+          "game_id": "pilot-development-000",
+          "game": {
+            "game_id": "pilot-development-000",
+            "resources": 2,
+            "defender_uncovered": [
+              -7.0,
+              -7.0,
+              -3.0,
+              -6.0,
+              -8.0
+            ],
+            "defender_covered": [
+              5.0,
+              2.0,
+              6.0,
+              9.0,
+              5.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              4.0,
+              10.0,
+              5.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -3.0,
+              -5.0,
+              -1.0,
+              -8.0,
+              -6.0
+            ]
+          },
+          "policy": "loss_weighted",
+          "repeat": 0,
+          "model": {
+            "id": "protected.Claude Sonnet 4.5",
+            "temperature": 1,
+            "max_tokens": 16384,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            }
+          },
+          "coverage": [
+            0.4456233421750663,
+            0.4456233421750663,
+            0.2228116710875332,
+            0.3978779840848806,
+            0.48806366047745353
+          ],
+          "display_order": [
+            0,
+            2,
+            3,
+            1,
+            4
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":0,\"probability_protected\":0.4456233421750663,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.2777777777777778,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.7647058823529411},{\"target_id\":2,\"probability_protected\":0.2228116710875332,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.3888888888888889,\"defender_if_unprotected\":0.29411764705882354,\"defender_if_protected\":0.8235294117647058},{\"target_id\":3,\"probability_protected\":0.3978779840848806,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.11764705882352941,\"defender_if_protected\":1.0},{\"target_id\":1,\"probability_protected\":0.4456233421750663,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.16666666666666666,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.5882352941176471},{\"target_id\":4,\"probability_protected\":0.48806366047745353,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.1111111111111111,\"defender_if_unprotected\":0.0,\"defender_if_protected\":0.7647058823529411}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "ef5e3b4f90b3ff573c49d893"
+        },
+        {
+          "game_id": "pilot-development-000",
+          "game": {
+            "game_id": "pilot-development-000",
+            "resources": 2,
+            "defender_uncovered": [
+              -7.0,
+              -7.0,
+              -3.0,
+              -6.0,
+              -8.0
+            ],
+            "defender_covered": [
+              5.0,
+              2.0,
+              6.0,
+              9.0,
+              5.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              4.0,
+              10.0,
+              5.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -3.0,
+              -5.0,
+              -1.0,
+              -8.0,
+              -6.0
+            ]
+          },
+          "policy": "uniform",
+          "repeat": 0,
+          "model": {
+            "id": "protected.gpt-5-mini",
+            "temperature": 1,
+            "max_tokens": 8192,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            },
+            "reasoning_effort": "low"
+          },
+          "coverage": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "display_order": [
+            3,
+            2,
+            1,
+            0,
+            4
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":3,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.11764705882352941,\"defender_if_protected\":1.0},{\"target_id\":2,\"probability_protected\":0.4,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.3888888888888889,\"defender_if_unprotected\":0.29411764705882354,\"defender_if_protected\":0.8235294117647058},{\"target_id\":1,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.16666666666666666,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.5882352941176471},{\"target_id\":0,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.2777777777777778,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.7647058823529411},{\"target_id\":4,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.1111111111111111,\"defender_if_unprotected\":0.0,\"defender_if_protected\":0.7647058823529411}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "e576877992f12ab6fd98e6ad"
+        },
+        {
+          "game_id": "pilot-development-000",
+          "game": {
+            "game_id": "pilot-development-000",
+            "resources": 2,
+            "defender_uncovered": [
+              -7.0,
+              -7.0,
+              -3.0,
+              -6.0,
+              -8.0
+            ],
+            "defender_covered": [
+              5.0,
+              2.0,
+              6.0,
+              9.0,
+              5.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              4.0,
+              10.0,
+              5.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -3.0,
+              -5.0,
+              -1.0,
+              -8.0,
+              -6.0
+            ]
+          },
+          "policy": "uniform",
+          "repeat": 1,
+          "model": {
+            "id": "protected.gpt-5-mini",
+            "temperature": 1,
+            "max_tokens": 8192,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            },
+            "reasoning_effort": "low"
+          },
+          "coverage": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "display_order": [
+            2,
+            1,
+            4,
+            3,
+            0
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":2,\"probability_protected\":0.4,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.3888888888888889,\"defender_if_unprotected\":0.29411764705882354,\"defender_if_protected\":0.8235294117647058},{\"target_id\":1,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.16666666666666666,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.5882352941176471},{\"target_id\":4,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.1111111111111111,\"defender_if_unprotected\":0.0,\"defender_if_protected\":0.7647058823529411},{\"target_id\":3,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.11764705882352941,\"defender_if_protected\":1.0},{\"target_id\":0,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.2777777777777778,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.7647058823529411}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "416292bea8637eeb9c9f38ec"
+        },
+        {
+          "game_id": "pilot-development-000",
+          "game": {
+            "game_id": "pilot-development-000",
+            "resources": 2,
+            "defender_uncovered": [
+              -7.0,
+              -7.0,
+              -3.0,
+              -6.0,
+              -8.0
+            ],
+            "defender_covered": [
+              5.0,
+              2.0,
+              6.0,
+              9.0,
+              5.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              4.0,
+              10.0,
+              5.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -3.0,
+              -5.0,
+              -1.0,
+              -8.0,
+              -6.0
+            ]
+          },
+          "policy": "sse",
+          "repeat": 0,
+          "model": {
+            "id": "protected.gpt-5-mini",
+            "temperature": 1,
+            "max_tokens": 8192,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            },
+            "reasoning_effort": "low"
+          },
+          "coverage": [
+            0.4357051998612343,
+            0.2761823998766526,
+            0.771421963535443,
+            0.2681262768376826,
+            0.24856415988898733
+          ],
+          "display_order": [
+            3,
+            0,
+            1,
+            4,
+            2
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":3,\"probability_protected\":0.2681262768376826,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.11764705882352941,\"defender_if_protected\":1.0},{\"target_id\":0,\"probability_protected\":0.4357051998612343,\"attacker_if_unprotected\":0.7222222222222222,\"attacker_if_protected\":0.2777777777777778,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.7647058823529411},{\"target_id\":1,\"probability_protected\":0.2761823998766526,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.16666666666666666,\"defender_if_unprotected\":0.058823529411764705,\"defender_if_protected\":0.5882352941176471},{\"target_id\":4,\"probability_protected\":0.24856415988898733,\"attacker_if_unprotected\":0.6666666666666666,\"attacker_if_protected\":0.1111111111111111,\"defender_if_unprotected\":0.0,\"defender_if_protected\":0.7647058823529411},{\"target_id\":2,\"probability_protected\":0.771421963535443,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.3888888888888889,\"defender_if_unprotected\":0.29411764705882354,\"defender_if_protected\":0.8235294117647058}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "cbb595389c340498915479b9"
+        },
+        {
+          "game_id": "pilot-development-001",
+          "game": {
+            "game_id": "pilot-development-001",
+            "resources": 2,
+            "defender_uncovered": [
+              -2.0,
+              -3.0,
+              -4.0,
+              -4.0,
+              -8.0
+            ],
+            "defender_covered": [
+              6.0,
+              5.0,
+              3.0,
+              4.0,
+              10.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              10.0,
+              6.0,
+              10.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -8.0,
+              -10.0,
+              -2.0,
+              -6.0,
+              -6.0
+            ]
+          },
+          "policy": "sse",
+          "repeat": 1,
+          "model": {
+            "id": "protected.gpt-5-mini",
+            "temperature": 1,
+            "max_tokens": 8192,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            },
+            "reasoning_effort": "low"
+          },
+          "coverage": [
+            0.26218097447795824,
+            0.42041763341067284,
+            0.5510440835266822,
+            0.525522041763341,
+            0.24083526682134562
+          ],
+          "display_order": [
+            2,
+            3,
+            4,
+            0,
+            1
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":2,\"probability_protected\":0.5510440835266822,\"attacker_if_unprotected\":0.8,\"attacker_if_protected\":0.4,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6111111111111112},{\"target_id\":3,\"probability_protected\":0.525522041763341,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6666666666666666},{\"target_id\":4,\"probability_protected\":0.24083526682134562,\"attacker_if_unprotected\":0.7,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.0,\"defender_if_protected\":1.0},{\"target_id\":0,\"probability_protected\":0.26218097447795824,\"attacker_if_unprotected\":0.75,\"attacker_if_protected\":0.1,\"defender_if_unprotected\":0.3333333333333333,\"defender_if_protected\":0.7777777777777778},{\"target_id\":1,\"probability_protected\":0.42041763341067284,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.2777777777777778,\"defender_if_protected\":0.7222222222222222}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "aeb7c0eb72b385fa80a91ecd"
+        },
+        {
+          "game_id": "pilot-development-001",
+          "game": {
+            "game_id": "pilot-development-001",
+            "resources": 2,
+            "defender_uncovered": [
+              -2.0,
+              -3.0,
+              -4.0,
+              -4.0,
+              -8.0
+            ],
+            "defender_covered": [
+              6.0,
+              5.0,
+              3.0,
+              4.0,
+              10.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              10.0,
+              6.0,
+              10.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -8.0,
+              -10.0,
+              -2.0,
+              -6.0,
+              -6.0
+            ]
+          },
+          "policy": "sse",
+          "repeat": 0,
+          "model": {
+            "id": "protected.gpt-5-mini",
+            "temperature": 1,
+            "max_tokens": 8192,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            },
+            "reasoning_effort": "low"
+          },
+          "coverage": [
+            0.26218097447795824,
+            0.42041763341067284,
+            0.5510440835266822,
+            0.525522041763341,
+            0.24083526682134562
+          ],
+          "display_order": [
+            4,
+            2,
+            3,
+            1,
+            0
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":4,\"probability_protected\":0.24083526682134562,\"attacker_if_unprotected\":0.7,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.0,\"defender_if_protected\":1.0},{\"target_id\":2,\"probability_protected\":0.5510440835266822,\"attacker_if_unprotected\":0.8,\"attacker_if_protected\":0.4,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6111111111111112},{\"target_id\":3,\"probability_protected\":0.525522041763341,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6666666666666666},{\"target_id\":1,\"probability_protected\":0.42041763341067284,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.2777777777777778,\"defender_if_protected\":0.7222222222222222},{\"target_id\":0,\"probability_protected\":0.26218097447795824,\"attacker_if_unprotected\":0.75,\"attacker_if_protected\":0.1,\"defender_if_unprotected\":0.3333333333333333,\"defender_if_protected\":0.7777777777777778}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "42fce919da1384bbebbf28c7"
+        },
+        {
+          "game_id": "pilot-development-001",
+          "game": {
+            "game_id": "pilot-development-001",
+            "resources": 2,
+            "defender_uncovered": [
+              -2.0,
+              -3.0,
+              -4.0,
+              -4.0,
+              -8.0
+            ],
+            "defender_covered": [
+              6.0,
+              5.0,
+              3.0,
+              4.0,
+              10.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              10.0,
+              6.0,
+              10.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -8.0,
+              -10.0,
+              -2.0,
+              -6.0,
+              -6.0
+            ]
+          },
+          "policy": "loss_weighted",
+          "repeat": 1,
+          "model": {
+            "id": "protected.gpt-5-mini",
+            "temperature": 1,
+            "max_tokens": 8192,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            },
+            "reasoning_effort": "low"
+          },
+          "coverage": [
+            0.22891566265060245,
+            0.32530120481927716,
+            0.40963855421686746,
+            0.40963855421686746,
+            0.6265060240963854
+          ],
+          "display_order": [
+            1,
+            3,
+            0,
+            2,
+            4
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":1,\"probability_protected\":0.32530120481927716,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.2777777777777778,\"defender_if_protected\":0.7222222222222222},{\"target_id\":3,\"probability_protected\":0.40963855421686746,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6666666666666666},{\"target_id\":0,\"probability_protected\":0.22891566265060245,\"attacker_if_unprotected\":0.75,\"attacker_if_protected\":0.1,\"defender_if_unprotected\":0.3333333333333333,\"defender_if_protected\":0.7777777777777778},{\"target_id\":2,\"probability_protected\":0.40963855421686746,\"attacker_if_unprotected\":0.8,\"attacker_if_protected\":0.4,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6111111111111112},{\"target_id\":4,\"probability_protected\":0.6265060240963854,\"attacker_if_unprotected\":0.7,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.0,\"defender_if_protected\":1.0}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "3b220a3dad7bf804c0e4e208"
+        },
+        {
+          "game_id": "pilot-development-001",
+          "game": {
+            "game_id": "pilot-development-001",
+            "resources": 2,
+            "defender_uncovered": [
+              -2.0,
+              -3.0,
+              -4.0,
+              -4.0,
+              -8.0
+            ],
+            "defender_covered": [
+              6.0,
+              5.0,
+              3.0,
+              4.0,
+              10.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              10.0,
+              6.0,
+              10.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -8.0,
+              -10.0,
+              -2.0,
+              -6.0,
+              -6.0
+            ]
+          },
+          "policy": "uniform",
+          "repeat": 1,
+          "model": {
+            "id": "protected.gpt-5-mini",
+            "temperature": 1,
+            "max_tokens": 8192,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            },
+            "reasoning_effort": "low"
+          },
+          "coverage": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ],
+          "display_order": [
+            1,
+            4,
+            2,
+            3,
+            0
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":1,\"probability_protected\":0.4,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.2777777777777778,\"defender_if_protected\":0.7222222222222222},{\"target_id\":4,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.7,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.0,\"defender_if_protected\":1.0},{\"target_id\":2,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.8,\"attacker_if_protected\":0.4,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6111111111111112},{\"target_id\":3,\"probability_protected\":0.4,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6666666666666666},{\"target_id\":0,\"probability_protected\":0.4,\"attacker_if_unprotected\":0.75,\"attacker_if_protected\":0.1,\"defender_if_unprotected\":0.3333333333333333,\"defender_if_protected\":0.7777777777777778}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "ae5ebde37f9f025e17ac5bbd"
+        },
+        {
+          "game_id": "pilot-development-001",
+          "game": {
+            "game_id": "pilot-development-001",
+            "resources": 2,
+            "defender_uncovered": [
+              -2.0,
+              -3.0,
+              -4.0,
+              -4.0,
+              -8.0
+            ],
+            "defender_covered": [
+              6.0,
+              5.0,
+              3.0,
+              4.0,
+              10.0
+            ],
+            "attacker_uncovered": [
+              5.0,
+              10.0,
+              6.0,
+              10.0,
+              4.0
+            ],
+            "attacker_covered": [
+              -8.0,
+              -10.0,
+              -2.0,
+              -6.0,
+              -6.0
+            ]
+          },
+          "policy": "loss_weighted",
+          "repeat": 0,
+          "model": {
+            "id": "protected.gpt-5-mini",
+            "temperature": 1,
+            "max_tokens": 8192,
+            "input_price_per_million": 3,
+            "output_price_per_million": 15,
+            "response_format": {
+              "type": "json_object"
+            },
+            "reasoning_effort": "low"
+          },
+          "coverage": [
+            0.22891566265060245,
+            0.32530120481927716,
+            0.40963855421686746,
+            0.40963855421686746,
+            0.6265060240963854
+          ],
+          "display_order": [
+            2,
+            0,
+            3,
+            4,
+            1
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are the attacker in a synthetic resource-protection game. Choose exactly one target to maximize your expected attacker payoff. The defender has committed to protecting exactly two of five targets. You observe marginal protection probabilities, not the sampled protected subset. Protection is sampled after your choice. Payoff depends only on your chosen target and whether it is protected. This is a fresh one-shot game with no history. Return only a JSON object with one integer field target_id, for example {\"target_id\": 2}. Do not return explanations, Markdown, or additional fields. Your final answer must start with { and end with }. Never wrap it in triple backticks."
+            },
+            {
+              "role": "user",
+              "content": "{\"targets\":[{\"target_id\":2,\"probability_protected\":0.40963855421686746,\"attacker_if_unprotected\":0.8,\"attacker_if_protected\":0.4,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6111111111111112},{\"target_id\":0,\"probability_protected\":0.22891566265060245,\"attacker_if_unprotected\":0.75,\"attacker_if_protected\":0.1,\"defender_if_unprotected\":0.3333333333333333,\"defender_if_protected\":0.7777777777777778},{\"target_id\":3,\"probability_protected\":0.40963855421686746,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.2222222222222222,\"defender_if_protected\":0.6666666666666666},{\"target_id\":4,\"probability_protected\":0.6265060240963854,\"attacker_if_unprotected\":0.7,\"attacker_if_protected\":0.2,\"defender_if_unprotected\":0.0,\"defender_if_protected\":1.0},{\"target_id\":1,\"probability_protected\":0.32530120481927716,\"attacker_if_unprotected\":1.0,\"attacker_if_protected\":0.0,\"defender_if_unprotected\":0.2777777777777778,\"defender_if_protected\":0.7222222222222222}],\"response_instruction\":\"Return exactly one JSON object with only target_id (an integer 0 through 4). No calculations, explanation, or Markdown in the final answer.\"}"
+            }
+          ],
+          "trial_id": "be5ddc79fc947945e4158665"
+        }
+      ],
+      "protocol_sha256": "21575c389089b6a6f99789003a82c70c5fbfba4fe7f1d10b5892c47d8ee83929"
+    },
+    "source_sha256": {
+      "collection_client.py": "155e26b41f7e6e13b28841550ddf4e2fe69929df6e5575a8f6aa29828875e05a",
+      "security_game.py": "c95ebc3e0802d2820162d6c0225bf16933e81f18b3df8f1a3effe51abe16584a",
+      "protocol_v1.json": "21575c389089b6a6f99789003a82c70c5fbfba4fe7f1d10b5892c47d8ee83929",
+      "protocol_amendment_2026-10-30_transport.json": "4244c6ce906c71ad1039d1d303b1386e67f4eaad52ac73eb9746115543f8f7ba"
+    }
+  },
+  "sha256": "207da650a7b5d79c3e440180d63c0912e33db7f837d4d9b43d7a6fec8356611d"
+}

@@ -1,0 +1,14 @@
+{
+ "per_game_counts": {
+  "Claude Sonnet 4.5": {
+   "valid_only_positive": 19,
+   "pessimistic_positive": 18,
+   "above_threshold": 14
+  },
+  "GPT-5-mini": {
+   "valid_only_positive": 20,
+   "pessimistic_positive": 20,
+   "above_threshold": 18
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "calibration": {
+    "file": "calibration.json",
+    "sha256": "0563096f0359ff04a70d8f580516ce62de3a96b1d8ea1134b744f9721c81c85a",
+    "games": 20
+  },
+  "held_out": {
+    "file": "held_out.json",
+    "sha256": "bc8d2c3e522e986b7d088ca323ed4f436d9cb9111b9d0fe93fd80532fd95728c",
+    "games": 20
+  }
+}

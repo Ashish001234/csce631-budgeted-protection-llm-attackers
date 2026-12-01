@@ -1,0 +1,131 @@
+{
+  "analyzed_at": "2026-11-02T20:06:54.960952+00:00",
+  "collection_lock_sha256": "7c7ac05c65acb738fe6c04b98d5e3a2ebd047ad330d09bcc1a544cbe3529a61b",
+  "protocol_sha256": "21575c389089b6a6f99789003a82c70c5fbfba4fe7f1d10b5892c47d8ee83929",
+  "bootstrap_seed": 631,
+  "bootstrap_draws": 10000,
+  "analysis_unit": "20 equally weighted paired held-out games per model; repetitions nested within games. Per-model intervals, no pooling or multiplicity adjustment.",
+  "scoring": "Expected normalized defender utility conditional on target choice; protection randomness integrated exactly. Invalid choices use min/max target payoff under their policy.",
+  "models": {
+    "protected.Claude Sonnet 4.5": {
+      "policies": {
+        "uniform": {
+          "valid_only_mean": 0.4760887586613592,
+          "lower_mean": 0.4741694604157452,
+          "upper_mean": 0.4771238463806574,
+          "invalid": 2,
+          "valid": 198,
+          "best_responses": 197
+        },
+        "loss_weighted": {
+          "valid_only_mean": 0.472302016337269,
+          "lower_mean": 0.472302016337269,
+          "upper_mean": 0.472302016337269,
+          "invalid": 0,
+          "valid": 200,
+          "best_responses": 197
+        },
+        "sse": {
+          "valid_only_mean": 0.4635866911174859,
+          "lower_mean": 0.4582040024244603,
+          "upper_mean": 0.46416823081317354,
+          "invalid": 2,
+          "valid": 198,
+          "best_responses": 198
+        },
+        "fitted_response": {
+          "valid_only_mean": 0.6119154189865273,
+          "lower_mean": 0.6102575427719452,
+          "upper_mean": 0.6119285818237763,
+          "invalid": 1,
+          "valid": 199,
+          "best_responses": 195
+        }
+      },
+      "fitted_minus_sse": {
+        "games": 20,
+        "pessimistic_mean": 0.14608931195877178,
+        "optimistic_mean": 0.1537245793993161,
+        "pessimistic_ci": [
+          0.09089724909794267,
+          0.2058329448964223
+        ],
+        "optimistic_ci": [
+          0.10249485707769786,
+          0.20979091724103321
+        ],
+        "conservative_interval_envelope": [
+          0.09089724909794267,
+          0.20979091724103321
+        ],
+        "interpretation": "meaningful_improvement",
+        "valid_only_mean": 0.1483287278690414,
+        "valid_only_ci": [
+          0.09474350631842263,
+          0.20711735585447266
+        ]
+      }
+    },
+    "protected.gpt-5-mini": {
+      "policies": {
+        "uniform": {
+          "valid_only_mean": 0.4768220919946925,
+          "lower_mean": 0.4768220919946925,
+          "upper_mean": 0.4768220919946925,
+          "invalid": 0,
+          "valid": 200,
+          "best_responses": 200
+        },
+        "loss_weighted": {
+          "valid_only_mean": 0.47341214187519987,
+          "lower_mean": 0.47341214187519987,
+          "upper_mean": 0.47341214187519987,
+          "invalid": 0,
+          "valid": 200,
+          "best_responses": 200
+        },
+        "sse": {
+          "valid_only_mean": 0.44734099106512426,
+          "lower_mean": 0.44734099106512426,
+          "upper_mean": 0.44734099106512426,
+          "invalid": 0,
+          "valid": 200,
+          "best_responses": 200
+        },
+        "fitted_response": {
+          "valid_only_mean": 0.6151783511406824,
+          "lower_mean": 0.6151783511406824,
+          "upper_mean": 0.6151783511406824,
+          "invalid": 0,
+          "valid": 200,
+          "best_responses": 200
+        }
+      },
+      "fitted_minus_sse": {
+        "games": 20,
+        "pessimistic_mean": 0.16783736007555825,
+        "optimistic_mean": 0.16783736007555825,
+        "pessimistic_ci": [
+          0.11785483707970966,
+          0.22419317912664996
+        ],
+        "optimistic_ci": [
+          0.11785483707970966,
+          0.22419317912664996
+        ],
+        "conservative_interval_envelope": [
+          0.11785483707970966,
+          0.22419317912664996
+        ],
+        "interpretation": "meaningful_improvement",
+        "valid_only_mean": 0.16783736007555825,
+        "valid_only_ci": [
+          0.11785483707970966,
+          0.22419317912664996
+        ]
+      }
+    }
+  },
+  "no_new_api_calls": true,
+  "implementation_sha256": "2cb60963c6e674479eb3024741fd5111d5df9e42e26b8467392b0bc8fe771463"
+}

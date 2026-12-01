@@ -1,0 +1,15 @@
+{
+  "recorded_at": "2026-10-30T23:38:19.093240+00:00",
+  "authorization": "User explicitly requested raising the project cap to $10 and finishing the remaining 300 calibration calls.",
+  "previous_project_cap_usd": 5,
+  "project_cap_usd": 10,
+  "shared_local_cap_usd": 10,
+  "window": "trailing 24 hours, including all pilot/calibration spending and PA2 ledger usage",
+  "scientific_settings_unchanged": true,
+  "prior_completed": 300,
+  "source_sha256": {
+    "calibration_client.py": "0c462812fec2232ced7099fe6b3c2477a1287062615349e031f652c7118a6f3e",
+    "Start-Calibration.ps1": "1d4ef1b97958b82daaa32809b2566f7d6add962a3c8a22a86f4e6dfa7ca2a087",
+    "test_calibration_client.py": "467532f87a67f41ae2476e6f154fd0d68e6cfabb76395c4263a7eb9508119618"
+  }
+}

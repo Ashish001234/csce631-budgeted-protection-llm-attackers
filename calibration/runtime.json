@@ -1,0 +1,15 @@
+{
+  "recorded_at": "2026-10-30T23:23:39.846795+00:00",
+  "stage": "calibration",
+  "project_cap_usd": 5,
+  "shared_local_cap_usd": 10,
+  "window": "trailing 24 hours; includes pilot and PA2 local ledgers",
+  "max_concurrency": 4,
+  "request_settings": "Unchanged frozen settings",
+  "partial_fit_rule": "Provisional until all 600 planned responses collected; no held-out evaluation",
+  "source_sha256": {
+    "calibration_client.py": "80d72f62bc56af0e7bd9b8c8ebbfee32acfc8faaab12817e275db0d98ad0c5a9",
+    "Start-Calibration.ps1": "00069ae9be6cd7b7350d27cad2576c58f85ba2cd775f1d241e6b1354e119547b",
+    "test_calibration_client.py": "67d385f4897e19ddfb638a80d7e0be479c3a7edbfdc0386db67a27211599d452"
+  }
+}

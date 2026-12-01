@@ -1,0 +1,16 @@
+{
+  "recorded_at": "2026-10-30T23:53:18.475273+00:00",
+  "stage": "held_out_prepared_no_calls",
+  "max_concurrency": 4,
+  "project_cap_usd": 10,
+  "shared_local_cap_usd": 10,
+  "window": "Trailing 24 hours including pilot, calibration, evaluation and PA2 ledger spending",
+  "source_sha256": {
+    "evaluation_client.py": "1a638e53a437e2c1491421a7ed48548669a42af9c0703cd470791ea15edc7cda",
+    "calibration_client.py": "0c462812fec2232ced7099fe6b3c2477a1287062615349e031f652c7118a6f3e",
+    "Start-Evaluation.ps1": "a9504a75d25d7c4e59b38c2dcf0143ab0307df2e46c1ee80700a1599d50f5839",
+    "test_evaluation.py": "64af318b9f476917a9290f484e1ec3c0a3077b29273112c18b14eb3413f8750d"
+  },
+  "tests_passed": 33,
+  "no_interim_payoff_analysis": true
+}

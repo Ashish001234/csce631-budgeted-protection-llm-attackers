@@ -1,0 +1,24 @@
+{
+  "snapshot": {
+    "created_at": "2026-11-22T00:03:01.322907+00:00",
+    "events_sha256": "b1a8de321d9969d747d7f2b6c5e42b5a32e64baff46240bb5f15215c5c8ad0dd",
+    "manifest_sha256": "88fb5719ef9f9e490ab08831e367f2a492e1c944130b230ffcbe3039540f9399",
+    "policy_lock_sha256": "b06131ccd6fe0981fb148eb9b4904fe657714afc7f7ffaef08833803901d3e87",
+    "budget_sha256": "2f07e35d7d869b8c59789dcf0504313ebe2a9306c13e88d03f4efdaa474f31f2",
+    "audit_sha256": "ebc655e6bcb695ceefa3de9a5a172fb57af858e9a661a67845a63476640a414b",
+    "checks": {
+      "completed": 640,
+      "unique_attempts": 640,
+      "planned": 640,
+      "valid": 638,
+      "invalid": 2,
+      "transport_failures": 0,
+      "unfinished_attempts": 0,
+      "unknown_usage_reservations": 0,
+      "no_payoff_analysis_performed": true,
+      "all_checks_passed": true
+    },
+    "scope": "Completed follow-up dataset frozen before outcome analysis."
+  },
+  "sha256": "cbfaa8828c0ca7fca3c12c40f6ef2eae4393335d26a485a16aa42063aa5c18a2"
+}

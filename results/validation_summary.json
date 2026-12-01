@@ -1,0 +1,100 @@
+{
+  "date": "2026-10-30",
+  "kind": "Scripted offline validation ONLY; no LLM experiment results",
+  "tests_run": 16,
+  "tests_passed": true,
+  "development_games": 30,
+  "policy_evaluations": 120,
+  "max_coverage_feasibility_error": 1.7763568394002505e-15,
+  "max_mixture_reconstruction_error": 1.6653345369377348e-15,
+  "max_sse_best_response_violation": 1.1102230246251565e-16,
+  "failed_qr_starts": 0,
+  "total_qr_starts": 450,
+  "mean_development_values_at_known_lambda_4": {
+    "uniform": 0.4383185636038134,
+    "loss_weighted": 0.45736491195477796,
+    "sse": 0.4367164215485834,
+    "fitted_response": 0.4715512075211947
+  },
+  "parameter_recovery": [
+    {
+      "true_lambda": 0.0,
+      "estimated_lambda": 0.04561980494912555,
+      "choices": 60000.0,
+      "upper_boundary": false
+    },
+    {
+      "true_lambda": 1.0,
+      "estimated_lambda": 0.9983307549093103,
+      "choices": 60000.0,
+      "upper_boundary": false
+    },
+    {
+      "true_lambda": 4.0,
+      "estimated_lambda": 3.919791079360374,
+      "choices": 60000.0,
+      "upper_boundary": false
+    },
+    {
+      "true_lambda": 10.0,
+      "estimated_lambda": 10.081709574648626,
+      "choices": 60000.0,
+      "upper_boundary": false
+    }
+  ],
+  "planned_size_recovery": {
+    "true_lambda": 4,
+    "replicates": 30,
+    "choices_per_replicate": 300,
+    "mean_estimate": 3.9881568573546256,
+    "min_estimate": 3.130803386748127,
+    "max_estimate": 5.301043190007811,
+    "estimates": [
+      4.150648027422217,
+      4.347087924306251,
+      4.4164531746077405,
+      3.6552063469843294,
+      4.141664329790017,
+      3.6029633419929956,
+      3.800226359694482,
+      3.447763305282732,
+      4.451105000633719,
+      4.356250493102907,
+      4.514673240578788,
+      5.071675505971721,
+      3.9661159610444905,
+      3.9271937633194502,
+      3.6473353342022152,
+      5.301043190007811,
+      3.787936956091778,
+      3.419157360874076,
+      3.4152490122474237,
+      3.7466357659454963,
+      4.312611025377825,
+      3.2731002831653258,
+      4.058284105625471,
+      3.7503789808068744,
+      3.8932286535997003,
+      3.9215915721705974,
+      3.5072657996136014,
+      4.813705979405553,
+      3.8173515400250335,
+      3.130803386748127
+    ],
+    "note": "Monte Carlo development diagnostic, not a confidence interval or an LLM result"
+  },
+  "held_out_policy_evaluations": 0,
+  "project_llm_calls": 0,
+  "api_spend_usd": 0,
+  "versions": {
+    "python": "3.11.9",
+    "numpy": "2.4.3",
+    "scipy": "1.16.3"
+  },
+  "protocol_sha256": "21575c389089b6a6f99789003a82c70c5fbfba4fe7f1d10b5892c47d8ee83929",
+  "source_sha256": {
+    "security_game.py": "c95ebc3e0802d2820162d6c0225bf16933e81f18b3df8f1a3effe51abe16584a",
+    "test_security_game.py": "4a11c1fe23e17ae07b51d53f691cb4fcdd5eae04bf79cf88071c4db31259f8dd",
+    "run_validation.py": "d471e5c4bb5424fd44c9566eafbad675c32d6af49faee5973e647fb6767ab406"
+  }
+}

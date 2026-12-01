@@ -1,0 +1,12 @@
+{
+  "policy_entries": 160,
+  "unique_model_game_policy_cells": 160,
+  "planned_calls": 1600,
+  "max_mixture_error": 1.1102230246251565e-15,
+  "optimizer_starts": 600,
+  "failed_optimizer_starts": 0,
+  "all_constraints_passed": true,
+  "held_out_api_calls": 0,
+  "numpy_version": "2.4.3",
+  "scipy_version": "1.16.3"
+}

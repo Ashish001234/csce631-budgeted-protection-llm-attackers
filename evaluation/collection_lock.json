@@ -1,0 +1,25 @@
+{
+  "snapshot": {
+    "created_at": "2026-11-02T04:06:28.797741+00:00",
+    "events_sha256": "61630af73abfb1bb86a60c0b86e77c64bd3ed316a8717f6d1cfebe4608d036db",
+    "manifest_sha256": "607477ee4cc0e5f3d853da64277878d1746ee917832e94251abad2eca7c66091",
+    "policy_lock_sha256": "53bacce7ebdba20da4d9a0e6897f4bed6a73c5944ab55f90c436e8b7099004e5",
+    "budget_sha256": "6b955c19235669059da9ee90dd9e18912c79c16e49fdfe6eb661779052db6bf7",
+    "audit_sha256": "60c2a6b22e518f28940cfb3fdcbbf8848e5ec544f591a92311abd05f14ff132a",
+    "checks": {
+      "completed": 1600,
+      "unique_attempts": 1600,
+      "cells": 160,
+      "repeats_per_cell": 10,
+      "valid": 1595,
+      "invalid": 5,
+      "transport_failures": 0,
+      "unfinished_attempts": 0,
+      "unknown_usage_reservations": 0,
+      "all_checks_passed": true,
+      "no_payoff_analysis_performed": true
+    },
+    "scope": "Completed held-out dataset frozen before outcome analysis."
+  },
+  "sha256": "7c7ac05c65acb738fe6c04b98d5e3a2ebd047ad330d09bcc1a544cbe3529a61b"
+}

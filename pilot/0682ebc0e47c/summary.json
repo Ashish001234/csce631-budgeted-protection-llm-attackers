@@ -1,0 +1,37 @@
+{
+  "stage": "development_pilot",
+  "updated_at": "2026-10-30T23:19:29.806021+00:00",
+  "planned_calls": 24,
+  "completed_calls": 24,
+  "unfinished_attempts": 0,
+  "models": {
+    "protected.Claude Sonnet 4.5": {
+      "attempts_completed": 12,
+      "valid": 12,
+      "invalid": 0,
+      "statuses": {
+        "ok": 12
+      },
+      "returned_models": [
+        "Claude Sonnet 4.5",
+        "protected.Claude Sonnet 4.5"
+      ]
+    },
+    "protected.gpt-5-mini": {
+      "attempts_completed": 12,
+      "valid": 12,
+      "invalid": 0,
+      "statuses": {
+        "ok": 12
+      },
+      "returned_models": [
+        "gpt-5-mini",
+        "protected.gpt-5-mini"
+      ]
+    }
+  },
+  "known_usage_estimated_usd": 0.254172,
+  "unknown_usage_reserved_usd": 0,
+  "cost_note": "Estimates at configured rates, not a verified gateway bill. Shared quota is enforced by gateway.",
+  "held_out_calls": 0
+}

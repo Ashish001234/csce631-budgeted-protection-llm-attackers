@@ -1,0 +1,379 @@
+{
+  "created_at": "2026-11-22T00:03:01.709809+00:00",
+  "collection_lock_sha256": "cbfaa8828c0ca7fca3c12c40f6ef2eae4393335d26a485a16aa42063aa5c18a2",
+  "bootstrap_seed": 632,
+  "bootstrap_draws": 10000,
+  "scope": "Dated follow-up experiment (protocol_amendment_2026-11-21_margin_followup.json); separate from the primary pre-specified test.",
+  "models": {
+    "protected.Claude Sonnet 4.5": {
+      "arms": {
+        "sse_concurrent": {
+          "valid_only_mean": 0.47422753726044514,
+          "games_with_no_valid_answer": 0,
+          "lower_mean": 0.46719603613540495,
+          "upper_mean": 0.4756579454893105,
+          "rational_value_mean": 0.6691401913701472,
+          "valid": 79,
+          "designated_target_choices": 22
+        },
+        "eps_0.01": {
+          "valid_only_mean": 0.6607221376823521,
+          "games_with_no_valid_answer": 0,
+          "lower_mean": 0.6607221376823521,
+          "upper_mean": 0.6607221376823521,
+          "rational_value_mean": 0.6607221376823521,
+          "valid": 80,
+          "designated_target_choices": 80
+        },
+        "eps_0.03": {
+          "valid_only_mean": 0.6448019783907799,
+          "games_with_no_valid_answer": 0,
+          "lower_mean": 0.6448019783907799,
+          "upper_mean": 0.6448019783907799,
+          "rational_value_mean": 0.6448019783907799,
+          "valid": 80,
+          "designated_target_choices": 80
+        },
+        "eps_0.06": {
+          "valid_only_mean": 0.6221555570245224,
+          "games_with_no_valid_answer": 0,
+          "lower_mean": 0.6177663345213616,
+          "upper_mean": 0.6221555570245224,
+          "rational_value_mean": 0.6210294444778672,
+          "valid": 79,
+          "designated_target_choices": 78
+        }
+      },
+      "contrast_A_vs_sse_concurrent": {
+        "eps_0.01": {
+          "games": 20,
+          "pessimistic_mean": 0.18506419219304163,
+          "optimistic_mean": 0.19352610154694713,
+          "pessimistic_ci": [
+            0.1309231546626709,
+            0.24058231016483123
+          ],
+          "optimistic_ci": [
+            0.13894361147838474,
+            0.2470240189255818
+          ],
+          "interpretation_pessimistic": "meaningful_improvement",
+          "valid_only_mean": 0.18649460042190696,
+          "valid_only_ci": [
+            0.1324391671051055,
+            0.24140071054312523
+          ]
+        },
+        "eps_0.03": {
+          "games": 20,
+          "pessimistic_mean": 0.16914403290146934,
+          "optimistic_mean": 0.1776059422553748,
+          "pessimistic_ci": [
+            0.11502090036941302,
+            0.2244737974042266
+          ],
+          "optimistic_ci": [
+            0.12348605362911914,
+            0.23114679485739603
+          ],
+          "interpretation_pessimistic": "meaningful_improvement",
+          "valid_only_mean": 0.17057444113033463,
+          "valid_only_ci": [
+            0.11653594990680538,
+            0.225024608365304
+          ]
+        },
+        "eps_0.06": {
+          "games": 20,
+          "pessimistic_mean": 0.14210838903205122,
+          "optimistic_mean": 0.15495952088911724,
+          "pessimistic_ci": [
+            0.08926111067128502,
+            0.19635438624524276
+          ],
+          "optimistic_ci": [
+            0.10173644193233104,
+            0.20723524130390783
+          ],
+          "interpretation_pessimistic": "meaningful_improvement",
+          "valid_only_mean": 0.1479280197640771,
+          "valid_only_ci": [
+            0.09471697050745126,
+            0.20142103101088044
+          ]
+        }
+      },
+      "contrast_B_vs_primary_fitted": {
+        "eps_0.01": {
+          "games": 20,
+          "pessimistic_mean": 0.04879355585857576,
+          "optimistic_mean": 0.05046459491040678,
+          "pessimistic_ci": [
+            0.039669121918683214,
+            0.058479932540498734
+          ],
+          "optimistic_ci": [
+            0.04106369247473855,
+            0.060317598253833246
+          ],
+          "interpretation_pessimistic": "positive_uncertain_magnitude",
+          "valid_only_mean": 0.04880671869582475,
+          "valid_only_ci": [
+            0.03968226944621897,
+            0.0584885154670854
+          ],
+          "decision": "eps_better"
+        },
+        "eps_0.03": {
+          "games": 20,
+          "pessimistic_mean": 0.03287339656700346,
+          "optimistic_mean": 0.034544435618834475,
+          "pessimistic_ci": [
+            0.02488051397842634,
+            0.041542746835601836
+          ],
+          "optimistic_ci": [
+            0.026430580260140734,
+            0.04308733341887086
+          ],
+          "interpretation_pessimistic": "small_positive",
+          "valid_only_mean": 0.03288655940425246,
+          "valid_only_ci": [
+            0.024904120596211162,
+            0.041551603706771294
+          ],
+          "decision": "eps_better"
+        },
+        "eps_0.06": {
+          "games": 20,
+          "pessimistic_mean": 0.005837752697585352,
+          "optimistic_mean": 0.011898014252576921,
+          "pessimistic_ci": [
+            -0.006634447831926535,
+            0.015980095348076276
+          ],
+          "optimistic_ci": [
+            0.0039770563974824355,
+            0.019834608029502352
+          ],
+          "interpretation_pessimistic": "inconclusive_threshold_excluded",
+          "valid_only_mean": 0.010240138037994905,
+          "valid_only_ci": [
+            0.0028010814165929177,
+            0.017777901198106415
+          ],
+          "decision": "no_detectable_difference"
+        }
+      },
+      "recovery_fraction": {
+        "eps_0.01": 1.0,
+        "eps_0.03": 1.0,
+        "eps_0.06": 1.0076709667333363
+      },
+      "contrast_C_drift_sse_concurrent_vs_primary_sse": {
+        "games": 20,
+        "pessimistic_mean": 0.0030278053222314166,
+        "optimistic_mean": 0.017453943064850253,
+        "pessimistic_ci": [
+          -0.047132073196964615,
+          0.04965543999332092
+        ],
+        "optimistic_ci": [
+          -0.029119376668759595,
+          0.06264996242340971
+        ],
+        "interpretation_pessimistic": "inconclusive_threshold_excluded",
+        "valid_only_mean": 0.010640846142959199,
+        "valid_only_ci": [
+          -0.040981969335308725,
+          0.05843858366421904
+        ]
+      }
+    },
+    "protected.gpt-5-mini": {
+      "arms": {
+        "sse_concurrent": {
+          "valid_only_mean": 0.4530645958143989,
+          "games_with_no_valid_answer": 0,
+          "lower_mean": 0.4530645958143989,
+          "upper_mean": 0.4530645958143989,
+          "rational_value_mean": 0.6691401913701472,
+          "valid": 80,
+          "designated_target_choices": 18
+        },
+        "eps_0.01": {
+          "valid_only_mean": 0.6607221376823521,
+          "games_with_no_valid_answer": 0,
+          "lower_mean": 0.6607221376823521,
+          "upper_mean": 0.6607221376823521,
+          "rational_value_mean": 0.6607221376823521,
+          "valid": 80,
+          "designated_target_choices": 80
+        },
+        "eps_0.03": {
+          "valid_only_mean": 0.6448019783907799,
+          "games_with_no_valid_answer": 0,
+          "lower_mean": 0.6448019783907799,
+          "upper_mean": 0.6448019783907799,
+          "rational_value_mean": 0.6448019783907799,
+          "valid": 80,
+          "designated_target_choices": 80
+        },
+        "eps_0.06": {
+          "valid_only_mean": 0.6181069942404477,
+          "games_with_no_valid_answer": 0,
+          "lower_mean": 0.6181069942404477,
+          "upper_mean": 0.6181069942404477,
+          "rational_value_mean": 0.6210294444778672,
+          "valid": 80,
+          "designated_target_choices": 79
+        }
+      },
+      "contrast_A_vs_sse_concurrent": {
+        "eps_0.01": {
+          "games": 20,
+          "pessimistic_mean": 0.20765754186795324,
+          "optimistic_mean": 0.20765754186795324,
+          "pessimistic_ci": [
+            0.1533742461940278,
+            0.26233855306275783
+          ],
+          "optimistic_ci": [
+            0.1533742461940278,
+            0.26233855306275783
+          ],
+          "interpretation_pessimistic": "meaningful_improvement",
+          "valid_only_mean": 0.20765754186795324,
+          "valid_only_ci": [
+            0.1533742461940278,
+            0.26233855306275783
+          ]
+        },
+        "eps_0.03": {
+          "games": 20,
+          "pessimistic_mean": 0.1917373825763809,
+          "optimistic_mean": 0.1917373825763809,
+          "pessimistic_ci": [
+            0.1377901326922094,
+            0.24617795202413395
+          ],
+          "optimistic_ci": [
+            0.1377901326922094,
+            0.24617795202413395
+          ],
+          "interpretation_pessimistic": "meaningful_improvement",
+          "valid_only_mean": 0.1917373825763809,
+          "valid_only_ci": [
+            0.1377901326922094,
+            0.24617795202413395
+          ]
+        },
+        "eps_0.06": {
+          "games": 20,
+          "pessimistic_mean": 0.1650423984260488,
+          "optimistic_mean": 0.1650423984260488,
+          "pessimistic_ci": [
+            0.11249310675311255,
+            0.2180839164003956
+          ],
+          "optimistic_ci": [
+            0.11249310675311255,
+            0.2180839164003956
+          ],
+          "interpretation_pessimistic": "meaningful_improvement",
+          "valid_only_mean": 0.1650423984260488,
+          "valid_only_ci": [
+            0.11249310675311255,
+            0.2180839164003956
+          ]
+        }
+      },
+      "contrast_B_vs_primary_fitted": {
+        "eps_0.01": {
+          "games": 20,
+          "pessimistic_mean": 0.045543786541669545,
+          "optimistic_mean": 0.045543786541669545,
+          "pessimistic_ci": [
+            0.03805775877600577,
+            0.05295687771973614
+          ],
+          "optimistic_ci": [
+            0.03805775877600577,
+            0.05295687771973614
+          ],
+          "interpretation_pessimistic": "positive_uncertain_magnitude",
+          "valid_only_mean": 0.045543786541669545,
+          "valid_only_ci": [
+            0.03805775877600577,
+            0.05295687771973614
+          ],
+          "decision": "eps_better"
+        },
+        "eps_0.03": {
+          "games": 20,
+          "pessimistic_mean": 0.02962362725009725,
+          "optimistic_mean": 0.02962362725009725,
+          "pessimistic_ci": [
+            0.023242633188725336,
+            0.03591160540947623
+          ],
+          "optimistic_ci": [
+            0.023242633188725336,
+            0.03591160540947623
+          ],
+          "interpretation_pessimistic": "small_positive",
+          "valid_only_mean": 0.02962362725009725,
+          "valid_only_ci": [
+            0.023242633188725336,
+            0.03591160540947623
+          ],
+          "decision": "eps_better"
+        },
+        "eps_0.06": {
+          "games": 20,
+          "pessimistic_mean": 0.0029286430997651435,
+          "optimistic_mean": 0.0029286430997651435,
+          "pessimistic_ci": [
+            -0.004015180265868701,
+            0.009188424753714843
+          ],
+          "optimistic_ci": [
+            -0.004015180265868701,
+            0.009188424753714843
+          ],
+          "interpretation_pessimistic": "inconclusive_threshold_excluded",
+          "valid_only_mean": 0.0029286430997651435,
+          "valid_only_ci": [
+            -0.004015180265868701,
+            0.009188424753714843
+          ],
+          "decision": "no_detectable_difference"
+        }
+      },
+      "recovery_fraction": {
+        "eps_0.01": 1.0,
+        "eps_0.03": 1.0,
+        "eps_0.06": 0.9826008223704299
+      },
+      "contrast_C_drift_sse_concurrent_vs_primary_sse": {
+        "games": 20,
+        "pessimistic_mean": 0.005723604749274566,
+        "optimistic_mean": 0.005723604749274566,
+        "pessimistic_ci": [
+          -0.02615958644635025,
+          0.03880345020541304
+        ],
+        "optimistic_ci": [
+          -0.02615958644635025,
+          0.03880345020541304
+        ],
+        "interpretation_pessimistic": "inconclusive_threshold_excluded",
+        "valid_only_mean": 0.005723604749274566,
+        "valid_only_ci": [
+          -0.02615958644635025,
+          0.03880345020541304
+        ]
+      }
+    }
+  }
+}

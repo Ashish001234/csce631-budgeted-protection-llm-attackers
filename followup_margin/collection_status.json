@@ -1,0 +1,25 @@
+{
+  "updated_at": "2026-11-21T22:32:05.150037+00:00",
+  "planned": 640,
+  "completed": 640,
+  "unfinished_attempts": 0,
+  "models": {
+    "protected.gpt-5-mini": {
+      "completed": 320,
+      "valid": 320,
+      "invalid": 0
+    },
+    "protected.Claude Sonnet 4.5": {
+      "completed": 320,
+      "valid": 318,
+      "invalid": 2
+    }
+  },
+  "followup_lifetime_estimated_or_reserved_usd": 9.126033000000008,
+  "rolling_project_estimated_or_reserved_usd": 9.126033000000008,
+  "rolling_other_local_usd": 0,
+  "available_before_next_reservation_usd": 0.8739669999999915,
+  "unknown_usage_reservations": 0,
+  "stop_reason": "completed",
+  "no_interim_payoff_analysis": true
+}

@@ -1,0 +1,12 @@
+{
+  "completed": 640,
+  "unique_attempts": 640,
+  "planned": 640,
+  "valid": 638,
+  "invalid": 2,
+  "transport_failures": 0,
+  "unfinished_attempts": 0,
+  "unknown_usage_reservations": 0,
+  "no_payoff_analysis_performed": true,
+  "all_checks_passed": true
+}

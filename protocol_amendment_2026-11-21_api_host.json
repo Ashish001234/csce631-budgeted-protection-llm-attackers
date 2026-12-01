@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-21",
+  "scope": "Transport only, for the margin follow-up collection. No API call had been made in the follow-up when this was written.",
+  "reason": "The browser host chat.tamu.ai no longer accepts scripted requests behind its Cloudflare login (first seen in PA4 on 2026-11-16). The follow-up's first health check returned HTTP 401 there with a fresh cookie.",
+  "change": "Requests go to TAMU's API host for scripts, https://chat-api.tamu.ai/api, authenticated with the personal API key only (surrounding spaces and quotes stripped). No cookie is sent. Implemented in margin_api_host.py, which patches the host, credential and health check at runtime and then runs margin_client.py.",
+  "unchanged": "Same TAMU account and model routes, same request bodies, prompts, decoding settings, strict parser, budget ledger and trial manifest. All hash-locked files (collection_client.py, margin_client.py, prepare_margin.py, the follow-up amendment and policy lock) are unchanged and still verified before any call.",
+  "primary_study": "The primary study (October 30 to November 2) used chat.tamu.ai with cookie authentication; this difference in host is one more reason contrasts against primary-study data are treated as cross-session."
+}

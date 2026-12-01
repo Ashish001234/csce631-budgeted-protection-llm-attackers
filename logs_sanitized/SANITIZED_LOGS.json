@@ -1,0 +1,18 @@
+{
+  "calibration_responses.csv": {
+    "rows": 600,
+    "source_events_sha256": "adef7bd1c3481cfcdc70d1d0716ccc7e1e62accece6e970fe9a985e6cba53ab7",
+    "csv_sha256": "22373d58f1f60c3905c64d598b01ad7a85126f322a8ef1f10b4ecb3798ecb1df"
+  },
+  "held_out_responses.csv": {
+    "rows": 1600,
+    "source_events_sha256": "61630af73abfb1bb86a60c0b86e77c64bd3ed316a8717f6d1cfebe4608d036db",
+    "csv_sha256": "81b3251e65f7976b1da8b7e0fcdde11b9d8018b9ea956f2da33aa995c3174448"
+  },
+  "followup_margin_responses.csv": {
+    "rows": 640,
+    "source_events_sha256": "b1a8de321d9969d747d7f2b6c5e42b5a32e64baff46240bb5f15215c5c8ad0dd",
+    "csv_sha256": "da330273e4bfc70e987c17ceb2cf5781b2c49d21a98260375bbe06e8e3c78201"
+  },
+  "note": "raw_response removed (it contains embedded model reasoning for many Sonnet calls). Original event logs are locked locally and available on request."
+}

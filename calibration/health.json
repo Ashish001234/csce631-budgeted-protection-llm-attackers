@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-10-30T23:38:48.734148+00:00",
+  "inference_calls": 0,
+  "cookie_expiry_utc": "2026-10-31T22:48:38+00:00",
+  "cookie_expired": false,
+  "http_status": 200,
+  "requested_routes": {
+    "protected.Claude Sonnet 4.5": true,
+    "protected.gpt-5-mini": true
+  },
+  "status": "ok"
+}

@@ -1,0 +1,9 @@
+{
+  "date": "2026-10-30",
+  "base_protocol": "protocol_v1.json (unchanged)",
+  "stage": "Development pilot only; 3 calls observed, no calibration or held-out calls",
+  "reason": "Sonnet gateway puts a complete leading <think>...</think> envelope in content before the final JSON. The initial strict raw-content parser marked that response invalid.",
+  "change": "Retain raw response and its strict-parser result. If and only if content begins with exactly one complete <think>...</think> block, separate that transport envelope and strictly parse the remaining final answer. Missing, nested or repeated envelopes remain invalid. Do not strip Markdown, search for embedded JSON, repair JSON, or infer a target from reasoning.",
+  "accounting": "Original pilot 15c52e80f470 remains unchanged, with 2 valid GPT calls and 1 invalid Sonnet call. A separately hashed pilot config records the new transport. Costs from both pilot versions share one ledger.",
+  "scope": "No change to the +0.05 hypothesis, statistical decision rules, game splits, or held-out evaluation. This documented transport convention must be included in the main-study model/prompt lock before calibration."
+}

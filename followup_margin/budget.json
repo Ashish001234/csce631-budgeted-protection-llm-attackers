@@ -1,0 +1,3842 @@
+[
+  {
+    "trial_id": "5a841fc597157f67dd587715",
+    "started_at": "2026-11-21T22:09:09.671564+00:00",
+    "reserved_or_estimated_usd": 0.017361,
+    "usage_known": true
+  },
+  {
+    "trial_id": "de28f50af00e99a19a0eaf86",
+    "started_at": "2026-11-21T22:09:09.690562+00:00",
+    "reserved_or_estimated_usd": 0.019086,
+    "usage_known": true
+  },
+  {
+    "trial_id": "27e42f8d15474dd403fb1396",
+    "started_at": "2026-11-21T22:09:09.750570+00:00",
+    "reserved_or_estimated_usd": 0.012483,
+    "usage_known": true
+  },
+  {
+    "trial_id": "01179ae508af2fdb68fc1c42",
+    "started_at": "2026-11-21T22:09:09.778115+00:00",
+    "reserved_or_estimated_usd": 0.011046,
+    "usage_known": true
+  },
+  {
+    "trial_id": "68ad518b4802fbb5df1d4f8f",
+    "started_at": "2026-11-21T22:09:20.462646+00:00",
+    "reserved_or_estimated_usd": 0.012516,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9061683ab4b950839d4f60ce",
+    "started_at": "2026-11-21T22:09:21.055619+00:00",
+    "reserved_or_estimated_usd": 0.020097,
+    "usage_known": true
+  },
+  {
+    "trial_id": "628bc35a46e847a8ecb632bd",
+    "started_at": "2026-11-21T22:09:21.968855+00:00",
+    "reserved_or_estimated_usd": 0.013611,
+    "usage_known": true
+  },
+  {
+    "trial_id": "512ff587ce38f9cb5beb104c",
+    "started_at": "2026-11-21T22:09:22.799755+00:00",
+    "reserved_or_estimated_usd": 0.019164,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ac2955deac8f304ae957c356",
+    "started_at": "2026-11-21T22:09:29.210997+00:00",
+    "reserved_or_estimated_usd": 0.021681,
+    "usage_known": true
+  },
+  {
+    "trial_id": "356841ca4fd8e24c07fb8d3a",
+    "started_at": "2026-11-21T22:09:31.625342+00:00",
+    "reserved_or_estimated_usd": 0.011556,
+    "usage_known": true
+  },
+  {
+    "trial_id": "fb90af0c339c11bc7be1acf5",
+    "started_at": "2026-11-21T22:09:31.743148+00:00",
+    "reserved_or_estimated_usd": 0.015657,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6a0576e666b7dbca535884c0",
+    "started_at": "2026-11-21T22:09:32.854174+00:00",
+    "reserved_or_estimated_usd": 0.015312,
+    "usage_known": true
+  },
+  {
+    "trial_id": "da8673b67f3ced3531ae5ba5",
+    "started_at": "2026-11-21T22:09:40.700784+00:00",
+    "reserved_or_estimated_usd": 0.011559,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3ea98d5089e9e69e688fcf4f",
+    "started_at": "2026-11-21T22:09:41.214511+00:00",
+    "reserved_or_estimated_usd": 0.011601,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6622f1cffa870eb6f3b0f673",
+    "started_at": "2026-11-21T22:09:43.306295+00:00",
+    "reserved_or_estimated_usd": 0.011529,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9b9a857a248dc567e48743f5",
+    "started_at": "2026-11-21T22:09:43.359296+00:00",
+    "reserved_or_estimated_usd": 0.011121,
+    "usage_known": true
+  },
+  {
+    "trial_id": "b7f7931da8ef186e2ecab2ad",
+    "started_at": "2026-11-21T22:09:50.126497+00:00",
+    "reserved_or_estimated_usd": 0.017217,
+    "usage_known": true
+  },
+  {
+    "trial_id": "50a34b14ada28e6c7619bf87",
+    "started_at": "2026-11-21T22:09:50.888176+00:00",
+    "reserved_or_estimated_usd": 0.023937,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c53d7be7b4843334ca17e6ea",
+    "started_at": "2026-11-21T22:09:53.644113+00:00",
+    "reserved_or_estimated_usd": 0.019167,
+    "usage_known": true
+  },
+  {
+    "trial_id": "257364cfdb7fd99aa21e6df3",
+    "started_at": "2026-11-21T22:09:55.138505+00:00",
+    "reserved_or_estimated_usd": 0.016242,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2291ad7fad0770d1859317b4",
+    "started_at": "2026-11-21T22:09:59.132429+00:00",
+    "reserved_or_estimated_usd": 0.01212,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f7a96fa6a31c8ff096262c19",
+    "started_at": "2026-11-21T22:10:01.971443+00:00",
+    "reserved_or_estimated_usd": 0.010293,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9b46335a035728b06529ae98",
+    "started_at": "2026-11-21T22:10:02.792625+00:00",
+    "reserved_or_estimated_usd": 0.015891,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3a7a9e1547d7b921a6f75d0d",
+    "started_at": "2026-11-21T22:10:03.486463+00:00",
+    "reserved_or_estimated_usd": 0.012111,
+    "usage_known": true
+  },
+  {
+    "trial_id": "30ee0ccc75db3897d4f61e40",
+    "started_at": "2026-11-21T22:10:07.032302+00:00",
+    "reserved_or_estimated_usd": 0.010392,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9bfbd222206b16da28f2b600",
+    "started_at": "2026-11-21T22:10:09.887122+00:00",
+    "reserved_or_estimated_usd": 0.015279,
+    "usage_known": true
+  },
+  {
+    "trial_id": "20465368b5a481c1c49247fe",
+    "started_at": "2026-11-21T22:10:12.663268+00:00",
+    "reserved_or_estimated_usd": 0.013308,
+    "usage_known": true
+  },
+  {
+    "trial_id": "fa05bcede037aa7bc52a7870",
+    "started_at": "2026-11-21T22:10:14.091721+00:00",
+    "reserved_or_estimated_usd": 0.013338,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0cc83db6c8046169716fb3ee",
+    "started_at": "2026-11-21T22:10:14.408355+00:00",
+    "reserved_or_estimated_usd": 0.010497,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e5c6e0bdcfdedfe703d038e5",
+    "started_at": "2026-11-21T22:10:17.052458+00:00",
+    "reserved_or_estimated_usd": 0.013011,
+    "usage_known": true
+  },
+  {
+    "trial_id": "8772fff0fdca50252706ba70",
+    "started_at": "2026-11-21T22:10:19.076491+00:00",
+    "reserved_or_estimated_usd": 0.016275,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2cea9308342bd88e1593bbdd",
+    "started_at": "2026-11-21T22:10:23.425180+00:00",
+    "reserved_or_estimated_usd": 0.014181,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e72453d0236d58efb496d103",
+    "started_at": "2026-11-21T22:10:25.175694+00:00",
+    "reserved_or_estimated_usd": 0.020982,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9cfa16dfd562942c50acb2c7",
+    "started_at": "2026-11-21T22:10:26.921403+00:00",
+    "reserved_or_estimated_usd": 0.015591,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a1472e7820f786cb532fa735",
+    "started_at": "2026-11-21T22:10:27.253959+00:00",
+    "reserved_or_estimated_usd": 0.017151,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a0b4ede52da589d98e0c382a",
+    "started_at": "2026-11-21T22:10:34.524464+00:00",
+    "reserved_or_estimated_usd": 0.014706,
+    "usage_known": true
+  },
+  {
+    "trial_id": "738c2ed8a0fbf5467a1067d9",
+    "started_at": "2026-11-21T22:10:34.797196+00:00",
+    "reserved_or_estimated_usd": 0.012432,
+    "usage_known": true
+  },
+  {
+    "trial_id": "eb39d2c44ef75b930f1a99c1",
+    "started_at": "2026-11-21T22:10:37.663752+00:00",
+    "reserved_or_estimated_usd": 0.011487,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6ccb80e959e288622baf9597",
+    "started_at": "2026-11-21T22:10:40.851385+00:00",
+    "reserved_or_estimated_usd": 0.011196,
+    "usage_known": true
+  },
+  {
+    "trial_id": "79ea0f2ec186162fed4b0b42",
+    "started_at": "2026-11-21T22:10:42.292258+00:00",
+    "reserved_or_estimated_usd": 0.012561,
+    "usage_known": true
+  },
+  {
+    "trial_id": "edd43cbaad91d5be855b595d",
+    "started_at": "2026-11-21T22:10:44.507666+00:00",
+    "reserved_or_estimated_usd": 0.012993,
+    "usage_known": true
+  },
+  {
+    "trial_id": "56612ea096dde5e0bb659dc1",
+    "started_at": "2026-11-21T22:10:46.108833+00:00",
+    "reserved_or_estimated_usd": 0.012783,
+    "usage_known": true
+  },
+  {
+    "trial_id": "bc38b58a773231efaf000ea3",
+    "started_at": "2026-11-21T22:10:49.325833+00:00",
+    "reserved_or_estimated_usd": 0.012876,
+    "usage_known": true
+  },
+  {
+    "trial_id": "90e986ca42d8951114e41a2c",
+    "started_at": "2026-11-21T22:10:53.600763+00:00",
+    "reserved_or_estimated_usd": 0.009333,
+    "usage_known": true
+  },
+  {
+    "trial_id": "4fa6baca70dadbbe96fe7f6e",
+    "started_at": "2026-11-21T22:10:56.142135+00:00",
+    "reserved_or_estimated_usd": 0.01029,
+    "usage_known": true
+  },
+  {
+    "trial_id": "7c11dbe5b9367aa18cd4a9bb",
+    "started_at": "2026-11-21T22:10:56.943841+00:00",
+    "reserved_or_estimated_usd": 0.012279,
+    "usage_known": true
+  },
+  {
+    "trial_id": "672ed6f7bcdb91f985a43600",
+    "started_at": "2026-11-21T22:10:58.663837+00:00",
+    "reserved_or_estimated_usd": 0.016152,
+    "usage_known": true
+  },
+  {
+    "trial_id": "7e5c5988d0176be1672d74a4",
+    "started_at": "2026-11-21T22:10:58.739354+00:00",
+    "reserved_or_estimated_usd": 0.027807,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9ff25c0e8058a89f8814dcc5",
+    "started_at": "2026-11-21T22:11:01.514006+00:00",
+    "reserved_or_estimated_usd": 0.012246,
+    "usage_known": true
+  },
+  {
+    "trial_id": "377fe22529374daa251b1881",
+    "started_at": "2026-11-21T22:11:06.502543+00:00",
+    "reserved_or_estimated_usd": 0.01161,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5bf31a970bdd5c57d96bc8ff",
+    "started_at": "2026-11-21T22:11:07.724279+00:00",
+    "reserved_or_estimated_usd": 0.015294,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f8cb2dc932c4f185df059cc2",
+    "started_at": "2026-11-21T22:11:11.199875+00:00",
+    "reserved_or_estimated_usd": 0.016242,
+    "usage_known": true
+  },
+  {
+    "trial_id": "cc600da004402612a1947639",
+    "started_at": "2026-11-21T22:11:12.102618+00:00",
+    "reserved_or_estimated_usd": 0.012771,
+    "usage_known": true
+  },
+  {
+    "trial_id": "4b549a23b7f230377b813331",
+    "started_at": "2026-11-21T22:11:14.884644+00:00",
+    "reserved_or_estimated_usd": 0.017232,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5ce0f72f02cff3919a966988",
+    "started_at": "2026-11-21T22:11:17.297956+00:00",
+    "reserved_or_estimated_usd": 0.014331,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ad558744433170d4dec5e744",
+    "started_at": "2026-11-21T22:11:20.125072+00:00",
+    "reserved_or_estimated_usd": 0.012498,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a0f9144120b23af66531d8c7",
+    "started_at": "2026-11-21T22:11:20.437698+00:00",
+    "reserved_or_estimated_usd": 0.011487,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e4725974c9a7026618f000c8",
+    "started_at": "2026-11-21T22:11:24.415644+00:00",
+    "reserved_or_estimated_usd": 0.011106,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e301d679fb8a72a76e6e38ca",
+    "started_at": "2026-11-21T22:11:26.251511+00:00",
+    "reserved_or_estimated_usd": 0.013956,
+    "usage_known": true
+  },
+  {
+    "trial_id": "499eb3640a78a7b82fc39ecf",
+    "started_at": "2026-11-21T22:11:27.815965+00:00",
+    "reserved_or_estimated_usd": 0.015279,
+    "usage_known": true
+  },
+  {
+    "trial_id": "55b9d1b72321f0287269c5ca",
+    "started_at": "2026-11-21T22:11:29.348233+00:00",
+    "reserved_or_estimated_usd": 0.018192,
+    "usage_known": true
+  },
+  {
+    "trial_id": "82d3eccda6dbd5b87fcb4282",
+    "started_at": "2026-11-21T22:11:33.018828+00:00",
+    "reserved_or_estimated_usd": 0.015297,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ca580a2a7a64df967ace7cff",
+    "started_at": "2026-11-21T22:11:36.130260+00:00",
+    "reserved_or_estimated_usd": 0.011358,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a3ce389b0845601bb2746ee4",
+    "started_at": "2026-11-21T22:11:37.662446+00:00",
+    "reserved_or_estimated_usd": 0.020982,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f43a22c0d53207f376881d4d",
+    "started_at": "2026-11-21T22:11:38.092138+00:00",
+    "reserved_or_estimated_usd": 0.011601,
+    "usage_known": true
+  },
+  {
+    "trial_id": "bfd56562fa263ac092527aa9",
+    "started_at": "2026-11-21T22:11:40.639979+00:00",
+    "reserved_or_estimated_usd": 0.012315,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a13df8f4fc38586c8cef81f6",
+    "started_at": "2026-11-21T22:11:45.622282+00:00",
+    "reserved_or_estimated_usd": 0.019137,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5fe5420550a72dad1593ad42",
+    "started_at": "2026-11-21T22:11:47.252422+00:00",
+    "reserved_or_estimated_usd": 0.013173,
+    "usage_known": true
+  },
+  {
+    "trial_id": "52a1ca5bf30959346bdd4a48",
+    "started_at": "2026-11-21T22:11:48.262057+00:00",
+    "reserved_or_estimated_usd": 0.011076,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5d0781845dd6b615abcd0d3a",
+    "started_at": "2026-11-21T22:11:50.483075+00:00",
+    "reserved_or_estimated_usd": 0.014451,
+    "usage_known": true
+  },
+  {
+    "trial_id": "79c81d54fffd13a41f11057c",
+    "started_at": "2026-11-21T22:11:53.113790+00:00",
+    "reserved_or_estimated_usd": 0.012678,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f355bdf878b7d567dfb2bcb7",
+    "started_at": "2026-11-21T22:11:58.594154+00:00",
+    "reserved_or_estimated_usd": 0.011874,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c0d67b15e0d49f4c20433585",
+    "started_at": "2026-11-21T22:11:58.653154+00:00",
+    "reserved_or_estimated_usd": 0.014349,
+    "usage_known": true
+  },
+  {
+    "trial_id": "fc030cc2bd5b054312f16f4f",
+    "started_at": "2026-11-21T22:12:01.395339+00:00",
+    "reserved_or_estimated_usd": 0.011565,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9a484cd4903db274e0e83c71",
+    "started_at": "2026-11-21T22:12:03.914164+00:00",
+    "reserved_or_estimated_usd": 0.014976,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d36ba4c1badc10f4ebf6f67e",
+    "started_at": "2026-11-21T22:12:06.557745+00:00",
+    "reserved_or_estimated_usd": 0.016287,
+    "usage_known": true
+  },
+  {
+    "trial_id": "b57cb2e29f6c089c9750ef66",
+    "started_at": "2026-11-21T22:12:07.851960+00:00",
+    "reserved_or_estimated_usd": 0.011472,
+    "usage_known": true
+  },
+  {
+    "trial_id": "8c2be13aca95a8866cbaa513",
+    "started_at": "2026-11-21T22:12:11.721021+00:00",
+    "reserved_or_estimated_usd": 0.013776,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6126f482e4e16fb17e4f2efd",
+    "started_at": "2026-11-21T22:12:13.476565+00:00",
+    "reserved_or_estimated_usd": 0.011442,
+    "usage_known": true
+  },
+  {
+    "trial_id": "82c7434f28cafe6f0eb83a5c",
+    "started_at": "2026-11-21T22:12:15.332933+00:00",
+    "reserved_or_estimated_usd": 0.014223,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a948efbc81e230b82679ff1e",
+    "started_at": "2026-11-21T22:12:15.567070+00:00",
+    "reserved_or_estimated_usd": 0.019122,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9fcd27fb1dfdb84eb99bb563",
+    "started_at": "2026-11-21T22:12:18.567408+00:00",
+    "reserved_or_estimated_usd": 0.016665,
+    "usage_known": true
+  },
+  {
+    "trial_id": "7802fab44cd27174ae7dbb42",
+    "started_at": "2026-11-21T22:12:23.149524+00:00",
+    "reserved_or_estimated_usd": 0.010728,
+    "usage_known": true
+  },
+  {
+    "trial_id": "486252d9934805a1a2de2723",
+    "started_at": "2026-11-21T22:12:24.022532+00:00",
+    "reserved_or_estimated_usd": 0.014541,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d83964439409de0d3ccc7646",
+    "started_at": "2026-11-21T22:12:25.363868+00:00",
+    "reserved_or_estimated_usd": 0.014091,
+    "usage_known": true
+  },
+  {
+    "trial_id": "922888bb2141065b3704b3b7",
+    "started_at": "2026-11-21T22:12:29.459396+00:00",
+    "reserved_or_estimated_usd": 0.019086,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e878bf7d5f2a11da70defec3",
+    "started_at": "2026-11-21T22:12:31.342598+00:00",
+    "reserved_or_estimated_usd": 0.009993,
+    "usage_known": true
+  },
+  {
+    "trial_id": "72767f6c3a7c3026cc728b5d",
+    "started_at": "2026-11-21T22:12:33.390314+00:00",
+    "reserved_or_estimated_usd": 0.014367,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f403addb476ce4df233b7e7a",
+    "started_at": "2026-11-21T22:12:35.095998+00:00",
+    "reserved_or_estimated_usd": 0.012342,
+    "usage_known": true
+  },
+  {
+    "trial_id": "61807f879b19b00d89cd12e4",
+    "started_at": "2026-11-21T22:12:38.193647+00:00",
+    "reserved_or_estimated_usd": 0.019035,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3f2962207fc71bfac64b64ab",
+    "started_at": "2026-11-21T22:12:39.142473+00:00",
+    "reserved_or_estimated_usd": 0.017217,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ace1b0e77b32bd64ad384104",
+    "started_at": "2026-11-21T22:12:40.185277+00:00",
+    "reserved_or_estimated_usd": 0.029682,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5e7c9c81444baf0edde332d0",
+    "started_at": "2026-11-21T22:12:41.268076+00:00",
+    "reserved_or_estimated_usd": 0.009666,
+    "usage_known": true
+  },
+  {
+    "trial_id": "57fda5865958e8445462bebc",
+    "started_at": "2026-11-21T22:12:46.815683+00:00",
+    "reserved_or_estimated_usd": 0.011472,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c6be5263b8df0203fb8fd280",
+    "started_at": "2026-11-21T22:12:48.220997+00:00",
+    "reserved_or_estimated_usd": 0.010389,
+    "usage_known": true
+  },
+  {
+    "trial_id": "66cbd9da3a2722a136b11e5d",
+    "started_at": "2026-11-21T22:12:48.476038+00:00",
+    "reserved_or_estimated_usd": 0.012216,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d0493def20b40ba1333eebfc",
+    "started_at": "2026-11-21T22:12:51.881460+00:00",
+    "reserved_or_estimated_usd": 0.015726,
+    "usage_known": true
+  },
+  {
+    "trial_id": "16bbb953fb5d930cc87c1736",
+    "started_at": "2026-11-21T22:12:53.936134+00:00",
+    "reserved_or_estimated_usd": 0.012141,
+    "usage_known": true
+  },
+  {
+    "trial_id": "4793d95b0076a88b002344e6",
+    "started_at": "2026-11-21T22:12:55.855895+00:00",
+    "reserved_or_estimated_usd": 0.014166,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a2c7ffa26f1dc9ab3a579130",
+    "started_at": "2026-11-21T22:12:59.885595+00:00",
+    "reserved_or_estimated_usd": 0.018291,
+    "usage_known": true
+  },
+  {
+    "trial_id": "27b7218518b9a8894db8f6ab",
+    "started_at": "2026-11-21T22:13:02.741047+00:00",
+    "reserved_or_estimated_usd": 0.016242,
+    "usage_known": true
+  },
+  {
+    "trial_id": "35dc58820ff2a43c084faa1a",
+    "started_at": "2026-11-21T22:13:04.267497+00:00",
+    "reserved_or_estimated_usd": 0.019134,
+    "usage_known": true
+  },
+  {
+    "trial_id": "4c223f647dcbe655e563b22c",
+    "started_at": "2026-11-21T22:13:05.452348+00:00",
+    "reserved_or_estimated_usd": 0.020097,
+    "usage_known": true
+  },
+  {
+    "trial_id": "cf64a826d4b0b49414a7dde3",
+    "started_at": "2026-11-21T22:13:12.323400+00:00",
+    "reserved_or_estimated_usd": 0.014367,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6af04aee46eaa55dec5df8cb",
+    "started_at": "2026-11-21T22:13:12.979549+00:00",
+    "reserved_or_estimated_usd": 0.027807,
+    "usage_known": true
+  },
+  {
+    "trial_id": "635bc59be13bbf2eb3ab763a",
+    "started_at": "2026-11-21T22:13:13.846856+00:00",
+    "reserved_or_estimated_usd": 0.016239,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f2084e78cc5cbb6868bfa3cd",
+    "started_at": "2026-11-21T22:13:14.845510+00:00",
+    "reserved_or_estimated_usd": 0.009177,
+    "usage_known": true
+  },
+  {
+    "trial_id": "49236e82101299106f40e08d",
+    "started_at": "2026-11-21T22:13:19.708159+00:00",
+    "reserved_or_estimated_usd": 0.015327,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c74914e2b3483356fd7324a4",
+    "started_at": "2026-11-21T22:13:20.935988+00:00",
+    "reserved_or_estimated_usd": 0.013551,
+    "usage_known": true
+  },
+  {
+    "trial_id": "24308f589e7a84b9f5396e77",
+    "started_at": "2026-11-21T22:13:21.627615+00:00",
+    "reserved_or_estimated_usd": 0.01524,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e398ab8d9dad15728cc7b0db",
+    "started_at": "2026-11-21T22:13:25.656919+00:00",
+    "reserved_or_estimated_usd": 0.015306,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d9d94403384def876820d96b",
+    "started_at": "2026-11-21T22:13:27.369475+00:00",
+    "reserved_or_estimated_usd": 0.013521,
+    "usage_known": true
+  },
+  {
+    "trial_id": "cf62eba61763b6c51df97a7a",
+    "started_at": "2026-11-21T22:13:28.282115+00:00",
+    "reserved_or_estimated_usd": 0.009432,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9d68e4476dd52cd7c142c97c",
+    "started_at": "2026-11-21T22:13:30.361487+00:00",
+    "reserved_or_estimated_usd": 0.021942,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f9bb6874f6d1feb5783fd1a8",
+    "started_at": "2026-11-21T22:13:32.742968+00:00",
+    "reserved_or_estimated_usd": 0.012315,
+    "usage_known": true
+  },
+  {
+    "trial_id": "48651a866e6b8937695965c0",
+    "started_at": "2026-11-21T22:13:33.601689+00:00",
+    "reserved_or_estimated_usd": 0.017061,
+    "usage_known": true
+  },
+  {
+    "trial_id": "bae77a5900b804ff85c1d343",
+    "started_at": "2026-11-21T22:13:39.122901+00:00",
+    "reserved_or_estimated_usd": 0.012618,
+    "usage_known": true
+  },
+  {
+    "trial_id": "31fc5a5a63f7dabbbb33354b",
+    "started_at": "2026-11-21T22:13:39.231417+00:00",
+    "reserved_or_estimated_usd": 0.014913,
+    "usage_known": true
+  },
+  {
+    "trial_id": "76f67f1820e7d272636c0fda",
+    "started_at": "2026-11-21T22:13:39.784662+00:00",
+    "reserved_or_estimated_usd": 0.018729,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c2f25b9f6af6bf8613dd0ebd",
+    "started_at": "2026-11-21T22:13:47.653079+00:00",
+    "reserved_or_estimated_usd": 0.009333,
+    "usage_known": true
+  },
+  {
+    "trial_id": "b2e8726499406286496fe8c5",
+    "started_at": "2026-11-21T22:13:48.612056+00:00",
+    "reserved_or_estimated_usd": 0.015336,
+    "usage_known": true
+  },
+  {
+    "trial_id": "395bd471a59ebee3f5fca25f",
+    "started_at": "2026-11-21T22:13:49.495606+00:00",
+    "reserved_or_estimated_usd": 0.015297,
+    "usage_known": true
+  },
+  {
+    "trial_id": "8670ba33f41bbe72d7306215",
+    "started_at": "2026-11-21T22:13:51.430666+00:00",
+    "reserved_or_estimated_usd": 0.016272,
+    "usage_known": true
+  },
+  {
+    "trial_id": "4899abfa4a952bb07d026ae0",
+    "started_at": "2026-11-21T22:13:52.902905+00:00",
+    "reserved_or_estimated_usd": 0.012399,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5933ce3ec22ae0447cd0e696",
+    "started_at": "2026-11-21T22:13:57.349704+00:00",
+    "reserved_or_estimated_usd": 0.012906,
+    "usage_known": true
+  },
+  {
+    "trial_id": "66421fe951c17367787af25c",
+    "started_at": "2026-11-21T22:13:58.383603+00:00",
+    "reserved_or_estimated_usd": 0.023952,
+    "usage_known": true
+  },
+  {
+    "trial_id": "191a7830508c68e25f53c272",
+    "started_at": "2026-11-21T22:13:59.111921+00:00",
+    "reserved_or_estimated_usd": 0.011487,
+    "usage_known": true
+  },
+  {
+    "trial_id": "054c7206a3f2ee0898347768",
+    "started_at": "2026-11-21T22:13:59.258446+00:00",
+    "reserved_or_estimated_usd": 0.015309,
+    "usage_known": true
+  },
+  {
+    "trial_id": "1fc0a90fbb8ab4490366885b",
+    "started_at": "2026-11-21T22:14:04.804678+00:00",
+    "reserved_or_estimated_usd": 0.013767,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5bc224bf68c3546b5be68a65",
+    "started_at": "2026-11-21T22:14:06.773082+00:00",
+    "reserved_or_estimated_usd": 0.013491,
+    "usage_known": true
+  },
+  {
+    "trial_id": "1e69533cb36cb2efb127c84e",
+    "started_at": "2026-11-21T22:14:09.097715+00:00",
+    "reserved_or_estimated_usd": 0.012831,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9cb33cbf4be976c4a6158946",
+    "started_at": "2026-11-21T22:14:10.706895+00:00",
+    "reserved_or_estimated_usd": 0.010716,
+    "usage_known": true
+  },
+  {
+    "trial_id": "17cf13dfb8ad3e1be0c850be",
+    "started_at": "2026-11-21T22:14:15.786002+00:00",
+    "reserved_or_estimated_usd": 0.017232,
+    "usage_known": true
+  },
+  {
+    "trial_id": "bb017ba818e943ed4f586eb7",
+    "started_at": "2026-11-21T22:14:16.564053+00:00",
+    "reserved_or_estimated_usd": 0.015297,
+    "usage_known": true
+  },
+  {
+    "trial_id": "083bd86cc566ce215f8e2df1",
+    "started_at": "2026-11-21T22:14:17.530996+00:00",
+    "reserved_or_estimated_usd": 0.016287,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d49f3e22077951e49e907c28",
+    "started_at": "2026-11-21T22:14:20.040134+00:00",
+    "reserved_or_estimated_usd": 0.014046,
+    "usage_known": true
+  },
+  {
+    "trial_id": "bd8e41531ba058cda5698245",
+    "started_at": "2026-11-21T22:14:23.655811+00:00",
+    "reserved_or_estimated_usd": 0.016257,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f49a1eb0672c060f476bcebf",
+    "started_at": "2026-11-21T22:14:24.686681+00:00",
+    "reserved_or_estimated_usd": 0.012993,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3ac2a0a51618ffe0663342ae",
+    "started_at": "2026-11-21T22:14:25.464729+00:00",
+    "reserved_or_estimated_usd": 0.017202,
+    "usage_known": true
+  },
+  {
+    "trial_id": "bc6637cd6c955e80a6b364ba",
+    "started_at": "2026-11-21T22:14:31.848362+00:00",
+    "reserved_or_estimated_usd": 0.013389,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e70be5cb9124c916f7f71955",
+    "started_at": "2026-11-21T22:14:32.067640+00:00",
+    "reserved_or_estimated_usd": 0.010401,
+    "usage_known": true
+  },
+  {
+    "trial_id": "966ac8f0d9175b110889e0b2",
+    "started_at": "2026-11-21T22:14:33.337437+00:00",
+    "reserved_or_estimated_usd": 0.014031,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0b2e0e3235a04c50002ec07c",
+    "started_at": "2026-11-21T22:14:33.413956+00:00",
+    "reserved_or_estimated_usd": 0.010389,
+    "usage_known": true
+  },
+  {
+    "trial_id": "7c9fa0a044d45a5169df17c7",
+    "started_at": "2026-11-21T22:14:37.849904+00:00",
+    "reserved_or_estimated_usd": 0.014319,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0d71c2e28a819f9d6c661f3b",
+    "started_at": "2026-11-21T22:14:38.071281+00:00",
+    "reserved_or_estimated_usd": 0.014466,
+    "usage_known": true
+  },
+  {
+    "trial_id": "50afb4cde9287d54e804c73f",
+    "started_at": "2026-11-21T22:14:39.706508+00:00",
+    "reserved_or_estimated_usd": 0.016272,
+    "usage_known": true
+  },
+  {
+    "trial_id": "4ed400a09bac05d900d19e3e",
+    "started_at": "2026-11-21T22:14:44.072543+00:00",
+    "reserved_or_estimated_usd": 0.013374,
+    "usage_known": true
+  },
+  {
+    "trial_id": "dfb7c19dbd32781d000a6cd3",
+    "started_at": "2026-11-21T22:14:47.008443+00:00",
+    "reserved_or_estimated_usd": 0.013896,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5b6f813057c55e5a2b533479",
+    "started_at": "2026-11-21T22:14:47.478507+00:00",
+    "reserved_or_estimated_usd": 0.016206,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9be6312171c187bea332da54",
+    "started_at": "2026-11-21T22:14:49.464204+00:00",
+    "reserved_or_estimated_usd": 0.01197,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5a999cd5a20632c0b2596fad",
+    "started_at": "2026-11-21T22:14:51.011190+00:00",
+    "reserved_or_estimated_usd": 0.018159,
+    "usage_known": true
+  },
+  {
+    "trial_id": "7fb5646d2c882a9d5dfc7e75",
+    "started_at": "2026-11-21T22:14:55.001569+00:00",
+    "reserved_or_estimated_usd": 0.026832,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6085902d965bcc58351ebea2",
+    "started_at": "2026-11-21T22:14:57.264352+00:00",
+    "reserved_or_estimated_usd": 0.019137,
+    "usage_known": true
+  },
+  {
+    "trial_id": "8b1f71b7b33fa95ca9009b57",
+    "started_at": "2026-11-21T22:15:00.168743+00:00",
+    "reserved_or_estimated_usd": 0.012474,
+    "usage_known": true
+  },
+  {
+    "trial_id": "874227aad783bbcaef05605a",
+    "started_at": "2026-11-21T22:15:00.864050+00:00",
+    "reserved_or_estimated_usd": 0.011796,
+    "usage_known": true
+  },
+  {
+    "trial_id": "71bf19134579fb6f663e9cfa",
+    "started_at": "2026-11-21T22:15:05.805529+00:00",
+    "reserved_or_estimated_usd": 0.020097,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a21e83d50e1c09f98ab688a9",
+    "started_at": "2026-11-21T22:15:07.015186+00:00",
+    "reserved_or_estimated_usd": 0.013806,
+    "usage_known": true
+  },
+  {
+    "trial_id": "8aa246970bd25111388b585b",
+    "started_at": "2026-11-21T22:15:10.085177+00:00",
+    "reserved_or_estimated_usd": 0.019146,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d400af053431af24e9e133ef",
+    "started_at": "2026-11-21T22:15:11.008670+00:00",
+    "reserved_or_estimated_usd": 0.013377,
+    "usage_known": true
+  },
+  {
+    "trial_id": "95457afd23a9ac4e78950144",
+    "started_at": "2026-11-21T22:15:14.786759+00:00",
+    "reserved_or_estimated_usd": 0.011457,
+    "usage_known": true
+  },
+  {
+    "trial_id": "8cc2e9e89a1f54bff37af7d1",
+    "started_at": "2026-11-21T22:15:17.405854+00:00",
+    "reserved_or_estimated_usd": 0.010191,
+    "usage_known": true
+  },
+  {
+    "trial_id": "37328bac14c305cfdb12f8ed",
+    "started_at": "2026-11-21T22:15:18.591743+00:00",
+    "reserved_or_estimated_usd": 0.022986,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e701e4f0db92f42bdd0595bd",
+    "started_at": "2026-11-21T22:15:19.729845+00:00",
+    "reserved_or_estimated_usd": 0.016755,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a014f007ebc690e539cd4469",
+    "started_at": "2026-11-21T22:15:20.708021+00:00",
+    "reserved_or_estimated_usd": 0.018159,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6d789b18a2e25395629a5456",
+    "started_at": "2026-11-21T22:15:21.434111+00:00",
+    "reserved_or_estimated_usd": 0.011745,
+    "usage_known": true
+  },
+  {
+    "trial_id": "28cc39f189e00a297c62e89b",
+    "started_at": "2026-11-21T22:15:24.931018+00:00",
+    "reserved_or_estimated_usd": 0.014271,
+    "usage_known": true
+  },
+  {
+    "trial_id": "fa9882af813db714f3d7a6aa",
+    "started_at": "2026-11-21T22:15:28.067525+00:00",
+    "reserved_or_estimated_usd": 0.013518,
+    "usage_known": true
+  },
+  {
+    "trial_id": "4e27ddda52216e12a505d2c4",
+    "started_at": "2026-11-21T22:15:30.587443+00:00",
+    "reserved_or_estimated_usd": 0.014337,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f533a7cf674d7de6118a9c38",
+    "started_at": "2026-11-21T22:15:30.756475+00:00",
+    "reserved_or_estimated_usd": 0.013053,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f1eda7f8073b5e831d08b60f",
+    "started_at": "2026-11-21T22:15:37.609810+00:00",
+    "reserved_or_estimated_usd": 0.010527,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2e3ce528eff4884457fb11d7",
+    "started_at": "2026-11-21T22:15:38.233950+00:00",
+    "reserved_or_estimated_usd": 0.011472,
+    "usage_known": true
+  },
+  {
+    "trial_id": "98d0790080f55801860d156e",
+    "started_at": "2026-11-21T22:15:38.780814+00:00",
+    "reserved_or_estimated_usd": 0.013881,
+    "usage_known": true
+  },
+  {
+    "trial_id": "44a2456c6e7ddcd2740087af",
+    "started_at": "2026-11-21T22:15:43.279842+00:00",
+    "reserved_or_estimated_usd": 0.020097,
+    "usage_known": true
+  },
+  {
+    "trial_id": "787675b179a557e11dca98f7",
+    "started_at": "2026-11-21T22:15:44.097536+00:00",
+    "reserved_or_estimated_usd": 0.031599,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e7f6fd0f3ede9ea48e665388",
+    "started_at": "2026-11-21T22:15:44.278160+00:00",
+    "reserved_or_estimated_usd": 0.015306,
+    "usage_known": true
+  },
+  {
+    "trial_id": "4f0ba86f0f7cdb6a70160fd7",
+    "started_at": "2026-11-21T22:15:45.787421+00:00",
+    "reserved_or_estimated_usd": 0.012678,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d63dac9eb63fb7f0f47010f5",
+    "started_at": "2026-11-21T22:15:46.966154+00:00",
+    "reserved_or_estimated_usd": 0.013836,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3e9bcb9bb8e9543f19b9a30e",
+    "started_at": "2026-11-21T22:15:48.263553+00:00",
+    "reserved_or_estimated_usd": 0.013311,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6aef6c990c85bca39a344264",
+    "started_at": "2026-11-21T22:15:53.043761+00:00",
+    "reserved_or_estimated_usd": 0.017112,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ea9f9c850c6caa5e3e2c8248",
+    "started_at": "2026-11-21T22:15:55.776127+00:00",
+    "reserved_or_estimated_usd": 0.010116,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6bc37fc7faf0ce830cc6f4b4",
+    "started_at": "2026-11-21T22:15:57.503450+00:00",
+    "reserved_or_estimated_usd": 0.015801,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f8f2aebad3428faee8b65632",
+    "started_at": "2026-11-21T22:15:58.703207+00:00",
+    "reserved_or_estimated_usd": 0.016257,
+    "usage_known": true
+  },
+  {
+    "trial_id": "09d516fb13d45dc45f81b530",
+    "started_at": "2026-11-21T22:16:01.255147+00:00",
+    "reserved_or_estimated_usd": 0.012876,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f8fca0e56e13265c83971870",
+    "started_at": "2026-11-21T22:16:03.314561+00:00",
+    "reserved_or_estimated_usd": 0.010716,
+    "usage_known": true
+  },
+  {
+    "trial_id": "fe8e6a06267c10619023438e",
+    "started_at": "2026-11-21T22:16:05.351534+00:00",
+    "reserved_or_estimated_usd": 0.012879,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f2409c2f9e77b9b517b1617c",
+    "started_at": "2026-11-21T22:16:07.344307+00:00",
+    "reserved_or_estimated_usd": 0.020586,
+    "usage_known": true
+  },
+  {
+    "trial_id": "8489c97158f693f8c37cd4e1",
+    "started_at": "2026-11-21T22:16:08.778922+00:00",
+    "reserved_or_estimated_usd": 0.021942,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2dcf4fdc7a60a0ff988da1c1",
+    "started_at": "2026-11-21T22:16:13.316981+00:00",
+    "reserved_or_estimated_usd": 0.011541,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ed6541b281d41cc0124bdfd6",
+    "started_at": "2026-11-21T22:16:15.050543+00:00",
+    "reserved_or_estimated_usd": 0.009549,
+    "usage_known": true
+  },
+  {
+    "trial_id": "adf247be77cee1f1a601710e",
+    "started_at": "2026-11-21T22:16:19.872051+00:00",
+    "reserved_or_estimated_usd": 0.012516,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0f270345af7dd43380881c69",
+    "started_at": "2026-11-21T22:16:20.927212+00:00",
+    "reserved_or_estimated_usd": 0.015294,
+    "usage_known": true
+  },
+  {
+    "trial_id": "852f60b342940852d3ca31cc",
+    "started_at": "2026-11-21T22:16:21.247696+00:00",
+    "reserved_or_estimated_usd": 0.012141,
+    "usage_known": true
+  },
+  {
+    "trial_id": "b9c26f0270bd320c255404b2",
+    "started_at": "2026-11-21T22:16:21.657767+00:00",
+    "reserved_or_estimated_usd": 0.018159,
+    "usage_known": true
+  },
+  {
+    "trial_id": "209f1eddecf324f590fe4abb",
+    "started_at": "2026-11-21T22:16:22.193463+00:00",
+    "reserved_or_estimated_usd": 0.016272,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9f198111a97944b9d1cd8436",
+    "started_at": "2026-11-21T22:16:22.597639+00:00",
+    "reserved_or_estimated_usd": 0.015891,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d04e7c3c154ede375a8fb0f3",
+    "started_at": "2026-11-21T22:16:22.902342+00:00",
+    "reserved_or_estimated_usd": 0.012519,
+    "usage_known": true
+  },
+  {
+    "trial_id": "44c691b6e29d60f74d95b2ad",
+    "started_at": "2026-11-21T22:16:23.407448+00:00",
+    "reserved_or_estimated_usd": 0.013386,
+    "usage_known": true
+  },
+  {
+    "trial_id": "1710b8219c09bda6256765e1",
+    "started_at": "2026-11-21T22:16:30.859928+00:00",
+    "reserved_or_estimated_usd": 0.011928,
+    "usage_known": true
+  },
+  {
+    "trial_id": "acb3ffc91f5ba0d0ada5be9d",
+    "started_at": "2026-11-21T22:16:31.965684+00:00",
+    "reserved_or_estimated_usd": 0.014226,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a4ccfd58ba8247ff28afc61c",
+    "started_at": "2026-11-21T22:16:32.385288+00:00",
+    "reserved_or_estimated_usd": 0.013392,
+    "usage_known": true
+  },
+  {
+    "trial_id": "00de8ac20480d1675473e0cc",
+    "started_at": "2026-11-21T22:16:32.534805+00:00",
+    "reserved_or_estimated_usd": 0.011256,
+    "usage_known": true
+  },
+  {
+    "trial_id": "1293573d71b33bc420c29e12",
+    "started_at": "2026-11-21T22:16:40.614827+00:00",
+    "reserved_or_estimated_usd": 0.014352,
+    "usage_known": true
+  },
+  {
+    "trial_id": "da5afff8d3e43fea8bce126c",
+    "started_at": "2026-11-21T22:16:40.897502+00:00",
+    "reserved_or_estimated_usd": 0.013794,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6507bc437838a0b529b0f1e5",
+    "started_at": "2026-11-21T22:16:43.139106+00:00",
+    "reserved_or_estimated_usd": 0.012636,
+    "usage_known": true
+  },
+  {
+    "trial_id": "4f8c900e1f40120e2f085575",
+    "started_at": "2026-11-21T22:16:43.200627+00:00",
+    "reserved_or_estimated_usd": 0.011676,
+    "usage_known": true
+  },
+  {
+    "trial_id": "64b6b5c5fc9e12b4714d7f4f",
+    "started_at": "2026-11-21T22:16:49.006306+00:00",
+    "reserved_or_estimated_usd": 0.014235,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2cce535aaf5472153769180c",
+    "started_at": "2026-11-21T22:16:50.958950+00:00",
+    "reserved_or_estimated_usd": 0.0162,
+    "usage_known": true
+  },
+  {
+    "trial_id": "93c65add591217d87c0fc4ca",
+    "started_at": "2026-11-21T22:16:53.823748+00:00",
+    "reserved_or_estimated_usd": 0.013938,
+    "usage_known": true
+  },
+  {
+    "trial_id": "8cd87ccce8b2dddf4c9d20fd",
+    "started_at": "2026-11-21T22:16:54.402849+00:00",
+    "reserved_or_estimated_usd": 0.016272,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a72371cb2da3f4240035ca5a",
+    "started_at": "2026-11-21T22:16:55.465742+00:00",
+    "reserved_or_estimated_usd": 0.011946,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a863462cff9ec24bfc46fb0c",
+    "started_at": "2026-11-21T22:16:57.679429+00:00",
+    "reserved_or_estimated_usd": 0.01449,
+    "usage_known": true
+  },
+  {
+    "trial_id": "aaa9587938f42c6e94839ab3",
+    "started_at": "2026-11-21T22:17:01.629080+00:00",
+    "reserved_or_estimated_usd": 0.013851,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3b4bb8d8ed9a407cc4722017",
+    "started_at": "2026-11-21T22:17:04.902639+00:00",
+    "reserved_or_estimated_usd": 0.011616,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f307cacc5bf334f034e9e769",
+    "started_at": "2026-11-21T22:17:05.284946+00:00",
+    "reserved_or_estimated_usd": 0.016275,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c7464374dd5696739ea03f06",
+    "started_at": "2026-11-21T22:17:06.127444+00:00",
+    "reserved_or_estimated_usd": 0.011448,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0b2fedd16d86f869c78271be",
+    "started_at": "2026-11-21T22:17:10.351808+00:00",
+    "reserved_or_estimated_usd": 0.013362,
+    "usage_known": true
+  },
+  {
+    "trial_id": "b9a4b68ae162a30bce65bc19",
+    "started_at": "2026-11-21T22:17:13.445369+00:00",
+    "reserved_or_estimated_usd": 0.007521,
+    "usage_known": true
+  },
+  {
+    "trial_id": "732609220dd4fb2e7a07eb65",
+    "started_at": "2026-11-21T22:17:14.085615+00:00",
+    "reserved_or_estimated_usd": 0.016257,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d37c298cc6475f67d9a25557",
+    "started_at": "2026-11-21T22:17:15.058376+00:00",
+    "reserved_or_estimated_usd": 0.016866,
+    "usage_known": true
+  },
+  {
+    "trial_id": "1e003a1088666569e17d07dd",
+    "started_at": "2026-11-21T22:17:17.000852+00:00",
+    "reserved_or_estimated_usd": 0.012342,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d1e39061f40b7890b62f28cc",
+    "started_at": "2026-11-21T22:17:17.061322+00:00",
+    "reserved_or_estimated_usd": 0.020097,
+    "usage_known": true
+  },
+  {
+    "trial_id": "cd650e0b107ce3c19338ea60",
+    "started_at": "2026-11-21T22:17:19.068934+00:00",
+    "reserved_or_estimated_usd": 0.012984,
+    "usage_known": true
+  },
+  {
+    "trial_id": "8dc53e65f76d7fa6ebc622c5",
+    "started_at": "2026-11-21T22:17:23.680857+00:00",
+    "reserved_or_estimated_usd": 0.015294,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5c2a62232ea4204e3e0835dc",
+    "started_at": "2026-11-21T22:17:26.925307+00:00",
+    "reserved_or_estimated_usd": 0.009576,
+    "usage_known": true
+  },
+  {
+    "trial_id": "41f70b51930227e653587ef3",
+    "started_at": "2026-11-21T22:17:27.008596+00:00",
+    "reserved_or_estimated_usd": 0.013836,
+    "usage_known": true
+  },
+  {
+    "trial_id": "924895fb6195e8ed3b3f21d5",
+    "started_at": "2026-11-21T22:17:29.792395+00:00",
+    "reserved_or_estimated_usd": 0.010293,
+    "usage_known": true
+  },
+  {
+    "trial_id": "8034efae983d90c471044bd2",
+    "started_at": "2026-11-21T22:17:31.879400+00:00",
+    "reserved_or_estimated_usd": 0.012486,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3181a21e64fc43bce3fbc4e0",
+    "started_at": "2026-11-21T22:17:33.023479+00:00",
+    "reserved_or_estimated_usd": 0.011826,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2dee96372d4cbc456ecc2637",
+    "started_at": "2026-11-21T22:17:35.047524+00:00",
+    "reserved_or_estimated_usd": 0.013146,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3dbdad80f1ddfabb39b76d46",
+    "started_at": "2026-11-21T22:17:38.375477+00:00",
+    "reserved_or_estimated_usd": 0.011442,
+    "usage_known": true
+  },
+  {
+    "trial_id": "50a0ae845869fe9ada7935d5",
+    "started_at": "2026-11-21T22:17:42.440558+00:00",
+    "reserved_or_estimated_usd": 0.013458,
+    "usage_known": true
+  },
+  {
+    "trial_id": "bea43cd9d5d41c3c431a188e",
+    "started_at": "2026-11-21T22:17:42.602727+00:00",
+    "reserved_or_estimated_usd": 0.011457,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ed24a8e9b0d089f4bd76b9b4",
+    "started_at": "2026-11-21T22:17:44.858669+00:00",
+    "reserved_or_estimated_usd": 0.012447,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e903164c73333a791cdb6b43",
+    "started_at": "2026-11-21T22:17:46.094110+00:00",
+    "reserved_or_estimated_usd": 0.010392,
+    "usage_known": true
+  },
+  {
+    "trial_id": "1d850fa59effe49790daa262",
+    "started_at": "2026-11-21T22:17:48.681161+00:00",
+    "reserved_or_estimated_usd": 0.014139,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a8f0b4c60e5cb5797ec2abd1",
+    "started_at": "2026-11-21T22:17:51.414289+00:00",
+    "reserved_or_estimated_usd": 0.010728,
+    "usage_known": true
+  },
+  {
+    "trial_id": "aec5e55ba053a721290702d6",
+    "started_at": "2026-11-21T22:17:51.477559+00:00",
+    "reserved_or_estimated_usd": 0.014976,
+    "usage_known": true
+  },
+  {
+    "trial_id": "efefb7de7565c6dbccd911aa",
+    "started_at": "2026-11-21T22:17:52.371363+00:00",
+    "reserved_or_estimated_usd": 0.012993,
+    "usage_known": true
+  },
+  {
+    "trial_id": "632f14f22f0e575bda350c93",
+    "started_at": "2026-11-21T22:17:52.535364+00:00",
+    "reserved_or_estimated_usd": 0.014337,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f67bdf030fb46add62767e2b",
+    "started_at": "2026-11-21T22:17:53.046213+00:00",
+    "reserved_or_estimated_usd": 0.011406,
+    "usage_known": true
+  },
+  {
+    "trial_id": "eb8fc55e53f4c263328623de",
+    "started_at": "2026-11-21T22:17:53.237255+00:00",
+    "reserved_or_estimated_usd": 0.011472,
+    "usage_known": true
+  },
+  {
+    "trial_id": "bafd6f7ae063786acaf17227",
+    "started_at": "2026-11-21T22:17:58.275511+00:00",
+    "reserved_or_estimated_usd": 0.012246,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9c7e808ecdfe6cdb1af56b9d",
+    "started_at": "2026-11-21T22:17:58.581240+00:00",
+    "reserved_or_estimated_usd": 0.013806,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a5cc965e35bfc227b2ce52c2",
+    "started_at": "2026-11-21T22:17:59.195065+00:00",
+    "reserved_or_estimated_usd": 0.014367,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2dc62f5504ddcb300597c9e4",
+    "started_at": "2026-11-21T22:18:00.317784+00:00",
+    "reserved_or_estimated_usd": 0.013932,
+    "usage_known": true
+  },
+  {
+    "trial_id": "b434f03a802389f054b3a6bb",
+    "started_at": "2026-11-21T22:18:01.688808+00:00",
+    "reserved_or_estimated_usd": 0.014061,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c5e1326877f41fdca8dcdef4",
+    "started_at": "2026-11-21T22:18:05.369942+00:00",
+    "reserved_or_estimated_usd": 0.012198,
+    "usage_known": true
+  },
+  {
+    "trial_id": "aa6b5f3173c2c6e59504e257",
+    "started_at": "2026-11-21T22:18:09.629665+00:00",
+    "reserved_or_estimated_usd": 0.012216,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0255fafefdf0b5aee6331f7b",
+    "started_at": "2026-11-21T22:18:11.416543+00:00",
+    "reserved_or_estimated_usd": 0.013407,
+    "usage_known": true
+  },
+  {
+    "trial_id": "80dd03aadd85fc7d9895c282",
+    "started_at": "2026-11-21T22:18:11.767340+00:00",
+    "reserved_or_estimated_usd": 0.013275,
+    "usage_known": true
+  },
+  {
+    "trial_id": "70d5ef79acd5c13862dc9a1f",
+    "started_at": "2026-11-21T22:18:16.285407+00:00",
+    "reserved_or_estimated_usd": 0.019122,
+    "usage_known": true
+  },
+  {
+    "trial_id": "711b0cb05021bf4af195f7f9",
+    "started_at": "2026-11-21T22:18:17.098482+00:00",
+    "reserved_or_estimated_usd": 0.013326,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c3bdb6e1505112be31dbc946",
+    "started_at": "2026-11-21T22:18:18.119605+00:00",
+    "reserved_or_estimated_usd": 0.012417,
+    "usage_known": true
+  },
+  {
+    "trial_id": "aefeaa4ffa06a5e463b7ae08",
+    "started_at": "2026-11-21T22:18:18.504168+00:00",
+    "reserved_or_estimated_usd": 0.019137,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d3b1b44425b2d61fe5825783",
+    "started_at": "2026-11-21T22:18:19.097469+00:00",
+    "reserved_or_estimated_usd": 0.010389,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ef6d0a0948e20f1cc0be1058",
+    "started_at": "2026-11-21T22:18:20.802862+00:00",
+    "reserved_or_estimated_usd": 0.013698,
+    "usage_known": true
+  },
+  {
+    "trial_id": "dd11b826e93cb0c0d9e18c37",
+    "started_at": "2026-11-21T22:18:23.956223+00:00",
+    "reserved_or_estimated_usd": 0.014481,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d920dbb7daae1d755dc05157",
+    "started_at": "2026-11-21T22:18:24.683547+00:00",
+    "reserved_or_estimated_usd": 0.013896,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9401fb898ac8d297a3f58d84",
+    "started_at": "2026-11-21T22:18:25.635685+00:00",
+    "reserved_or_estimated_usd": 0.015312,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2c72c2d9860f2388fa00ad01",
+    "started_at": "2026-11-21T22:18:25.852702+00:00",
+    "reserved_or_estimated_usd": 0.016272,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d355724b04b2aafc3d605cae",
+    "started_at": "2026-11-21T22:18:33.272387+00:00",
+    "reserved_or_estimated_usd": 0.011352,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e738048eec1f874c87b7e14d",
+    "started_at": "2026-11-21T22:18:34.103478+00:00",
+    "reserved_or_estimated_usd": 0.015327,
+    "usage_known": true
+  },
+  {
+    "trial_id": "29a7ba4e4e12f43f8c1ad433",
+    "started_at": "2026-11-21T22:18:34.169989+00:00",
+    "reserved_or_estimated_usd": 0.011406,
+    "usage_known": true
+  },
+  {
+    "trial_id": "066d40b82999445ce274e96f",
+    "started_at": "2026-11-21T22:18:35.777437+00:00",
+    "reserved_or_estimated_usd": 0.014205,
+    "usage_known": true
+  },
+  {
+    "trial_id": "022eded2a35ae0ad07b84e67",
+    "started_at": "2026-11-21T22:18:39.398276+00:00",
+    "reserved_or_estimated_usd": 0.013398,
+    "usage_known": true
+  },
+  {
+    "trial_id": "38e2f359518da44f5e1ba816",
+    "started_at": "2026-11-21T22:18:39.869268+00:00",
+    "reserved_or_estimated_usd": 0.014337,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0249c388bbc3e6b99a6155e4",
+    "started_at": "2026-11-21T22:18:43.532991+00:00",
+    "reserved_or_estimated_usd": 0.014496,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2c5ba302d85df7cd4513e160",
+    "started_at": "2026-11-21T22:18:46.338919+00:00",
+    "reserved_or_estimated_usd": 0.01284,
+    "usage_known": true
+  },
+  {
+    "trial_id": "1651970acc3a11d427bc3388",
+    "started_at": "2026-11-21T22:18:47.450234+00:00",
+    "reserved_or_estimated_usd": 0.029682,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6f508d1e163b62f0a8d3ff6e",
+    "started_at": "2026-11-21T22:18:48.303476+00:00",
+    "reserved_or_estimated_usd": 0.015327,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6dbc364c452d5fc75fb27fc3",
+    "started_at": "2026-11-21T22:18:52.630729+00:00",
+    "reserved_or_estimated_usd": 0.011796,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ab33893d1f70b1ba28fea671",
+    "started_at": "2026-11-21T22:18:53.667990+00:00",
+    "reserved_or_estimated_usd": 0.011487,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f91e9da83fdfe334fd94871e",
+    "started_at": "2026-11-21T22:18:54.967859+00:00",
+    "reserved_or_estimated_usd": 0.010512,
+    "usage_known": true
+  },
+  {
+    "trial_id": "78b7991fb44b19d4156f5a14",
+    "started_at": "2026-11-21T22:18:57.383212+00:00",
+    "reserved_or_estimated_usd": 0.009429,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2b1951035ad2a3411bc9a792",
+    "started_at": "2026-11-21T22:18:57.789793+00:00",
+    "reserved_or_estimated_usd": 0.00933,
+    "usage_known": true
+  },
+  {
+    "trial_id": "21280d72a13b84e7db6dc3ee",
+    "started_at": "2026-11-21T22:18:58.777901+00:00",
+    "reserved_or_estimated_usd": 0.016257,
+    "usage_known": true
+  },
+  {
+    "trial_id": "337fcfd7175078789c3a0a55",
+    "started_at": "2026-11-21T22:19:02.476893+00:00",
+    "reserved_or_estimated_usd": 0.012351,
+    "usage_known": true
+  },
+  {
+    "trial_id": "fa5956a17067b1b9d551f531",
+    "started_at": "2026-11-21T22:19:03.300661+00:00",
+    "reserved_or_estimated_usd": 0.011736,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2f912c7a619b017839982a41",
+    "started_at": "2026-11-21T22:19:03.835029+00:00",
+    "reserved_or_estimated_usd": 0.016242,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3075229a24a1e402180cedb6",
+    "started_at": "2026-11-21T22:19:04.388523+00:00",
+    "reserved_or_estimated_usd": 0.014364,
+    "usage_known": true
+  },
+  {
+    "trial_id": "47495fbe7ec3f8a5838751bb",
+    "started_at": "2026-11-21T22:19:07.350432+00:00",
+    "reserved_or_estimated_usd": 0.017556,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2b7796bd155909600b81c45a",
+    "started_at": "2026-11-21T22:19:11.442310+00:00",
+    "reserved_or_estimated_usd": 0.014367,
+    "usage_known": true
+  },
+  {
+    "trial_id": "533afe083671c4e0c1c84f6a",
+    "started_at": "2026-11-21T22:19:13.833665+00:00",
+    "reserved_or_estimated_usd": 0.007413,
+    "usage_known": true
+  },
+  {
+    "trial_id": "42306e34d98707d62aec77ce",
+    "started_at": "2026-11-21T22:19:14.855883+00:00",
+    "reserved_or_estimated_usd": 0.012342,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a6aafc0c8b90d3679c291d84",
+    "started_at": "2026-11-21T22:19:17.400578+00:00",
+    "reserved_or_estimated_usd": 0.011307,
+    "usage_known": true
+  },
+  {
+    "trial_id": "02ff99e7626d8d8e7f8249cd",
+    "started_at": "2026-11-21T22:19:18.402018+00:00",
+    "reserved_or_estimated_usd": 0.011442,
+    "usage_known": true
+  },
+  {
+    "trial_id": "06494f1ecd277f14cbabf90d",
+    "started_at": "2026-11-21T22:19:19.169221+00:00",
+    "reserved_or_estimated_usd": 0.019134,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d8d769a22f094f44b19c03c7",
+    "started_at": "2026-11-21T22:19:19.714652+00:00",
+    "reserved_or_estimated_usd": 0.015195,
+    "usage_known": true
+  },
+  {
+    "trial_id": "43eca5fd29d95b2d52ab2c76",
+    "started_at": "2026-11-21T22:19:21.316711+00:00",
+    "reserved_or_estimated_usd": 0.011646,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a46e5db4cafc4413d329431b",
+    "started_at": "2026-11-21T22:19:24.959111+00:00",
+    "reserved_or_estimated_usd": 0.014337,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a71817a8b587a2f82ebd57a3",
+    "started_at": "2026-11-21T22:19:26.827465+00:00",
+    "reserved_or_estimated_usd": 0.016272,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2c4586c67a2df10e7bc1e3fc",
+    "started_at": "2026-11-21T22:19:31.858746+00:00",
+    "reserved_or_estimated_usd": 0.019167,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0c1c97e6d63314c1d708bdab",
+    "started_at": "2026-11-21T22:19:32.557956+00:00",
+    "reserved_or_estimated_usd": 0.007617,
+    "usage_known": true
+  },
+  {
+    "trial_id": "dc055fb91f9588b9427296b0",
+    "started_at": "2026-11-21T22:19:33.605411+00:00",
+    "reserved_or_estimated_usd": 0.012798,
+    "usage_known": true
+  },
+  {
+    "trial_id": "649a640f48030845bb51ddac",
+    "started_at": "2026-11-21T22:19:34.499341+00:00",
+    "reserved_or_estimated_usd": 0.024927,
+    "usage_known": true
+  },
+  {
+    "trial_id": "743036e65822286792f8358f",
+    "started_at": "2026-11-21T22:19:36.700761+00:00",
+    "reserved_or_estimated_usd": 0.010941,
+    "usage_known": true
+  },
+  {
+    "trial_id": "bc7b57db4957d0a749675117",
+    "started_at": "2026-11-21T22:19:41.715449+00:00",
+    "reserved_or_estimated_usd": 0.008373,
+    "usage_known": true
+  },
+  {
+    "trial_id": "eeb1e84f81bf523cd50241cf",
+    "started_at": "2026-11-21T22:19:43.739947+00:00",
+    "reserved_or_estimated_usd": 0.011469,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0ba8e147b34cd9eb2ca2f742",
+    "started_at": "2026-11-21T22:19:45.652021+00:00",
+    "reserved_or_estimated_usd": 0.014262,
+    "usage_known": true
+  },
+  {
+    "trial_id": "7632fb10ae430b3864d6eb14",
+    "started_at": "2026-11-21T22:19:46.020547+00:00",
+    "reserved_or_estimated_usd": 0.010401,
+    "usage_known": true
+  },
+  {
+    "trial_id": "4e3df9f0c35147138aa0c4f1",
+    "started_at": "2026-11-21T22:19:46.953189+00:00",
+    "reserved_or_estimated_usd": 0.012279,
+    "usage_known": true
+  },
+  {
+    "trial_id": "682a20c88ac1586228a00343",
+    "started_at": "2026-11-21T22:19:47.953592+00:00",
+    "reserved_or_estimated_usd": 0.013377,
+    "usage_known": true
+  },
+  {
+    "trial_id": "081bb7b3b1ecdc6c4e308bfa",
+    "started_at": "2026-11-21T22:19:48.148321+00:00",
+    "reserved_or_estimated_usd": 0.012447,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c741334a51927784ba4f52c5",
+    "started_at": "2026-11-21T22:19:48.720826+00:00",
+    "reserved_or_estimated_usd": 0.013446,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0375b318aba1d232f4be6c5a",
+    "started_at": "2026-11-21T22:19:48.848960+00:00",
+    "reserved_or_estimated_usd": 0.016242,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2b232830ba7c5200c64b29dd",
+    "started_at": "2026-11-21T22:19:51.926986+00:00",
+    "reserved_or_estimated_usd": 0.012432,
+    "usage_known": true
+  },
+  {
+    "trial_id": "bf069bd8a53ddcb0dbc86383",
+    "started_at": "2026-11-21T22:19:55.232764+00:00",
+    "reserved_or_estimated_usd": 0.015297,
+    "usage_known": true
+  },
+  {
+    "trial_id": "575dafc16d7aa36a77fc6451",
+    "started_at": "2026-11-21T22:19:56.217002+00:00",
+    "reserved_or_estimated_usd": 0.012171,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f14828a46effdc9d057b6fa6",
+    "started_at": "2026-11-21T22:19:57.512737+00:00",
+    "reserved_or_estimated_usd": 0.013248,
+    "usage_known": true
+  },
+  {
+    "trial_id": "baf3d0ebf4caf1d8c139fd7c",
+    "started_at": "2026-11-21T22:19:59.656123+00:00",
+    "reserved_or_estimated_usd": 0.020109,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9692246d28b61123c68392c5",
+    "started_at": "2026-11-21T22:20:02.473900+00:00",
+    "reserved_or_estimated_usd": 0.011301,
+    "usage_known": true
+  },
+  {
+    "trial_id": "98a97061a529c636ee0b28ac",
+    "started_at": "2026-11-21T22:20:06.597426+00:00",
+    "reserved_or_estimated_usd": 0.010479,
+    "usage_known": true
+  },
+  {
+    "trial_id": "179005fb38d23fcb72a61efc",
+    "started_at": "2026-11-21T22:20:07.145994+00:00",
+    "reserved_or_estimated_usd": 0.011523,
+    "usage_known": true
+  },
+  {
+    "trial_id": "1403f39bf7adaba6f8d3e5b7",
+    "started_at": "2026-11-21T22:20:09.497491+00:00",
+    "reserved_or_estimated_usd": 0.018192,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0e7581ff2c396f087690123e",
+    "started_at": "2026-11-21T22:20:11.869191+00:00",
+    "reserved_or_estimated_usd": 0.011406,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a6bb321be4c352b048ed0672",
+    "started_at": "2026-11-21T22:20:12.552449+00:00",
+    "reserved_or_estimated_usd": 0.017199,
+    "usage_known": true
+  },
+  {
+    "trial_id": "7502061382cc0c66287d39cf",
+    "started_at": "2026-11-21T22:20:16.536949+00:00",
+    "reserved_or_estimated_usd": 0.013116,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ff2eb49a1bdf3b0151f819a2",
+    "started_at": "2026-11-21T22:20:17.842840+00:00",
+    "reserved_or_estimated_usd": 0.011211,
+    "usage_known": true
+  },
+  {
+    "trial_id": "162b26f41f68042dbd8f1c74",
+    "started_at": "2026-11-21T22:20:18.658174+00:00",
+    "reserved_or_estimated_usd": 0.017496,
+    "usage_known": true
+  },
+  {
+    "trial_id": "dd2c66f07b01d594aec310c8",
+    "started_at": "2026-11-21T22:20:20.421561+00:00",
+    "reserved_or_estimated_usd": 0.011439,
+    "usage_known": true
+  },
+  {
+    "trial_id": "28b62228352a3c5d058baeb0",
+    "started_at": "2026-11-21T22:20:26.166930+00:00",
+    "reserved_or_estimated_usd": 0.013395,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2f7fa90bd8933edf82ddb41b",
+    "started_at": "2026-11-21T22:20:27.008116+00:00",
+    "reserved_or_estimated_usd": 0.013836,
+    "usage_known": true
+  },
+  {
+    "trial_id": "70746cc6bc577973ffebb30d",
+    "started_at": "2026-11-21T22:20:29.882409+00:00",
+    "reserved_or_estimated_usd": 0.012228,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e82a48b6a94d747b208b5597",
+    "started_at": "2026-11-21T22:20:30.035735+00:00",
+    "reserved_or_estimated_usd": 0.013611,
+    "usage_known": true
+  },
+  {
+    "trial_id": "108c073bd01561a1577839c9",
+    "started_at": "2026-11-21T22:20:32.749521+00:00",
+    "reserved_or_estimated_usd": 0.014217,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ee84f628d66ceba063b0c9d6",
+    "started_at": "2026-11-21T22:20:38.375926+00:00",
+    "reserved_or_estimated_usd": 0.017451,
+    "usage_known": true
+  },
+  {
+    "trial_id": "38336bf06693e89be08a5d10",
+    "started_at": "2026-11-21T22:20:40.001917+00:00",
+    "reserved_or_estimated_usd": 0.019146,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5d6249fe261dbd6cf326867a",
+    "started_at": "2026-11-21T22:20:40.997587+00:00",
+    "reserved_or_estimated_usd": 0.014454,
+    "usage_known": true
+  },
+  {
+    "trial_id": "67b89931081d1de340468831",
+    "started_at": "2026-11-21T22:20:45.275898+00:00",
+    "reserved_or_estimated_usd": 0.01293,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3746cd6fe626f5904be28d64",
+    "started_at": "2026-11-21T22:20:49.177311+00:00",
+    "reserved_or_estimated_usd": 0.023967,
+    "usage_known": true
+  },
+  {
+    "trial_id": "60e0b0c456c10ef996a2dd74",
+    "started_at": "2026-11-21T22:20:49.678889+00:00",
+    "reserved_or_estimated_usd": 0.011958,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9b2e9ff15bf59d27a7132e2f",
+    "started_at": "2026-11-21T22:20:53.630240+00:00",
+    "reserved_or_estimated_usd": 0.012546,
+    "usage_known": true
+  },
+  {
+    "trial_id": "71908d8cf70c877ad37e68c5",
+    "started_at": "2026-11-21T22:20:59.282991+00:00",
+    "reserved_or_estimated_usd": 0.012516,
+    "usage_known": true
+  },
+  {
+    "trial_id": "85f29ffbfe80fafefd4c7f90",
+    "started_at": "2026-11-21T22:21:00.747641+00:00",
+    "reserved_or_estimated_usd": 0.015297,
+    "usage_known": true
+  },
+  {
+    "trial_id": "7a2723f25fbf45ab389ac3d7",
+    "started_at": "2026-11-21T22:21:01.544253+00:00",
+    "reserved_or_estimated_usd": 0.014196,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6228f65cff3b4eab90eec6c5",
+    "started_at": "2026-11-21T22:21:03.313348+00:00",
+    "reserved_or_estimated_usd": 0.014337,
+    "usage_known": true
+  },
+  {
+    "trial_id": "cc0233c65ad620fcac972343",
+    "started_at": "2026-11-21T22:21:07.261431+00:00",
+    "reserved_or_estimated_usd": 0.009948,
+    "usage_known": true
+  },
+  {
+    "trial_id": "cb8b81e069d27e9b67fdaf9d",
+    "started_at": "2026-11-21T22:21:09.482198+00:00",
+    "reserved_or_estimated_usd": 0.019137,
+    "usage_known": true
+  },
+  {
+    "trial_id": "26798dcb9d1ffa5f02a44715",
+    "started_at": "2026-11-21T22:21:09.828508+00:00",
+    "reserved_or_estimated_usd": 0.010743,
+    "usage_known": true
+  },
+  {
+    "trial_id": "66305ef3bdd5a8a19a808786",
+    "started_at": "2026-11-21T22:21:12.548376+00:00",
+    "reserved_or_estimated_usd": 0.014337,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9447507003b4e3c77237c93c",
+    "started_at": "2026-11-21T22:21:13.295964+00:00",
+    "reserved_or_estimated_usd": 0.013941,
+    "usage_known": true
+  },
+  {
+    "trial_id": "074b215976485304ecc71207",
+    "started_at": "2026-11-21T22:21:15.672000+00:00",
+    "reserved_or_estimated_usd": 0.012711,
+    "usage_known": true
+  },
+  {
+    "trial_id": "7dbb90e59df758ced85c49a0",
+    "started_at": "2026-11-21T22:21:17.193370+00:00",
+    "reserved_or_estimated_usd": 0.018192,
+    "usage_known": true
+  },
+  {
+    "trial_id": "53640f7cdd74a544b91848ba",
+    "started_at": "2026-11-21T22:21:18.894675+00:00",
+    "reserved_or_estimated_usd": 0.013173,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0151f474700a7f5889bfc48b",
+    "started_at": "2026-11-21T22:21:21.212078+00:00",
+    "reserved_or_estimated_usd": 0.016257,
+    "usage_known": true
+  },
+  {
+    "trial_id": "dbfbad6bc20e2c415a3ba873",
+    "started_at": "2026-11-21T22:21:24.747970+00:00",
+    "reserved_or_estimated_usd": 0.013236,
+    "usage_known": true
+  },
+  {
+    "trial_id": "43cc573a62f03045d59c0475",
+    "started_at": "2026-11-21T22:21:25.542445+00:00",
+    "reserved_or_estimated_usd": 0.014352,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ea58dd04390594491fbe53f3",
+    "started_at": "2026-11-21T22:21:25.610961+00:00",
+    "reserved_or_estimated_usd": 0.012516,
+    "usage_known": true
+  },
+  {
+    "trial_id": "430fbcec53ace2cda80e654d",
+    "started_at": "2026-11-21T22:21:29.248244+00:00",
+    "reserved_or_estimated_usd": 0.011751,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0cdb234466070f4f8549a9c2",
+    "started_at": "2026-11-21T22:21:32.099381+00:00",
+    "reserved_or_estimated_usd": 0.011751,
+    "usage_known": true
+  },
+  {
+    "trial_id": "62eaa20bccf86a8772f6c871",
+    "started_at": "2026-11-21T22:21:35.430825+00:00",
+    "reserved_or_estimated_usd": 0.015297,
+    "usage_known": true
+  },
+  {
+    "trial_id": "002d7641cf4b20d61685fbcd",
+    "started_at": "2026-11-21T22:21:36.245964+00:00",
+    "reserved_or_estimated_usd": 0.016155,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e94611fc1b7f75510b8e22be",
+    "started_at": "2026-11-21T22:21:37.481532+00:00",
+    "reserved_or_estimated_usd": 0.013392,
+    "usage_known": true
+  },
+  {
+    "trial_id": "689f708eece3fb825ba8aafb",
+    "started_at": "2026-11-21T22:21:40.057984+00:00",
+    "reserved_or_estimated_usd": 0.014352,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a7ba997e681b32abb111885a",
+    "started_at": "2026-11-21T22:21:41.982708+00:00",
+    "reserved_or_estimated_usd": 0.013083,
+    "usage_known": true
+  },
+  {
+    "trial_id": "84bdad5f16ad7bfcd90c67cb",
+    "started_at": "2026-11-21T22:21:43.506005+00:00",
+    "reserved_or_estimated_usd": 0.018102,
+    "usage_known": true
+  },
+  {
+    "trial_id": "8b4f9233a73e196332c6b0df",
+    "started_at": "2026-11-21T22:21:46.550686+00:00",
+    "reserved_or_estimated_usd": 0.010392,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f8af3281ff93bb3d7480306b",
+    "started_at": "2026-11-21T22:21:47.173612+00:00",
+    "reserved_or_estimated_usd": 0.013446,
+    "usage_known": true
+  },
+  {
+    "trial_id": "de807e2eb8434962ccdebf4c",
+    "started_at": "2026-11-21T22:21:48.182417+00:00",
+    "reserved_or_estimated_usd": 0.014166,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6650833a19020b724b8e3c4f",
+    "started_at": "2026-11-21T22:21:51.883774+00:00",
+    "reserved_or_estimated_usd": 0.009411,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0eee9d75b38ef1b797c9b1a1",
+    "started_at": "2026-11-21T22:21:52.501629+00:00",
+    "reserved_or_estimated_usd": 0.012414,
+    "usage_known": true
+  },
+  {
+    "trial_id": "444635cdeba2bdbc4db7c7e7",
+    "started_at": "2026-11-21T22:21:52.704388+00:00",
+    "reserved_or_estimated_usd": 0.012726,
+    "usage_known": true
+  },
+  {
+    "trial_id": "35eb8889a176645e1a1b7472",
+    "started_at": "2026-11-21T22:21:59.032929+00:00",
+    "reserved_or_estimated_usd": 0.015144,
+    "usage_known": true
+  },
+  {
+    "trial_id": "fdb95fe6e7cbee382b0d5f83",
+    "started_at": "2026-11-21T22:21:59.380125+00:00",
+    "reserved_or_estimated_usd": 0.01044,
+    "usage_known": true
+  },
+  {
+    "trial_id": "18b8186a34b0c3b315059653",
+    "started_at": "2026-11-21T22:22:01.096227+00:00",
+    "reserved_or_estimated_usd": 0.012096,
+    "usage_known": true
+  },
+  {
+    "trial_id": "06af52592b78f3147c638133",
+    "started_at": "2026-11-21T22:22:01.157251+00:00",
+    "reserved_or_estimated_usd": 0.013386,
+    "usage_known": true
+  },
+  {
+    "trial_id": "77065946014a75cba15967da",
+    "started_at": "2026-11-21T22:22:02.083999+00:00",
+    "reserved_or_estimated_usd": 0.015768,
+    "usage_known": true
+  },
+  {
+    "trial_id": "71a4e1f08947c0a365611b5e",
+    "started_at": "2026-11-21T22:22:05.181837+00:00",
+    "reserved_or_estimated_usd": 0.018486,
+    "usage_known": true
+  },
+  {
+    "trial_id": "4c3600c2e2e2c411b6e3e6dd",
+    "started_at": "2026-11-21T22:22:09.940361+00:00",
+    "reserved_or_estimated_usd": 0.011841,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a2e4f4fb70c950a368fa0b34",
+    "started_at": "2026-11-21T22:22:10.212003+00:00",
+    "reserved_or_estimated_usd": 0.014319,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3ee402588195c4e4bc68b32a",
+    "started_at": "2026-11-21T22:22:13.264235+00:00",
+    "reserved_or_estimated_usd": 0.012768,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6b5715e914f28917f6b39c99",
+    "started_at": "2026-11-21T22:22:18.169814+00:00",
+    "reserved_or_estimated_usd": 0.009231,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2aa455ae7713e976781e97c7",
+    "started_at": "2026-11-21T22:22:18.893745+00:00",
+    "reserved_or_estimated_usd": 0.016206,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ae1b80531428aa46e0150ffb",
+    "started_at": "2026-11-21T22:22:19.669045+00:00",
+    "reserved_or_estimated_usd": 0.007617,
+    "usage_known": true
+  },
+  {
+    "trial_id": "85b1084dc2f9555f12e6792e",
+    "started_at": "2026-11-21T22:22:21.040526+00:00",
+    "reserved_or_estimated_usd": 0.012609,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a6dbb1ce83aae25e5c289a20",
+    "started_at": "2026-11-21T22:22:21.882784+00:00",
+    "reserved_or_estimated_usd": 0.031647,
+    "usage_known": true
+  },
+  {
+    "trial_id": "70c5d62a064ee72f8d222e5f",
+    "started_at": "2026-11-21T22:22:24.145648+00:00",
+    "reserved_or_estimated_usd": 0.011151,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9d6bac48d7dbb71f66394cc2",
+    "started_at": "2026-11-21T22:22:28.250626+00:00",
+    "reserved_or_estimated_usd": 0.017232,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e748ae2c9dc3435805182048",
+    "started_at": "2026-11-21T22:22:31.839554+00:00",
+    "reserved_or_estimated_usd": 0.014031,
+    "usage_known": true
+  },
+  {
+    "trial_id": "bfbc02ceaaefb7546b29e708",
+    "started_at": "2026-11-21T22:22:35.165741+00:00",
+    "reserved_or_estimated_usd": 0.013359,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a4f74e1f8a76538968130b2f",
+    "started_at": "2026-11-21T22:22:36.776829+00:00",
+    "reserved_or_estimated_usd": 0.013326,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f623dc53449ca2378e5e971e",
+    "started_at": "2026-11-21T22:22:37.096550+00:00",
+    "reserved_or_estimated_usd": 0.013326,
+    "usage_known": true
+  },
+  {
+    "trial_id": "11afb3975bb8237371d260f7",
+    "started_at": "2026-11-21T22:22:42.591652+00:00",
+    "reserved_or_estimated_usd": 0.014151,
+    "usage_known": true
+  },
+  {
+    "trial_id": "084a489040e1705daadd84ab",
+    "started_at": "2026-11-21T22:22:42.821850+00:00",
+    "reserved_or_estimated_usd": 0.011631,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f4df2ed42590db7a6ae554c0",
+    "started_at": "2026-11-21T22:22:43.028090+00:00",
+    "reserved_or_estimated_usd": 0.014262,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ddd05bc5375083b91712fa75",
+    "started_at": "2026-11-21T22:22:43.846302+00:00",
+    "reserved_or_estimated_usd": 0.022962,
+    "usage_known": true
+  },
+  {
+    "trial_id": "41be2ee39154b615901ad3a0",
+    "started_at": "2026-11-21T22:22:50.910407+00:00",
+    "reserved_or_estimated_usd": 0.013026,
+    "usage_known": true
+  },
+  {
+    "trial_id": "084eed4774e3686098b00ce7",
+    "started_at": "2026-11-21T22:22:51.011958+00:00",
+    "reserved_or_estimated_usd": 0.018174,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2d62d11aa6be987820c6831f",
+    "started_at": "2026-11-21T22:22:53.700782+00:00",
+    "reserved_or_estimated_usd": 0.013581,
+    "usage_known": true
+  },
+  {
+    "trial_id": "95179acaf00e94b8619de28b",
+    "started_at": "2026-11-21T22:22:54.890970+00:00",
+    "reserved_or_estimated_usd": 0.022992,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c2157c25cc1e1cd6ccb0e367",
+    "started_at": "2026-11-21T22:22:59.780267+00:00",
+    "reserved_or_estimated_usd": 0.012342,
+    "usage_known": true
+  },
+  {
+    "trial_id": "b7d8b45b5d611142be5771f8",
+    "started_at": "2026-11-21T22:23:03.412838+00:00",
+    "reserved_or_estimated_usd": 0.014322,
+    "usage_known": true
+  },
+  {
+    "trial_id": "07bb4d6e89f84becd38873ba",
+    "started_at": "2026-11-21T22:23:04.596681+00:00",
+    "reserved_or_estimated_usd": 0.028737,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d59a169368ab0d9877b8d33b",
+    "started_at": "2026-11-21T22:23:05.628324+00:00",
+    "reserved_or_estimated_usd": 0.016269,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2aefbd6eb7e96d1b6ec338bc",
+    "started_at": "2026-11-21T22:23:05.864037+00:00",
+    "reserved_or_estimated_usd": 0.025902,
+    "usage_known": true
+  },
+  {
+    "trial_id": "85a563a97a5c663bfe093b22",
+    "started_at": "2026-11-21T22:23:09.509988+00:00",
+    "reserved_or_estimated_usd": 0.015282,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ca0cb19808b2de640a1bf84d",
+    "started_at": "2026-11-21T22:23:13.221346+00:00",
+    "reserved_or_estimated_usd": 0.015576,
+    "usage_known": true
+  },
+  {
+    "trial_id": "09d410c43ab5c5c403c42689",
+    "started_at": "2026-11-21T22:23:18.029047+00:00",
+    "reserved_or_estimated_usd": 0.011676,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5a76406e91e213d155d03406",
+    "started_at": "2026-11-21T22:23:18.356142+00:00",
+    "reserved_or_estimated_usd": 0.01029,
+    "usage_known": true
+  },
+  {
+    "trial_id": "594ac9aa3ca027598034d8f2",
+    "started_at": "2026-11-21T22:23:18.873968+00:00",
+    "reserved_or_estimated_usd": 0.011025,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2ddaa46290fc78208d2277e6",
+    "started_at": "2026-11-21T22:23:19.843219+00:00",
+    "reserved_or_estimated_usd": 0.014322,
+    "usage_known": true
+  },
+  {
+    "trial_id": "228204baf3f0f5baec1a1157",
+    "started_at": "2026-11-21T22:23:24.166935+00:00",
+    "reserved_or_estimated_usd": 0.015621,
+    "usage_known": true
+  },
+  {
+    "trial_id": "cc341ca58ac5a21ffeba324d",
+    "started_at": "2026-11-21T22:23:26.837039+00:00",
+    "reserved_or_estimated_usd": 0.010479,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3457e5904700491893856f95",
+    "started_at": "2026-11-21T22:23:27.398823+00:00",
+    "reserved_or_estimated_usd": 0.013566,
+    "usage_known": true
+  },
+  {
+    "trial_id": "8e5e826ea0d98a2b36d14b0f",
+    "started_at": "2026-11-21T22:23:27.883513+00:00",
+    "reserved_or_estimated_usd": 0.014988,
+    "usage_known": true
+  },
+  {
+    "trial_id": "41108897877a9eed1b33574f",
+    "started_at": "2026-11-21T22:23:31.634877+00:00",
+    "reserved_or_estimated_usd": 0.012447,
+    "usage_known": true
+  },
+  {
+    "trial_id": "db48cd04c6ad735949e02aaa",
+    "started_at": "2026-11-21T22:23:35.361440+00:00",
+    "reserved_or_estimated_usd": 0.008373,
+    "usage_known": true
+  },
+  {
+    "trial_id": "1aa2b8f3e9734540b30c00d6",
+    "started_at": "2026-11-21T22:23:37.154282+00:00",
+    "reserved_or_estimated_usd": 0.015603,
+    "usage_known": true
+  },
+  {
+    "trial_id": "47e808da27208bd841b84556",
+    "started_at": "2026-11-21T22:23:37.597424+00:00",
+    "reserved_or_estimated_usd": 0.014346,
+    "usage_known": true
+  },
+  {
+    "trial_id": "04459c133099c73590af403c",
+    "started_at": "2026-11-21T22:23:39.225405+00:00",
+    "reserved_or_estimated_usd": 0.017226,
+    "usage_known": true
+  },
+  {
+    "trial_id": "fce3288ab1b39ca99211978d",
+    "started_at": "2026-11-21T22:23:40.324655+00:00",
+    "reserved_or_estimated_usd": 0.010284,
+    "usage_known": true
+  },
+  {
+    "trial_id": "97df41124e9a3dc38344c279",
+    "started_at": "2026-11-21T22:23:47.572956+00:00",
+    "reserved_or_estimated_usd": 0.017232,
+    "usage_known": true
+  },
+  {
+    "trial_id": "41fe937eb4c2abfec521f8ae",
+    "started_at": "2026-11-21T22:23:48.131017+00:00",
+    "reserved_or_estimated_usd": 0.019152,
+    "usage_known": true
+  },
+  {
+    "trial_id": "33e923c554e38cdd63279e33",
+    "started_at": "2026-11-21T22:23:48.206530+00:00",
+    "reserved_or_estimated_usd": 0.013389,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a08289b369f8cd1ad216ef94",
+    "started_at": "2026-11-21T22:23:50.082150+00:00",
+    "reserved_or_estimated_usd": 0.009333,
+    "usage_known": true
+  },
+  {
+    "trial_id": "39a7798618324b446152ffee",
+    "started_at": "2026-11-21T22:23:54.209673+00:00",
+    "reserved_or_estimated_usd": 0.012666,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3859d3ca1a42a5c3b6908acf",
+    "started_at": "2026-11-21T22:23:55.167516+00:00",
+    "reserved_or_estimated_usd": 0.022002,
+    "usage_known": true
+  },
+  {
+    "trial_id": "cc75554e8c6f87c2b5bcd049",
+    "started_at": "2026-11-21T22:23:55.391936+00:00",
+    "reserved_or_estimated_usd": 0.014073,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5622eb39116766854b8decf3",
+    "started_at": "2026-11-21T22:23:57.937917+00:00",
+    "reserved_or_estimated_usd": 0.01449,
+    "usage_known": true
+  },
+  {
+    "trial_id": "53d4696bca50edb78e7a9744",
+    "started_at": "2026-11-21T22:24:04.332848+00:00",
+    "reserved_or_estimated_usd": 0.016446,
+    "usage_known": true
+  },
+  {
+    "trial_id": "4236863f2319942637513f61",
+    "started_at": "2026-11-21T22:24:06.619917+00:00",
+    "reserved_or_estimated_usd": 0.012003,
+    "usage_known": true
+  },
+  {
+    "trial_id": "cdee26de05e3499c3659e44a",
+    "started_at": "2026-11-21T22:24:06.722766+00:00",
+    "reserved_or_estimated_usd": 0.013296,
+    "usage_known": true
+  },
+  {
+    "trial_id": "17356f1c9b39d9e71b1b726b",
+    "started_at": "2026-11-21T22:24:08.201195+00:00",
+    "reserved_or_estimated_usd": 0.016287,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c0e31bf55e3702d52f76c0cf",
+    "started_at": "2026-11-21T22:24:15.499890+00:00",
+    "reserved_or_estimated_usd": 0.018207,
+    "usage_known": true
+  },
+  {
+    "trial_id": "575365810f253346f8250d55",
+    "started_at": "2026-11-21T22:24:16.224879+00:00",
+    "reserved_or_estimated_usd": 0.013812,
+    "usage_known": true
+  },
+  {
+    "trial_id": "b62cc2173af18dc9030106e5",
+    "started_at": "2026-11-21T22:24:16.435310+00:00",
+    "reserved_or_estimated_usd": 0.008472,
+    "usage_known": true
+  },
+  {
+    "trial_id": "b6fb3a66d56e28c0a47f9794",
+    "started_at": "2026-11-21T22:24:16.868775+00:00",
+    "reserved_or_estimated_usd": 0.015297,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c8a43b23e2270aa54c3006de",
+    "started_at": "2026-11-21T22:24:21.012657+00:00",
+    "reserved_or_estimated_usd": 0.023007,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5e84c8ccb7caf1156d7b7277",
+    "started_at": "2026-11-21T22:24:23.865742+00:00",
+    "reserved_or_estimated_usd": 0.008472,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6a6f8676a27ee5babf4cb138",
+    "started_at": "2026-11-21T22:24:24.502176+00:00",
+    "reserved_or_estimated_usd": 0.014235,
+    "usage_known": true
+  },
+  {
+    "trial_id": "fbc7b9f95ed757b7c3c2ba46",
+    "started_at": "2026-11-21T22:24:27.727471+00:00",
+    "reserved_or_estimated_usd": 0.013416,
+    "usage_known": true
+  },
+  {
+    "trial_id": "16a6921117c773e132924251",
+    "started_at": "2026-11-21T22:24:28.458443+00:00",
+    "reserved_or_estimated_usd": 0.013065,
+    "usage_known": true
+  },
+  {
+    "trial_id": "fdc7e4a3e2553bf874508e38",
+    "started_at": "2026-11-21T22:24:30.535515+00:00",
+    "reserved_or_estimated_usd": 0.015324,
+    "usage_known": true
+  },
+  {
+    "trial_id": "b4c865d03298e47a9082e11d",
+    "started_at": "2026-11-21T22:24:32.299066+00:00",
+    "reserved_or_estimated_usd": 0.012417,
+    "usage_known": true
+  },
+  {
+    "trial_id": "011576bd6297b2624f64f7e8",
+    "started_at": "2026-11-21T22:24:37.457626+00:00",
+    "reserved_or_estimated_usd": 0.010761,
+    "usage_known": true
+  },
+  {
+    "trial_id": "99a5bf4779f4992076ea1f48",
+    "started_at": "2026-11-21T22:24:38.032177+00:00",
+    "reserved_or_estimated_usd": 0.013956,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e16a5f3663b7a9b9cf86df10",
+    "started_at": "2026-11-21T22:24:38.110696+00:00",
+    "reserved_or_estimated_usd": 0.013758,
+    "usage_known": true
+  },
+  {
+    "trial_id": "1c54cca1be6b4c74c55c2399",
+    "started_at": "2026-11-21T22:24:39.254192+00:00",
+    "reserved_or_estimated_usd": 0.011442,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2fec7593b217e04817cb508c",
+    "started_at": "2026-11-21T22:24:40.046204+00:00",
+    "reserved_or_estimated_usd": 0.013359,
+    "usage_known": true
+  },
+  {
+    "trial_id": "1fa4f5b1c7439340b1bfb368",
+    "started_at": "2026-11-21T22:24:46.623933+00:00",
+    "reserved_or_estimated_usd": 0.012849,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d54035fb2fe6bf26cd7c165e",
+    "started_at": "2026-11-21T22:24:47.287927+00:00",
+    "reserved_or_estimated_usd": 0.017202,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c1df3e5ec0477bb3f77f4583",
+    "started_at": "2026-11-21T22:24:47.724126+00:00",
+    "reserved_or_estimated_usd": 0.013251,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5dde36d58d5ec20264e36f0c",
+    "started_at": "2026-11-21T22:24:48.524623+00:00",
+    "reserved_or_estimated_usd": 0.016257,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3858148ad2dc4a9b54c463d0",
+    "started_at": "2026-11-21T22:24:55.345833+00:00",
+    "reserved_or_estimated_usd": 0.013077,
+    "usage_known": true
+  },
+  {
+    "trial_id": "7fa5f4ee29dd227d75acb851",
+    "started_at": "2026-11-21T22:24:56.346532+00:00",
+    "reserved_or_estimated_usd": 0.022017,
+    "usage_known": true
+  },
+  {
+    "trial_id": "1f571936131d557f6c9289bb",
+    "started_at": "2026-11-21T22:24:57.229743+00:00",
+    "reserved_or_estimated_usd": 0.014346,
+    "usage_known": true
+  },
+  {
+    "trial_id": "248c97db751e24b130c6e70c",
+    "started_at": "2026-11-21T22:24:57.385841+00:00",
+    "reserved_or_estimated_usd": 0.015006,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9f5da3d56925069c2fa13875",
+    "started_at": "2026-11-21T22:25:06.534650+00:00",
+    "reserved_or_estimated_usd": 0.008469,
+    "usage_known": true
+  },
+  {
+    "trial_id": "54363f655cdd6890ec19f20d",
+    "started_at": "2026-11-21T22:25:07.188070+00:00",
+    "reserved_or_estimated_usd": 0.013461,
+    "usage_known": true
+  },
+  {
+    "trial_id": "819925ae24b1379b9a2de6c4",
+    "started_at": "2026-11-21T22:25:07.885931+00:00",
+    "reserved_or_estimated_usd": 0.014118,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9b3e9234d55e08f5656ca809",
+    "started_at": "2026-11-21T22:25:08.761155+00:00",
+    "reserved_or_estimated_usd": 0.016257,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e5c56b3b957de30fbb16a6d9",
+    "started_at": "2026-11-21T22:25:10.756562+00:00",
+    "reserved_or_estimated_usd": 0.015126,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e65fb34fe09b608ccddf04ef",
+    "started_at": "2026-11-21T22:25:16.077898+00:00",
+    "reserved_or_estimated_usd": 0.01365,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c5c7f62ae5e86ce50968fc02",
+    "started_at": "2026-11-21T22:25:17.044119+00:00",
+    "reserved_or_estimated_usd": 0.017286,
+    "usage_known": true
+  },
+  {
+    "trial_id": "34ea653480ac97bb75096841",
+    "started_at": "2026-11-21T22:25:18.710485+00:00",
+    "reserved_or_estimated_usd": 0.011457,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f80691418936cb7bdcb2cf3c",
+    "started_at": "2026-11-21T22:25:21.096804+00:00",
+    "reserved_or_estimated_usd": 0.020982,
+    "usage_known": true
+  },
+  {
+    "trial_id": "27e709705e72965fb43f3b1b",
+    "started_at": "2026-11-21T22:25:23.922587+00:00",
+    "reserved_or_estimated_usd": 0.010389,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d83970f823246759d973f0d5",
+    "started_at": "2026-11-21T22:25:26.518306+00:00",
+    "reserved_or_estimated_usd": 0.014028,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5431ba91c1e673423358016f",
+    "started_at": "2026-11-21T22:25:27.859981+00:00",
+    "reserved_or_estimated_usd": 0.007599,
+    "usage_known": true
+  },
+  {
+    "trial_id": "904be73fbc92cddf08761a89",
+    "started_at": "2026-11-21T22:25:29.103603+00:00",
+    "reserved_or_estimated_usd": 0.017538,
+    "usage_known": true
+  },
+  {
+    "trial_id": "af147124f8b39c4c26fe954d",
+    "started_at": "2026-11-21T22:25:31.392071+00:00",
+    "reserved_or_estimated_usd": 0.018426,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0dfe814a87b12f8d2844244e",
+    "started_at": "2026-11-21T22:25:32.228194+00:00",
+    "reserved_or_estimated_usd": 0.015309,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ac42a5c1e384470d577ead59",
+    "started_at": "2026-11-21T22:25:36.743597+00:00",
+    "reserved_or_estimated_usd": 0.020586,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e5cd119fc315557845aa91ff",
+    "started_at": "2026-11-21T22:25:39.546132+00:00",
+    "reserved_or_estimated_usd": 0.012921,
+    "usage_known": true
+  },
+  {
+    "trial_id": "4b20557fd3b311979ccdc843",
+    "started_at": "2026-11-21T22:25:40.836600+00:00",
+    "reserved_or_estimated_usd": 0.011355,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d6f4e3a0dd8b4e37c93cc726",
+    "started_at": "2026-11-21T22:25:44.152346+00:00",
+    "reserved_or_estimated_usd": 0.016851,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3b4fbf1a10255ab250a62004",
+    "started_at": "2026-11-21T22:25:46.289961+00:00",
+    "reserved_or_estimated_usd": 0.015327,
+    "usage_known": true
+  },
+  {
+    "trial_id": "1ecad65bf590f3303363477e",
+    "started_at": "2026-11-21T22:25:47.911693+00:00",
+    "reserved_or_estimated_usd": 0.018207,
+    "usage_known": true
+  },
+  {
+    "trial_id": "4630b4028db2bf0b722c9dd9",
+    "started_at": "2026-11-21T22:25:48.947779+00:00",
+    "reserved_or_estimated_usd": 0.017232,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ad06527d7861c95c4b9adfdf",
+    "started_at": "2026-11-21T22:25:53.954611+00:00",
+    "reserved_or_estimated_usd": 0.017232,
+    "usage_known": true
+  },
+  {
+    "trial_id": "01791cecfe2bbe3249d98e81",
+    "started_at": "2026-11-21T22:25:56.108686+00:00",
+    "reserved_or_estimated_usd": 0.013059,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6061f9b29d195ba477901a86",
+    "started_at": "2026-11-21T22:25:57.179425+00:00",
+    "reserved_or_estimated_usd": 0.019851,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d3ae156c6df55d210e624a00",
+    "started_at": "2026-11-21T22:25:57.618270+00:00",
+    "reserved_or_estimated_usd": 0.010116,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d1069490c494a66e34abf46e",
+    "started_at": "2026-11-21T22:25:58.579012+00:00",
+    "reserved_or_estimated_usd": 0.014367,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e6bd9f78c75bd9576a24166b",
+    "started_at": "2026-11-21T22:26:03.416340+00:00",
+    "reserved_or_estimated_usd": 0.013374,
+    "usage_known": true
+  },
+  {
+    "trial_id": "12c4f3a835d1539706591d56",
+    "started_at": "2026-11-21T22:26:04.916663+00:00",
+    "reserved_or_estimated_usd": 0.023937,
+    "usage_known": true
+  },
+  {
+    "trial_id": "bd45fef4ffefda245bb25ce5",
+    "started_at": "2026-11-21T22:26:06.749994+00:00",
+    "reserved_or_estimated_usd": 0.022032,
+    "usage_known": true
+  },
+  {
+    "trial_id": "7db2f4a749e91623c5946f67",
+    "started_at": "2026-11-21T22:26:10.555408+00:00",
+    "reserved_or_estimated_usd": 0.012447,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c4ce46aed778de4a32be8fb2",
+    "started_at": "2026-11-21T22:26:10.721924+00:00",
+    "reserved_or_estimated_usd": 0.016911,
+    "usage_known": true
+  },
+  {
+    "trial_id": "fc9c166988719fa4d03cab53",
+    "started_at": "2026-11-21T22:26:16.166889+00:00",
+    "reserved_or_estimated_usd": 0.015279,
+    "usage_known": true
+  },
+  {
+    "trial_id": "223deb1a4267dca548ca30e3",
+    "started_at": "2026-11-21T22:26:16.235470+00:00",
+    "reserved_or_estimated_usd": 0.012756,
+    "usage_known": true
+  },
+  {
+    "trial_id": "4e88754d20ffea3237c6aa3c",
+    "started_at": "2026-11-21T22:26:17.999769+00:00",
+    "reserved_or_estimated_usd": 0.009513,
+    "usage_known": true
+  },
+  {
+    "trial_id": "86188e888f06ff3e8f9a8da4",
+    "started_at": "2026-11-21T22:26:23.528493+00:00",
+    "reserved_or_estimated_usd": 0.013362,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6c30eb821b60b9dfa3c3115a",
+    "started_at": "2026-11-21T22:26:24.004929+00:00",
+    "reserved_or_estimated_usd": 0.012519,
+    "usage_known": true
+  },
+  {
+    "trial_id": "842426641ebdaa72a6990a0f",
+    "started_at": "2026-11-21T22:26:24.790361+00:00",
+    "reserved_or_estimated_usd": 0.011745,
+    "usage_known": true
+  },
+  {
+    "trial_id": "58589c568a0be77a67786720",
+    "started_at": "2026-11-21T22:26:24.989508+00:00",
+    "reserved_or_estimated_usd": 0.016182,
+    "usage_known": true
+  },
+  {
+    "trial_id": "28c8a3e912766e6ee361cc97",
+    "started_at": "2026-11-21T22:26:26.624275+00:00",
+    "reserved_or_estimated_usd": 0.013326,
+    "usage_known": true
+  },
+  {
+    "trial_id": "cca1f89146de292fcd4b2fb5",
+    "started_at": "2026-11-21T22:26:29.722261+00:00",
+    "reserved_or_estimated_usd": 0.020022,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3fd67a1840781c558a53fc73",
+    "started_at": "2026-11-21T22:26:32.158425+00:00",
+    "reserved_or_estimated_usd": 0.012261,
+    "usage_known": true
+  },
+  {
+    "trial_id": "12877168e28d03681a63d5fd",
+    "started_at": "2026-11-21T22:26:33.002312+00:00",
+    "reserved_or_estimated_usd": 0.011733,
+    "usage_known": true
+  },
+  {
+    "trial_id": "738be0d00a08520af4a86df8",
+    "started_at": "2026-11-21T22:26:34.681974+00:00",
+    "reserved_or_estimated_usd": 0.013011,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6501e1475c667f8d4f24ab90",
+    "started_at": "2026-11-21T22:26:39.750288+00:00",
+    "reserved_or_estimated_usd": 0.007512,
+    "usage_known": true
+  },
+  {
+    "trial_id": "701ca56ead9bb5f413bf418c",
+    "started_at": "2026-11-21T22:26:41.656646+00:00",
+    "reserved_or_estimated_usd": 0.011598,
+    "usage_known": true
+  },
+  {
+    "trial_id": "522e2085b3efcb8aa7b2c135",
+    "started_at": "2026-11-21T22:26:42.376162+00:00",
+    "reserved_or_estimated_usd": 0.013359,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c81355411fd453ceb9851f06",
+    "started_at": "2026-11-21T22:26:43.241404+00:00",
+    "reserved_or_estimated_usd": 0.014316,
+    "usage_known": true
+  },
+  {
+    "trial_id": "acda7d6ae107e9d7995eda28",
+    "started_at": "2026-11-21T22:26:43.635557+00:00",
+    "reserved_or_estimated_usd": 0.008373,
+    "usage_known": true
+  },
+  {
+    "trial_id": "af99a82f518a7abddef00d89",
+    "started_at": "2026-11-21T22:26:44.563156+00:00",
+    "reserved_or_estimated_usd": 0.017247,
+    "usage_known": true
+  },
+  {
+    "trial_id": "089c4ff524cb93d89b3121ae",
+    "started_at": "2026-11-21T22:26:48.507108+00:00",
+    "reserved_or_estimated_usd": 0.013074,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2b099a2fae29a232465a91d4",
+    "started_at": "2026-11-21T22:26:50.643637+00:00",
+    "reserved_or_estimated_usd": 0.017031,
+    "usage_known": true
+  },
+  {
+    "trial_id": "b902bf2872a7bb4a0424f412",
+    "started_at": "2026-11-21T22:26:53.645791+00:00",
+    "reserved_or_estimated_usd": 0.012417,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e453e568efbc4b14c33e8a64",
+    "started_at": "2026-11-21T22:26:56.213249+00:00",
+    "reserved_or_estimated_usd": 0.018189,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f36fad63d4fbd3d4e26593de",
+    "started_at": "2026-11-21T22:26:59.780160+00:00",
+    "reserved_or_estimated_usd": 0.013932,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a48d212680d51a77cac903e5",
+    "started_at": "2026-11-21T22:27:00.386330+00:00",
+    "reserved_or_estimated_usd": 0.017745,
+    "usage_known": true
+  },
+  {
+    "trial_id": "93751471b14e9be515a2ea8e",
+    "started_at": "2026-11-21T22:27:00.911710+00:00",
+    "reserved_or_estimated_usd": 0.021087,
+    "usage_known": true
+  },
+  {
+    "trial_id": "21561e9d08a1e83a62cdef76",
+    "started_at": "2026-11-21T22:27:02.236933+00:00",
+    "reserved_or_estimated_usd": 0.007413,
+    "usage_known": true
+  },
+  {
+    "trial_id": "91abc97a2aa1d7cc23113f37",
+    "started_at": "2026-11-21T22:27:02.958847+00:00",
+    "reserved_or_estimated_usd": 0.016242,
+    "usage_known": true
+  },
+  {
+    "trial_id": "b917df309507f15dda2b8abc",
+    "started_at": "2026-11-21T22:27:03.711547+00:00",
+    "reserved_or_estimated_usd": 0.023007,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a5884d2cf8cbcc844904422c",
+    "started_at": "2026-11-21T22:27:11.265838+00:00",
+    "reserved_or_estimated_usd": 0.011046,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d1d5d47b1a1cb2a1eebda2c6",
+    "started_at": "2026-11-21T22:27:11.696645+00:00",
+    "reserved_or_estimated_usd": 0.012447,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6138c4fdde5c06f678020922",
+    "started_at": "2026-11-21T22:27:12.049364+00:00",
+    "reserved_or_estimated_usd": 0.015246,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f22f9138d69fc6bdea1c526b",
+    "started_at": "2026-11-21T22:27:15.541171+00:00",
+    "reserved_or_estimated_usd": 0.016116,
+    "usage_known": true
+  },
+  {
+    "trial_id": "cd429b513420392a590f9280",
+    "started_at": "2026-11-21T22:27:19.148293+00:00",
+    "reserved_or_estimated_usd": 0.014322,
+    "usage_known": true
+  },
+  {
+    "trial_id": "7b838df091ea40bb75d87201",
+    "started_at": "2026-11-21T22:27:20.113293+00:00",
+    "reserved_or_estimated_usd": 0.013356,
+    "usage_known": true
+  },
+  {
+    "trial_id": "88e3bb5d88d1b5ea51cf33ae",
+    "started_at": "2026-11-21T22:27:20.499407+00:00",
+    "reserved_or_estimated_usd": 0.012201,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a43cf5e5ec81ff99e188fcd0",
+    "started_at": "2026-11-21T22:27:26.703154+00:00",
+    "reserved_or_estimated_usd": 0.013377,
+    "usage_known": true
+  },
+  {
+    "trial_id": "efd1022cde5fc46684472f53",
+    "started_at": "2026-11-21T22:27:27.789447+00:00",
+    "reserved_or_estimated_usd": 0.012429,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0fc383b0216fad2c5bb314c6",
+    "started_at": "2026-11-21T22:27:30.531971+00:00",
+    "reserved_or_estimated_usd": 0.011496,
+    "usage_known": true
+  },
+  {
+    "trial_id": "fd9dfdbf95f383fe19e57dc6",
+    "started_at": "2026-11-21T22:27:31.239250+00:00",
+    "reserved_or_estimated_usd": 0.016272,
+    "usage_known": true
+  },
+  {
+    "trial_id": "18ea4104bad69ed2f7de626c",
+    "started_at": "2026-11-21T22:27:32.807629+00:00",
+    "reserved_or_estimated_usd": 0.011565,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c0ca83a3ec94e72040d6928b",
+    "started_at": "2026-11-21T22:27:37.204684+00:00",
+    "reserved_or_estimated_usd": 0.011691,
+    "usage_known": true
+  },
+  {
+    "trial_id": "86a6139b40734607f1a23227",
+    "started_at": "2026-11-21T22:27:39.675374+00:00",
+    "reserved_or_estimated_usd": 0.014319,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0de0bffa42998c82bbe004ce",
+    "started_at": "2026-11-21T22:27:41.240716+00:00",
+    "reserved_or_estimated_usd": 0.014232,
+    "usage_known": true
+  },
+  {
+    "trial_id": "603af4c67ecc09dde004140c",
+    "started_at": "2026-11-21T22:27:42.892414+00:00",
+    "reserved_or_estimated_usd": 0.011286,
+    "usage_known": true
+  },
+  {
+    "trial_id": "8329508eaaa370526383f2bc",
+    "started_at": "2026-11-21T22:27:46.037592+00:00",
+    "reserved_or_estimated_usd": 0.013407,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a25d5857b7b09e2d57225d5a",
+    "started_at": "2026-11-21T22:27:47.514755+00:00",
+    "reserved_or_estimated_usd": 0.017202,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5a5a06fd42f41dad4a96ba4d",
+    "started_at": "2026-11-21T22:27:47.692845+00:00",
+    "reserved_or_estimated_usd": 0.022017,
+    "usage_known": true
+  },
+  {
+    "trial_id": "09f749bd512cb0327d5e565a",
+    "started_at": "2026-11-21T22:27:51.197489+00:00",
+    "reserved_or_estimated_usd": 0.012066,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d816e59e4c3986a4721b5264",
+    "started_at": "2026-11-21T22:27:53.004259+00:00",
+    "reserved_or_estimated_usd": 0.014118,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e54437774f50a80664267b3a",
+    "started_at": "2026-11-21T22:27:56.289757+00:00",
+    "reserved_or_estimated_usd": 0.013377,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c192440978f402d5a4992ef6",
+    "started_at": "2026-11-21T22:27:57.529616+00:00",
+    "reserved_or_estimated_usd": 0.010695,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0ca4c8ebb2c598887bfcc636",
+    "started_at": "2026-11-21T22:28:01.386431+00:00",
+    "reserved_or_estimated_usd": 0.010761,
+    "usage_known": true
+  },
+  {
+    "trial_id": "60155b8f6e1a31109f5d0ec3",
+    "started_at": "2026-11-21T22:28:02.411213+00:00",
+    "reserved_or_estimated_usd": 0.015297,
+    "usage_known": true
+  },
+  {
+    "trial_id": "059a597b6835b921a79d3feb",
+    "started_at": "2026-11-21T22:28:04.235571+00:00",
+    "reserved_or_estimated_usd": 0.012951,
+    "usage_known": true
+  },
+  {
+    "trial_id": "af2e5be44680ef0765362331",
+    "started_at": "2026-11-21T22:28:07.431657+00:00",
+    "reserved_or_estimated_usd": 0.012978,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c4116d124c682831567d832c",
+    "started_at": "2026-11-21T22:28:09.262411+00:00",
+    "reserved_or_estimated_usd": 0.010251,
+    "usage_known": true
+  },
+  {
+    "trial_id": "309b69f673a5055198edb64a",
+    "started_at": "2026-11-21T22:28:10.592963+00:00",
+    "reserved_or_estimated_usd": 0.011121,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f0927bbf6a7e22cdb96286d4",
+    "started_at": "2026-11-21T22:28:14.511549+00:00",
+    "reserved_or_estimated_usd": 0.013392,
+    "usage_known": true
+  },
+  {
+    "trial_id": "33bbed3572a7660fef667fc5",
+    "started_at": "2026-11-21T22:28:16.397253+00:00",
+    "reserved_or_estimated_usd": 0.015312,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0a108e538846d0ca4ad4cddd",
+    "started_at": "2026-11-21T22:28:16.654639+00:00",
+    "reserved_or_estimated_usd": 0.014631,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3b048e46186cfd23db272bee",
+    "started_at": "2026-11-21T22:28:20.573979+00:00",
+    "reserved_or_estimated_usd": 0.012309,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d802d29954e1c31e8769999d",
+    "started_at": "2026-11-21T22:28:22.452710+00:00",
+    "reserved_or_estimated_usd": 0.013374,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d02304712fd99c4c4a3d1c48",
+    "started_at": "2026-11-21T22:28:23.612170+00:00",
+    "reserved_or_estimated_usd": 0.013392,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5c90f349722ce0346ecc17dc",
+    "started_at": "2026-11-21T22:28:26.204111+00:00",
+    "reserved_or_estimated_usd": 0.012726,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3e3fb5be2326001fbd698a5a",
+    "started_at": "2026-11-21T22:28:28.442229+00:00",
+    "reserved_or_estimated_usd": 0.013395,
+    "usage_known": true
+  },
+  {
+    "trial_id": "84b83fc3f34710589073ccb7",
+    "started_at": "2026-11-21T22:28:29.094439+00:00",
+    "reserved_or_estimated_usd": 0.00933,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d5e149d2c446527a480ec9f7",
+    "started_at": "2026-11-21T22:28:29.606795+00:00",
+    "reserved_or_estimated_usd": 0.015471,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f07ef9559e37320e255b303e",
+    "started_at": "2026-11-21T22:28:30.500995+00:00",
+    "reserved_or_estimated_usd": 0.013392,
+    "usage_known": true
+  },
+  {
+    "trial_id": "21cf72fcdf4a304dd6b01618",
+    "started_at": "2026-11-21T22:28:35.674871+00:00",
+    "reserved_or_estimated_usd": 0.012183,
+    "usage_known": true
+  },
+  {
+    "trial_id": "77c23bc8bae6f6c29ecc1a37",
+    "started_at": "2026-11-21T22:28:35.749876+00:00",
+    "reserved_or_estimated_usd": 0.014526,
+    "usage_known": true
+  },
+  {
+    "trial_id": "87c26d25242ccaed4426f6e3",
+    "started_at": "2026-11-21T22:28:36.782275+00:00",
+    "reserved_or_estimated_usd": 0.012516,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6a9c0d453740051aa6e682a1",
+    "started_at": "2026-11-21T22:28:40.155685+00:00",
+    "reserved_or_estimated_usd": 0.011439,
+    "usage_known": true
+  },
+  {
+    "trial_id": "94c78c680823ff57c0b46a66",
+    "started_at": "2026-11-21T22:28:45.483188+00:00",
+    "reserved_or_estimated_usd": 0.014337,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e01583c996b9354d4723cc4d",
+    "started_at": "2026-11-21T22:28:45.639745+00:00",
+    "reserved_or_estimated_usd": 0.013407,
+    "usage_known": true
+  },
+  {
+    "trial_id": "68581c34fa4a3f95362c312c",
+    "started_at": "2026-11-21T22:28:45.957607+00:00",
+    "reserved_or_estimated_usd": 0.012417,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a4b8ecb31b8f63d98d0ea5ae",
+    "started_at": "2026-11-21T22:28:46.928790+00:00",
+    "reserved_or_estimated_usd": 0.017643,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a426d44924d324f7f23a21ff",
+    "started_at": "2026-11-21T22:28:51.722102+00:00",
+    "reserved_or_estimated_usd": 0.015312,
+    "usage_known": true
+  },
+  {
+    "trial_id": "54a6eb33f7826c99e3ac204f",
+    "started_at": "2026-11-21T22:28:51.973782+00:00",
+    "reserved_or_estimated_usd": 0.012498,
+    "usage_known": true
+  },
+  {
+    "trial_id": "1ab6344358add4ae2544cd0c",
+    "started_at": "2026-11-21T22:28:52.627326+00:00",
+    "reserved_or_estimated_usd": 0.010686,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3eb103e3128a62fa2010a7e3",
+    "started_at": "2026-11-21T22:28:58.685948+00:00",
+    "reserved_or_estimated_usd": 0.010506,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a8627711fc19bdd5770bdf8c",
+    "started_at": "2026-11-21T22:28:58.781462+00:00",
+    "reserved_or_estimated_usd": 0.007512,
+    "usage_known": true
+  },
+  {
+    "trial_id": "607e8184da45d6007a72ec63",
+    "started_at": "2026-11-21T22:29:00.452173+00:00",
+    "reserved_or_estimated_usd": 0.016155,
+    "usage_known": true
+  },
+  {
+    "trial_id": "97945f4bf91e43e3ca9ef0f2",
+    "started_at": "2026-11-21T22:29:02.274815+00:00",
+    "reserved_or_estimated_usd": 0.012402,
+    "usage_known": true
+  },
+  {
+    "trial_id": "971fd736b540c7a720e5f13f",
+    "started_at": "2026-11-21T22:29:02.891202+00:00",
+    "reserved_or_estimated_usd": 0.011307,
+    "usage_known": true
+  },
+  {
+    "trial_id": "b0fcdc3e907b350471995c9e",
+    "started_at": "2026-11-21T22:29:03.528450+00:00",
+    "reserved_or_estimated_usd": 0.012936,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3015e9b55908a82ed26c2476",
+    "started_at": "2026-11-21T22:29:05.970344+00:00",
+    "reserved_or_estimated_usd": 0.012669,
+    "usage_known": true
+  },
+  {
+    "trial_id": "49bb21e2bd8391d572b916f2",
+    "started_at": "2026-11-21T22:29:07.501275+00:00",
+    "reserved_or_estimated_usd": 0.014319,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c3d1e02ff885b0848a32b1f7",
+    "started_at": "2026-11-21T22:29:08.318400+00:00",
+    "reserved_or_estimated_usd": 0.014367,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f9d7b06b9b846e9ae5478e83",
+    "started_at": "2026-11-21T22:29:14.182770+00:00",
+    "reserved_or_estimated_usd": 0.017232,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e869a188fbac0e197c9f651f",
+    "started_at": "2026-11-21T22:29:14.799784+00:00",
+    "reserved_or_estimated_usd": 0.012417,
+    "usage_known": true
+  },
+  {
+    "trial_id": "df91c7a89e7ca7d523e507d4",
+    "started_at": "2026-11-21T22:29:15.086711+00:00",
+    "reserved_or_estimated_usd": 0.017361,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ddb44692f12377f17b667672",
+    "started_at": "2026-11-21T22:29:16.995280+00:00",
+    "reserved_or_estimated_usd": 0.012429,
+    "usage_known": true
+  },
+  {
+    "trial_id": "1e6b4bed15794639da9662b1",
+    "started_at": "2026-11-21T22:29:21.422378+00:00",
+    "reserved_or_estimated_usd": 0.015576,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ce1232b8ea98a6a0ddf746e7",
+    "started_at": "2026-11-21T22:29:22.335115+00:00",
+    "reserved_or_estimated_usd": 0.014319,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3ca75edf1fc132029a64f09a",
+    "started_at": "2026-11-21T22:29:22.554186+00:00",
+    "reserved_or_estimated_usd": 0.012708,
+    "usage_known": true
+  },
+  {
+    "trial_id": "aa39827298b0065887389f5c",
+    "started_at": "2026-11-21T22:29:26.477398+00:00",
+    "reserved_or_estimated_usd": 0.01557,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0f880af4f141bd8577744346",
+    "started_at": "2026-11-21T22:29:29.802513+00:00",
+    "reserved_or_estimated_usd": 0.015327,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2c4d4861929f18c5c0aba2c5",
+    "started_at": "2026-11-21T22:29:31.927855+00:00",
+    "reserved_or_estimated_usd": 0.011253,
+    "usage_known": true
+  },
+  {
+    "trial_id": "98552e0f17366fd13fd7c5ec",
+    "started_at": "2026-11-21T22:29:33.251912+00:00",
+    "reserved_or_estimated_usd": 0.013071,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c4080965a088ab5c586fc9ff",
+    "started_at": "2026-11-21T22:29:36.086451+00:00",
+    "reserved_or_estimated_usd": 0.011442,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2f5b4f078e7ee7387fcdd943",
+    "started_at": "2026-11-21T22:29:37.162591+00:00",
+    "reserved_or_estimated_usd": 0.012741,
+    "usage_known": true
+  },
+  {
+    "trial_id": "de211245b9b2ba5612d0eb30",
+    "started_at": "2026-11-21T22:29:37.523271+00:00",
+    "reserved_or_estimated_usd": 0.016206,
+    "usage_known": true
+  },
+  {
+    "trial_id": "4e9bd9f379d303e08c131add",
+    "started_at": "2026-11-21T22:29:41.689229+00:00",
+    "reserved_or_estimated_usd": 0.013275,
+    "usage_known": true
+  },
+  {
+    "trial_id": "7fed01040588288310a51276",
+    "started_at": "2026-11-21T22:29:43.415703+00:00",
+    "reserved_or_estimated_usd": 0.01236,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2bcf9243abbee0c7d3164201",
+    "started_at": "2026-11-21T22:29:45.443093+00:00",
+    "reserved_or_estimated_usd": 0.019167,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9ee38d964dc2d27e273d2af9",
+    "started_at": "2026-11-21T22:29:48.299542+00:00",
+    "reserved_or_estimated_usd": 0.012363,
+    "usage_known": true
+  },
+  {
+    "trial_id": "119faad6de36f9e2a89eab6c",
+    "started_at": "2026-11-21T22:29:48.636562+00:00",
+    "reserved_or_estimated_usd": 0.016266,
+    "usage_known": true
+  },
+  {
+    "trial_id": "82789ffe4e43f106da5b3e6c",
+    "started_at": "2026-11-21T22:29:48.917343+00:00",
+    "reserved_or_estimated_usd": 0.017076,
+    "usage_known": true
+  },
+  {
+    "trial_id": "da4ee88a7b94c9d548b230c8",
+    "started_at": "2026-11-21T22:29:54.999217+00:00",
+    "reserved_or_estimated_usd": 0.011811,
+    "usage_known": true
+  },
+  {
+    "trial_id": "82a9414f5935cbdc78e34010",
+    "started_at": "2026-11-21T22:29:56.342471+00:00",
+    "reserved_or_estimated_usd": 0.014322,
+    "usage_known": true
+  },
+  {
+    "trial_id": "8aca0a532082729301d118a2",
+    "started_at": "2026-11-21T22:29:59.143324+00:00",
+    "reserved_or_estimated_usd": 0.019152,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9075349be94ebb036f12758e",
+    "started_at": "2026-11-21T22:30:02.742630+00:00",
+    "reserved_or_estimated_usd": 0.009666,
+    "usage_known": true
+  },
+  {
+    "trial_id": "a237ea650c59ec40904ab00e",
+    "started_at": "2026-11-21T22:30:03.526774+00:00",
+    "reserved_or_estimated_usd": 0.013653,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f2d2d0b4e3912f98a8479017",
+    "started_at": "2026-11-21T22:30:05.798800+00:00",
+    "reserved_or_estimated_usd": 0.014196,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d1c892237f28ccffdfc3f1e8",
+    "started_at": "2026-11-21T22:30:08.442305+00:00",
+    "reserved_or_estimated_usd": 0.014166,
+    "usage_known": true
+  },
+  {
+    "trial_id": "edb9e171f002e4ac7715ff05",
+    "started_at": "2026-11-21T22:30:09.043191+00:00",
+    "reserved_or_estimated_usd": 0.018102,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c57c6afc2ad1977421598493",
+    "started_at": "2026-11-21T22:30:14.354108+00:00",
+    "reserved_or_estimated_usd": 0.011691,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5dd62032a203eaf237bf50e5",
+    "started_at": "2026-11-21T22:30:17.040976+00:00",
+    "reserved_or_estimated_usd": 0.011472,
+    "usage_known": true
+  },
+  {
+    "trial_id": "f9d2be963c5b487eb5aa2e35",
+    "started_at": "2026-11-21T22:30:18.194893+00:00",
+    "reserved_or_estimated_usd": 0.013851,
+    "usage_known": true
+  },
+  {
+    "trial_id": "05859153a18112f91f48b705",
+    "started_at": "2026-11-21T22:30:19.025027+00:00",
+    "reserved_or_estimated_usd": 0.019134,
+    "usage_known": true
+  },
+  {
+    "trial_id": "6a167d6cc312d2a8e91d52bf",
+    "started_at": "2026-11-21T22:30:23.499276+00:00",
+    "reserved_or_estimated_usd": 0.012447,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3cf6e49fb271e1197a46b8f5",
+    "started_at": "2026-11-21T22:30:23.768617+00:00",
+    "reserved_or_estimated_usd": 0.011478,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3e6be822d381a446e218f5fe",
+    "started_at": "2026-11-21T22:30:27.871987+00:00",
+    "reserved_or_estimated_usd": 0.013359,
+    "usage_known": true
+  },
+  {
+    "trial_id": "68062ca67c90d31a9c402ff0",
+    "started_at": "2026-11-21T22:30:29.072232+00:00",
+    "reserved_or_estimated_usd": 0.012591,
+    "usage_known": true
+  },
+  {
+    "trial_id": "8c2089ba049a9d3e8496a367",
+    "started_at": "2026-11-21T22:30:33.156344+00:00",
+    "reserved_or_estimated_usd": 0.010497,
+    "usage_known": true
+  },
+  {
+    "trial_id": "1d6781e413b4a265e72ddfae",
+    "started_at": "2026-11-21T22:30:34.452638+00:00",
+    "reserved_or_estimated_usd": 0.014631,
+    "usage_known": true
+  },
+  {
+    "trial_id": "be47f662d15324e835f3cd5d",
+    "started_at": "2026-11-21T22:30:35.939815+00:00",
+    "reserved_or_estimated_usd": 0.018189,
+    "usage_known": true
+  },
+  {
+    "trial_id": "c812901bbebb1f07de7b3e1c",
+    "started_at": "2026-11-21T22:30:37.982947+00:00",
+    "reserved_or_estimated_usd": 0.015336,
+    "usage_known": true
+  },
+  {
+    "trial_id": "478dce40155a7ee085021116",
+    "started_at": "2026-11-21T22:30:42.294880+00:00",
+    "reserved_or_estimated_usd": 0.012588,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5431af6988af8f24c3cf6510",
+    "started_at": "2026-11-21T22:30:44.038327+00:00",
+    "reserved_or_estimated_usd": 0.013041,
+    "usage_known": true
+  },
+  {
+    "trial_id": "38dfefc8a926c5aa8a127962",
+    "started_at": "2026-11-21T22:30:46.029638+00:00",
+    "reserved_or_estimated_usd": 0.016023,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2fe4ccec989f7bae182d62dd",
+    "started_at": "2026-11-21T22:30:47.509382+00:00",
+    "reserved_or_estimated_usd": 0.012414,
+    "usage_known": true
+  },
+  {
+    "trial_id": "07bb60ee988ed6d2accfd700",
+    "started_at": "2026-11-21T22:30:52.076539+00:00",
+    "reserved_or_estimated_usd": 0.016257,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0f70257c54f079fa17859d3b",
+    "started_at": "2026-11-21T22:30:53.556281+00:00",
+    "reserved_or_estimated_usd": 0.012417,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3ec789a24ecb1cf84cbc5030",
+    "started_at": "2026-11-21T22:30:54.801266+00:00",
+    "reserved_or_estimated_usd": 0.010497,
+    "usage_known": true
+  },
+  {
+    "trial_id": "98e94ba016c05ea38a5ea4f0",
+    "started_at": "2026-11-21T22:30:58.734619+00:00",
+    "reserved_or_estimated_usd": 0.008511,
+    "usage_known": true
+  },
+  {
+    "trial_id": "236163fd44c32b4ca4f63723",
+    "started_at": "2026-11-21T22:30:59.510059+00:00",
+    "reserved_or_estimated_usd": 0.018126,
+    "usage_known": true
+  },
+  {
+    "trial_id": "aca340691216e04c91074942",
+    "started_at": "2026-11-21T22:31:00.110342+00:00",
+    "reserved_or_estimated_usd": 0.016506,
+    "usage_known": true
+  },
+  {
+    "trial_id": "3e712b586c5f907deba19cb7",
+    "started_at": "2026-11-21T22:31:00.821550+00:00",
+    "reserved_or_estimated_usd": 0.014352,
+    "usage_known": true
+  },
+  {
+    "trial_id": "b477ae2f78a308bac702650b",
+    "started_at": "2026-11-21T22:31:04.132016+00:00",
+    "reserved_or_estimated_usd": 0.011046,
+    "usage_known": true
+  },
+  {
+    "trial_id": "92c72df30d34a6303fb7b4ba",
+    "started_at": "2026-11-21T22:31:07.376138+00:00",
+    "reserved_or_estimated_usd": 0.024897,
+    "usage_known": true
+  },
+  {
+    "trial_id": "7efb336e45ed1b3005534a1b",
+    "started_at": "2026-11-21T22:31:11.629851+00:00",
+    "reserved_or_estimated_usd": 0.011973,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9a61863de50a797dcb4f0c19",
+    "started_at": "2026-11-21T22:31:11.774454+00:00",
+    "reserved_or_estimated_usd": 0.013044,
+    "usage_known": true
+  },
+  {
+    "trial_id": "148129701db78ce9a3a7ef45",
+    "started_at": "2026-11-21T22:31:13.719401+00:00",
+    "reserved_or_estimated_usd": 0.012396,
+    "usage_known": true
+  },
+  {
+    "trial_id": "ff0666136504e24fd88d99ef",
+    "started_at": "2026-11-21T22:31:21.962868+00:00",
+    "reserved_or_estimated_usd": 0.012711,
+    "usage_known": true
+  },
+  {
+    "trial_id": "74fe06ae1a8b000ba15f1722",
+    "started_at": "2026-11-21T22:31:22.508911+00:00",
+    "reserved_or_estimated_usd": 0.023967,
+    "usage_known": true
+  },
+  {
+    "trial_id": "cd3952bf848ad86c03ac41bb",
+    "started_at": "2026-11-21T22:31:22.589615+00:00",
+    "reserved_or_estimated_usd": 0.012996,
+    "usage_known": true
+  },
+  {
+    "trial_id": "36fafdf6ec3b24bc8f1fa462",
+    "started_at": "2026-11-21T22:31:23.754142+00:00",
+    "reserved_or_estimated_usd": 0.013275,
+    "usage_known": true
+  },
+  {
+    "trial_id": "010e1bdd52171e05428200ed",
+    "started_at": "2026-11-21T22:31:31.019949+00:00",
+    "reserved_or_estimated_usd": 0.013551,
+    "usage_known": true
+  },
+  {
+    "trial_id": "510e98edd51cce62358c6030",
+    "started_at": "2026-11-21T22:31:32.804605+00:00",
+    "reserved_or_estimated_usd": 0.015324,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0dcbe53dd91a0432d75bc209",
+    "started_at": "2026-11-21T22:31:33.153243+00:00",
+    "reserved_or_estimated_usd": 0.009537,
+    "usage_known": true
+  },
+  {
+    "trial_id": "77bcdd109f732a51b260b6eb",
+    "started_at": "2026-11-21T22:31:33.637415+00:00",
+    "reserved_or_estimated_usd": 0.020982,
+    "usage_known": true
+  },
+  {
+    "trial_id": "0fbf54031d0f93155e9709b9",
+    "started_at": "2026-11-21T22:31:38.168780+00:00",
+    "reserved_or_estimated_usd": 0.015312,
+    "usage_known": true
+  },
+  {
+    "trial_id": "1d68d29529ce086b93115fb7",
+    "started_at": "2026-11-21T22:31:39.636508+00:00",
+    "reserved_or_estimated_usd": 0.009429,
+    "usage_known": true
+  },
+  {
+    "trial_id": "d4c64c7e5abad0e670a50adb",
+    "started_at": "2026-11-21T22:31:42.983735+00:00",
+    "reserved_or_estimated_usd": 0.014139,
+    "usage_known": true
+  },
+  {
+    "trial_id": "9bf276a1478e2404c6b50705",
+    "started_at": "2026-11-21T22:31:43.217172+00:00",
+    "reserved_or_estimated_usd": 0.013386,
+    "usage_known": true
+  },
+  {
+    "trial_id": "4ecc007d551a905a14f775db",
+    "started_at": "2026-11-21T22:31:44.858313+00:00",
+    "reserved_or_estimated_usd": 0.012726,
+    "usage_known": true
+  },
+  {
+    "trial_id": "e78da128176b9e9395707470",
+    "started_at": "2026-11-21T22:31:45.307836+00:00",
+    "reserved_or_estimated_usd": 0.017217,
+    "usage_known": true
+  },
+  {
+    "trial_id": "b847c3461c53f3147578947a",
+    "started_at": "2026-11-21T22:31:50.161402+00:00",
+    "reserved_or_estimated_usd": 0.012576,
+    "usage_known": true
+  },
+  {
+    "trial_id": "2fddcf493f40da8a0a3953c4",
+    "started_at": "2026-11-21T22:31:53.594973+00:00",
+    "reserved_or_estimated_usd": 0.013977,
+    "usage_known": true
+  },
+  {
+    "trial_id": "5671c0ac82f07afce7241416",
+    "started_at": "2026-11-21T22:31:54.572823+00:00",
+    "reserved_or_estimated_usd": 0.011766,
+    "usage_known": true
+  }
+]

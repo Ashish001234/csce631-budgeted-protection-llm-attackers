@@ -1,0 +1,20 @@
+{
+  "policy_entries": 80,
+  "planned_calls": 640,
+  "max_mixture_error": 1.1102230246251565e-15,
+  "sse_matches_frozen_primary": true,
+  "min_margin_by_arm": {
+    "eps_0.01": 0.009999999999999565,
+    "eps_0.03": 0.029999999999999583,
+    "eps_0.06": 0.0599999999999995
+  },
+  "mean_rational_value_by_arm": {
+    "sse_concurrent": 0.6691401913701471,
+    "eps_0.01": 0.6607221376823521,
+    "eps_0.03": 0.6448019783907798,
+    "eps_0.06": 0.621029444477867
+  },
+  "api_calls": 0,
+  "numpy_version": "2.4.3",
+  "scipy_version": "1.16.3"
+}

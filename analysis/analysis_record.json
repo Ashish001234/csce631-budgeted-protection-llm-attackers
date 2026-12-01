@@ -1,0 +1,10 @@
+{
+  "files": {
+    "analyze_held_out.py": "2cb60963c6e674479eb3024741fd5111d5df9e42e26b8467392b0bc8fe771463",
+    "test_analysis.py": "199c3d216d5726d719383a57fe7392b75897d1d80807068292ffb0a2f5a3ba13",
+    "analysis/held_out_results.json": "18f933aef9c09d2cfa12b384ab1a5d38b1f9298f0855c48ec4bed12a8f780ca9",
+    "analysis/per_game_results.json": "e603af3e4b103c38c8d425c92e0f3bc2ba96d992ddcae5979ed3a02bd7fc9b9b",
+    "analysis/tie_diagnostics.json": "6da69cff53ecbaf5df0bb4553a1e22d966f92ed171d33e98aaae2f181c61e388"
+  },
+  "note": "Initial complete-dataset analysis and explanatory tie diagnostics; frozen scientific inputs unchanged."
+}

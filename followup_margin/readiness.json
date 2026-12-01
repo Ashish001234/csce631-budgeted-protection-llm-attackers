@@ -1,0 +1,21 @@
+{
+  "updated_at": "2026-11-21T22:03:47.087390+00:00",
+  "planned": 640,
+  "completed": 0,
+  "unfinished_attempts": 0,
+  "models": {},
+  "followup_lifetime_estimated_or_reserved_usd": 0,
+  "rolling_project_estimated_or_reserved_usd": 0,
+  "rolling_other_local_usd": 0,
+  "available_before_next_reservation_usd": 10,
+  "unknown_usage_reservations": 0,
+  "stop_reason": "prepared_not_started",
+  "no_interim_payoff_analysis": true,
+  "projected_full_followup_usd": 8.125661999999995,
+  "projection_by_model_usd": {
+    "protected.Claude Sonnet 4.5": 3.8447759999999995,
+    "protected.gpt-5-mini": 4.280885999999996
+  },
+  "projection_note": "Planning estimate from the primary held-out mean cost per call at configured rates; not a billing quote.",
+  "next_step": "Run when ready. A budget stop checkpoints safely; rerun later to resume without repeating completed calls."
+}

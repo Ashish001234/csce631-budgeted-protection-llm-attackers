@@ -1,0 +1,21 @@
+{
+  "scope": "Post-analysis explanatory diagnostic, not an additional primary test. Analytic tie convention was pre-specified as a sensitivity check.",
+  "models": {
+    "protected.Claude Sonnet 4.5": {
+      "mean_ideal_strong_sse": 0.6691401913701471,
+      "mean_adverse_sse": 0.1987972561710052,
+      "sse_games_with_best_response_ties": 20,
+      "fitted_games_with_unique_best_response": 20,
+      "observed_sse_valid": 198,
+      "observed_sse_defender_favorable": 59
+    },
+    "protected.gpt-5-mini": {
+      "mean_ideal_strong_sse": 0.6691401913701471,
+      "mean_adverse_sse": 0.1987972561710052,
+      "sse_games_with_best_response_ties": 20,
+      "fitted_games_with_unique_best_response": 20,
+      "observed_sse_valid": 200,
+      "observed_sse_defender_favorable": 38
+    }
+  }
+}

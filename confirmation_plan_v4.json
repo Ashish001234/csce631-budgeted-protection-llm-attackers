@@ -1,0 +1,22 @@
+{
+  "version": 4,
+  "scope": "Fresh development games only; 24 calls; unchanged strict parser and single think-envelope separation. No retries or repairs.",
+  "changes": [
+    "JSON-object response format for both routes",
+    "Final-answer boundary instruction",
+    "GPT output cap 8192; Sonnet unchanged 16384",
+    "Repeat format constraint alongside target data",
+    "Request low reasoning effort for GPT"
+  ],
+  "freeze_gate": {
+    "completed_calls": 24,
+    "valid_calls": 24,
+    "unknown_usage_calls": 0,
+    "transport_failures": 0
+  },
+  "on_failure": "Do not freeze. Preserve all attempts and report remaining issues.",
+  "cost_cap_cumulative_daily_estimate_usd": 1.5,
+  "limitation": "Passing this small operational check does not establish future zero failure rate or efficacy. Prices remain estimates.",
+  "previous_run": "C:\\Users\\ashis\\Downloads\\intelligent agents course material\\project\\pilot\\71c186478e7d",
+  "previous_outcome": "22/24 valid; not frozen"
+}

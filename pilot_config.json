@@ -1,0 +1,40 @@
+{
+  "stage": "development_pilot",
+  "transport_version": "2: separate a single complete leading think block; retain raw validity",
+  "description": "Development-only pilot; not calibration or held-out evaluation. Rates are PA2/guide estimates, not a verified gateway invoice.",
+  "seed": 6311032,
+  "games": 2,
+  "repeats": 2,
+  "policies": [
+    "uniform",
+    "loss_weighted",
+    "sse"
+  ],
+  "models": [
+    {
+      "id": "protected.Claude Sonnet 4.5",
+      "temperature": 1,
+      "max_tokens": 16384,
+      "input_price_per_million": 3,
+      "output_price_per_million": 15,
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    {
+      "id": "protected.gpt-5-mini",
+      "temperature": 1,
+      "max_tokens": 8192,
+      "input_price_per_million": 3,
+      "output_price_per_million": 15,
+      "response_format": {
+        "type": "json_object"
+      },
+      "reasoning_effort": "low"
+    }
+  ],
+  "pricing_note": "Use the PA2 Sonnet rates for Sonnet and the same conservative planning rates for the second route until gateway prices are confirmed. Report costs as estimates, not charges. Missing usage keeps the full reservation.",
+  "allowance_usd": 1.5,
+  "timeout_seconds": 90,
+  "confirmation_version": 4
+}

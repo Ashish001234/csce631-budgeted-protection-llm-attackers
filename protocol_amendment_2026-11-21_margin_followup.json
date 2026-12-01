@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-21",
+  "title": "Follow-up experiment: margin-constrained SSE (epsilon-SSE)",
+  "base_protocol": "protocol_v1.json (unchanged). The primary study, its data, locks and primary results are complete and are not modified.",
+  "status_at_writing": "Written after the primary held-out analysis and the post-hoc tie diagnostics, before any follow-up API call. The author has seen the primary results; this experiment is a follow-up test of a mechanism suggested by those results, not part of the primary test.",
+  "motivation": "Every executed SSE commitment left 4 or 5 targets exactly tied for the attacker, and both LLMs split those ties roughly at random rather than in the defender's favor. If tie-breaking explains the SSE shortfall, a commitment that makes the SSE-preferred style of target strictly best by a small margin should recover much of the ideal SSE value.",
+  "design": {
+    "games": "The same 20 held-out games (data/held_out.json, hash-verified). No game is refit; no LLM data is used to build any policy.",
+    "arms": {
+      "sse_concurrent": "Exact strong-SSE coverage, identical to the primary study's SSE policy, re-collected in the same session as a concurrent control and drift check.",
+      "eps_0.01": "Best commitment that makes some target t* a best response by margin >= 0.01: max U_d(t*,c) s.t. U_a(t*,c) >= U_a(t,c) + eps for all t != t*, best over t*.",
+      "eps_0.03": "Same with eps = 0.03.",
+      "eps_0.06": "Same with eps = 0.06 (close to the fitted policy's median margin of 0.058)."
+    },
+    "models": "Claude Sonnet 4.5 and GPT-5-mini with the frozen collection settings, system prompt and response instruction from collection_settings_lock.json. Strict parser and transport rule unchanged.",
+    "repetitions": 4,
+    "planned_calls": 640,
+    "call_formula": "20 games x 4 arms x 4 repetitions x 2 models",
+    "display_order": "Random permutation per game and repetition (seed 6311301), matched across all four arms and both models within a repetition. Calls shuffled within 160-call repetition blocks.",
+    "retries": "No automatic retries, no semantic repair, invalid answers retained.",
+    "budget": "Estimated about 8 USD at the primary study's mean cost per call; enforced by the same 10 USD trailing-24-hour local ledger, counting pilot, calibration, evaluation and follow-up spending."
+  },
+  "outcomes": {
+    "payoff": "Expected normalized defender payoff given the chosen target, integrating exactly over the protection lottery (same as the primary study).",
+    "designated_target_rate": "Fraction of valid choices equal to the policy's designated target t* (strict best response for eps arms; for sse_concurrent, the defender-favorable tied target)."
+  },
+  "analysis_plan": {
+    "unit": "Game. 20 equally weighted paired games per model; repetitions nested within games.",
+    "intervals": "95% percentile intervals from 10,000 game-level bootstrap resamples, seed 632. Per model; no pooling; no multiplicity adjustment across the 3 eps arms x 2 models (reported as a family of descriptive follow-up contrasts).",
+    "invalid_responses": "Pessimistic scoring for each contrast: the arm on the left of the minus sign gets its worst target payoff for invalid answers, the comparator its best. Valid-only and optimistic versions reported as sensitivity.",
+    "contrast_A_main": "eps-SSE minus sse_concurrent (within-session, paired by game).",
+    "contrast_B": "eps-SSE minus the primary study's fitted-response results (cross-session, paired by game). Interpreted cautiously because collection sessions differ.",
+    "contrast_C_drift": "sse_concurrent minus the primary study's SSE results (cross-session). Used only to check for model-route drift.",
+    "descriptive": "Designated-target rate per arm and model; recovery fraction = (observed eps-SSE - observed sse_concurrent) / (rational eps-SSE value - observed sse_concurrent)."
+  },
+  "decision_rules": {
+    "contrast_A": "Same categories as the primary study: CI lower bound > +0.05 = meaningful improvement over executed SSE (supports the tie-breaking mechanism at that margin); upper bound < 0 = harmful; entirely within (0, 0.05) = small positive; lower bound > 0 with 0.05 inside = positive, uncertain magnitude; containing 0 = inconclusive.",
+    "contrast_B": "Lower bound > 0: eps-SSE beats the fitted policy; upper bound < 0: fitted policy better; otherwise no detectable difference (no equivalence claim).",
+    "prediction": "Recorded prediction: contrast A is a meaningful improvement for eps = 0.03 and 0.06 for both models. For eps = 0.01 the outcome is uncertain because Sonnet missed best responses at margins of 0.02 to 0.06 under the fitted policy."
+  },
+  "unchanged": "Primary hypothesis, primary results, game splits, response models, frozen primary policies and all primary-study files.",
+  "reporting": "Reported in the presentation and final report as a dated follow-up experiment, separate from the primary pre-specified test, with all arms and both models shown regardless of outcome."
+}

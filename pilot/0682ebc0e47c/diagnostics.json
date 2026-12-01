@@ -1,0 +1,96 @@
+{
+  "scope": "Latest development pilot only; two games and two repeats per cell. No model-performance generalization.",
+  "directory": "C:\\Users\\ashis\\Downloads\\intelligent agents course material\\project\\pilot\\0682ebc0e47c",
+  "completed_calls": 24,
+  "planned_calls": 24,
+  "models": {
+    "protected.Claude Sonnet 4.5": {
+      "completed": 12,
+      "valid_final": 12,
+      "strict_raw_valid": 0,
+      "envelopes_separated": 12,
+      "best_responses": 10,
+      "input_tokens": 7300,
+      "output_tokens": 7132,
+      "unknown_usage_calls": 0,
+      "returned_models": [
+        "Claude Sonnet 4.5",
+        "protected.Claude Sonnet 4.5"
+      ],
+      "cells": {
+        "pilot-development-001/loss_weighted": [
+          3,
+          3
+        ],
+        "pilot-development-001/sse": [
+          2,
+          2
+        ],
+        "pilot-development-001/uniform": [
+          3,
+          3
+        ],
+        "pilot-development-000/sse": [
+          2,
+          3
+        ],
+        "pilot-development-000/uniform": [
+          2,
+          2
+        ],
+        "pilot-development-000/loss_weighted": [
+          2,
+          2
+        ]
+      },
+      "mean_attacker_payoff_gap": 0.00040160642570280514,
+      "median_latency_seconds": 11.461000000010245
+    },
+    "protected.gpt-5-mini": {
+      "completed": 12,
+      "valid_final": 12,
+      "strict_raw_valid": 12,
+      "envelopes_separated": 0,
+      "best_responses": 12,
+      "input_tokens": 6304,
+      "output_tokens": 7092,
+      "unknown_usage_calls": 0,
+      "returned_models": [
+        "gpt-5-mini",
+        "protected.gpt-5-mini"
+      ],
+      "cells": {
+        "pilot-development-000/loss_weighted": [
+          2,
+          2
+        ],
+        "pilot-development-000/sse": [
+          2,
+          3
+        ],
+        "pilot-development-001/uniform": [
+          3,
+          3
+        ],
+        "pilot-development-000/uniform": [
+          2,
+          2
+        ],
+        "pilot-development-001/sse": [
+          3,
+          1
+        ],
+        "pilot-development-001/loss_weighted": [
+          1,
+          1
+        ]
+      },
+      "mean_attacker_payoff_gap": 0.0,
+      "median_latency_seconds": 5.102000000013504
+    }
+  },
+  "all_pilot_versions_estimated_or_reserved_usd": 1.351557,
+  "pricing_caveat": "Conservative configured estimates, not gateway charges; verify prices before full collection.",
+  "held_out_calls": 0,
+  "calibration_calls": 0
+}

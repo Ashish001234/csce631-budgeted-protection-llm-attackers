@@ -1,0 +1,19 @@
+{
+  "saved_at": "2026-11-02T04:06:26.837981+00:00",
+  "completed": 1600,
+  "remaining": 0,
+  "valid": 1595,
+  "invalid": 5,
+  "evaluation_lifetime_estimated_or_reserved_usd": 20.314154999999975,
+  "rolling_total_estimated_or_reserved_usd": 8.800208999999999,
+  "next_request_max_reservation_usd": null,
+  "earliest_local_ledger_time_for_next_request": null,
+  "time_caveat": "Assumes no additional shared account spending; time is for the next request only. Trailing 24 hours, not a midnight reset. Credentials must still be valid.",
+  "events_sha256": "61630af73abfb1bb86a60c0b86e77c64bd3ed316a8717f6d1cfebe4608d036db",
+  "manifest_sha256": "607477ee4cc0e5f3d853da64277878d1746ee917832e94251abad2eca7c66091",
+  "policy_lock_sha256": "53bacce7ebdba20da4d9a0e6897f4bed6a73c5944ab55f90c436e8b7099004e5",
+  "unresolved_attempts": 0,
+  "unknown_usage_reservations": 0,
+  "no_interim_payoff_analysis": true,
+  "resume_command": "& './project/Start-Evaluation.ps1' -Mode Run -RemainingBudget 10"
+}

@@ -1,0 +1,32 @@
+{
+  "updated_at": "2026-11-02T03:37:03.308492+00:00",
+  "planned": 1600,
+  "completed": 901,
+  "unfinished_attempts": 0,
+  "models": {
+    "protected.gpt-5-mini": {
+      "completed": 448,
+      "valid": 448,
+      "invalid": 0
+    },
+    "protected.Claude Sonnet 4.5": {
+      "completed": 453,
+      "valid": 449,
+      "invalid": 4
+    }
+  },
+  "rolling_project_estimated_or_reserved_usd": 0.393114,
+  "rolling_other_local_usd": 0,
+  "available_before_next_reservation_usd": 9.606886,
+  "unknown_usage_reservations": 0,
+  "stop_reason": null,
+  "no_interim_payoff_analysis": true,
+  "projected_full_evaluation_usd": 17.756,
+  "projection_by_model_usd": {
+    "protected.Claude Sonnet 4.5": 8.868399999999998,
+    "protected.gpt-5-mini": 8.887600000000004
+  },
+  "projection_note": "Planning estimate from calibration mean cost at configured rates; different evaluation policies may change output lengths. Not a billing quote or authorization to overspend.",
+  "budget_window": "Trailing 24 hours; not a midnight reset.",
+  "next_step": "Run explicitly when ready; checkpoint at the budget cap and resume without changing settings or trial count."
+}

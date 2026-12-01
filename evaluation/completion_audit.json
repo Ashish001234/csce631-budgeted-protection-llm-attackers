@@ -1,0 +1,13 @@
+{
+  "completed": 1600,
+  "unique_attempts": 1600,
+  "cells": 160,
+  "repeats_per_cell": 10,
+  "valid": 1595,
+  "invalid": 5,
+  "transport_failures": 0,
+  "unfinished_attempts": 0,
+  "unknown_usage_reservations": 0,
+  "all_checks_passed": true,
+  "no_payoff_analysis_performed": true
+}

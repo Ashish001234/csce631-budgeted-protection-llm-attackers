@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-30T23:36:03.208966+00:00",
+  "complete": false,
+  "models": {
+    "protected.Claude Sonnet 4.5": {
+      "lambda": 50.0,
+      "negative_log_likelihood": 24.242603247990736,
+      "upper_boundary": true,
+      "valid_choices": 152.0,
+      "completed": 153,
+      "invalid": 1,
+      "observed_cells": 60,
+      "planned_cells": 60,
+      "status": "provisional_partial_calibration_fit",
+      "uniform_negative_log_likelihood": 244.63456268998326,
+      "interpretation": "Upper-bound fit is censored at 50; do not extend bound using held-out results."
+    },
+    "protected.gpt-5-mini": {
+      "lambda": 50.0,
+      "negative_log_likelihood": 21.780894127532527,
+      "upper_boundary": true,
+      "valid_choices": 147.0,
+      "completed": 147,
+      "invalid": 0,
+      "observed_cells": 60,
+      "planned_cells": 60,
+      "status": "provisional_partial_calibration_fit",
+      "uniform_negative_log_likelihood": 236.58737312781275,
+      "interpretation": "Upper-bound fit is censored at 50; do not extend bound using held-out results."
+    }
+  },
+  "manifest_sha256": "12eaa480485558b761d8e9bc1fd4a1b13090f20ec332250baa4f1bac43f22fc4",
+  "events_sha256": "3a2f493a28cd678a44b19bd0e66345558dcc01c7af46cb1acb49adc35e5fcdc2",
+  "settings_lock_sha256": "207da650a7b5d79c3e440180d63c0912e33db7f837d4d9b43d7a6fec8356611d",
+  "held_out_calls": 0,
+  "fit_scope": "Valid calibration choices only; invalids retained in logs. In-sample likelihood is descriptive, not predictive validation. Partial fits must not be treated as final."
+}

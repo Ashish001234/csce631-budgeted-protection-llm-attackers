@@ -1,0 +1,16 @@
+{
+  "snapshot": {
+    "created_at": "2026-10-30T23:51:48.123308+00:00",
+    "policies_sha256": "7850e29e7f707ddebf91075b7b2b4aeea9506a3c1649f3850cb8fc3987076e80",
+    "manifest_sha256": "607477ee4cc0e5f3d853da64277878d1746ee917832e94251abad2eca7c66091",
+    "checks_sha256": "5f9c5e628e909187f495b8ac1e923ecddf2dda2b028d5f0ae986cc93c4451094",
+    "response_model_lock_sha256": "27fb37be020dca2b9cccf8e425fa94c408a9eeec36620bf4c657d1f58c1c0b3b",
+    "settings_lock_sha256": "207da650a7b5d79c3e440180d63c0912e33db7f837d4d9b43d7a6fec8356611d",
+    "source_sha256": {
+      "prepare_evaluation.py": "a626803c765a02b60d09df65b63ae7fa22dc55d841b8708c30fe34829300dbde",
+      "security_game.py": "c95ebc3e0802d2820162d6c0225bf16933e81f18b3df8f1a3effe51abe16584a"
+    },
+    "scope": "Frozen defender policies and all held-out requests; no held-out API calls yet."
+  },
+  "sha256": "002ed9fc8a2410c1f41aca9974793417c28149d077036cb84970570b93c64994"
+}

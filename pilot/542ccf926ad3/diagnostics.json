@@ -1,0 +1,83 @@
+{
+  "scope": "Latest development pilot only; two games and two repeats per cell. No model-performance generalization.",
+  "directory": "C:\\Users\\ashis\\Downloads\\intelligent agents course material\\project\\pilot\\542ccf926ad3",
+  "completed_calls": 24,
+  "planned_calls": 24,
+  "models": {
+    "protected.gpt-5-mini": {
+      "completed": 12,
+      "valid_final": 10,
+      "strict_raw_valid": 10,
+      "envelopes_separated": 0,
+      "best_responses": 10,
+      "input_tokens": 5420,
+      "output_tokens": 13910,
+      "unknown_usage_calls": 0,
+      "returned_models": [
+        "gpt-5-mini",
+        "protected.gpt-5-mini"
+      ],
+      "cells": {
+        "pilot-development-000/sse": [
+          3,
+          2
+        ],
+        "pilot-development-000/loss_weighted": [
+          2,
+          2
+        ],
+        "pilot-development-001/uniform": [
+          1,
+          1
+        ],
+        "pilot-development-001/loss_weighted": [
+          1
+        ],
+        "pilot-development-000/uniform": [
+          2,
+          2
+        ],
+        "pilot-development-001/sse": [
+          1
+        ]
+      },
+      "mean_attacker_payoff_gap": 0.0,
+      "median_latency_seconds": 7.077999999979511
+    },
+    "protected.Claude Sonnet 4.5": {
+      "completed": 12,
+      "valid_final": 5,
+      "strict_raw_valid": 0,
+      "envelopes_separated": 12,
+      "best_responses": 5,
+      "input_tokens": 6332,
+      "output_tokens": 9648,
+      "unknown_usage_calls": 0,
+      "returned_models": [
+        "Claude Sonnet 4.5",
+        "protected.Claude Sonnet 4.5"
+      ],
+      "cells": {
+        "pilot-development-001/uniform": [
+          1,
+          1
+        ],
+        "pilot-development-000/loss_weighted": [
+          2
+        ],
+        "pilot-development-000/sse": [
+          4
+        ],
+        "pilot-development-000/uniform": [
+          2
+        ]
+      },
+      "mean_attacker_payoff_gap": 0.0,
+      "median_latency_seconds": 12.633000000030734
+    }
+  },
+  "all_pilot_versions_estimated_or_reserved_usd": 0.43092299999999994,
+  "pricing_caveat": "Conservative configured estimates, not gateway charges; verify prices before full collection.",
+  "held_out_calls": 0,
+  "calibration_calls": 0
+}

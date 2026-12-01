@@ -1,0 +1,627 @@
+{
+ "created": "2026-11-21",
+ "scope": "Post-hoc exploratory diagnostics on locked data; no API calls; not a primary test.",
+ "tie_audit": {
+  "sse": {
+   "1e-12": {
+    "games_with_tie": 20,
+    "mean_set_size": 4.85,
+    "size_counts": {
+     "5": 17,
+     "4": 3
+    }
+   },
+   "1e-10": {
+    "games_with_tie": 20,
+    "mean_set_size": 4.85,
+    "size_counts": {
+     "5": 17,
+     "4": 3
+    }
+   },
+   "1e-08": {
+    "games_with_tie": 20,
+    "mean_set_size": 4.85,
+    "size_counts": {
+     "5": 17,
+     "4": 3
+    }
+   },
+   "1e-06": {
+    "games_with_tie": 20,
+    "mean_set_size": 4.85,
+    "size_counts": {
+     "5": 17,
+     "4": 3
+    }
+   },
+   "0.0001": {
+    "games_with_tie": 20,
+    "mean_set_size": 4.85,
+    "size_counts": {
+     "5": 17,
+     "4": 3
+    }
+   },
+   "0.001": {
+    "games_with_tie": 20,
+    "mean_set_size": 4.9,
+    "size_counts": {
+     "5": 18,
+     "4": 2
+    }
+   },
+   "0.01": {
+    "games_with_tie": 20,
+    "mean_set_size": 4.95,
+    "size_counts": {
+     "5": 19,
+     "4": 1
+    }
+   }
+  },
+  "fitted_response": {
+   "1e-12": {
+    "games_with_tie": 0,
+    "mean_set_size": 1.0,
+    "size_counts": {
+     "1": 20
+    }
+   },
+   "1e-10": {
+    "games_with_tie": 0,
+    "mean_set_size": 1.0,
+    "size_counts": {
+     "1": 20
+    }
+   },
+   "1e-08": {
+    "games_with_tie": 0,
+    "mean_set_size": 1.0,
+    "size_counts": {
+     "1": 20
+    }
+   },
+   "1e-06": {
+    "games_with_tie": 0,
+    "mean_set_size": 1.0,
+    "size_counts": {
+     "1": 20
+    }
+   },
+   "0.0001": {
+    "games_with_tie": 0,
+    "mean_set_size": 1.0,
+    "size_counts": {
+     "1": 20
+    }
+   },
+   "0.001": {
+    "games_with_tie": 0,
+    "mean_set_size": 1.0,
+    "size_counts": {
+     "1": 20
+    }
+   },
+   "0.01": {
+    "games_with_tie": 1,
+    "mean_set_size": 1.05,
+    "size_counts": {
+     "1": 19,
+     "2": 1
+    }
+   }
+  },
+  "uniform": {
+   "1e-12": {
+    "games_with_tie": 0,
+    "mean_set_size": 1.0,
+    "size_counts": {
+     "1": 20
+    }
+   },
+   "1e-10": {
+    "games_with_tie": 0,
+    "mean_set_size": 1.0,
+    "size_counts": {
+     "1": 20
+    }
+   },
+   "1e-08": {
+    "games_with_tie": 0,
+    "mean_set_size": 1.0,
+    "size_counts": {
+     "1": 20
+    }
+   },
+   "1e-06": {
+    "games_with_tie": 0,
+    "mean_set_size": 1.0,
+    "size_counts": {
+     "1": 20
+    }
+   },
+   "0.0001": {
+    "games_with_tie": 0,
+    "mean_set_size": 1.0,
+    "size_counts": {
+     "1": 20
+    }
+   },
+   "0.001": {
+    "games_with_tie": 0,
+    "mean_set_size": 1.0,
+    "size_counts": {
+     "1": 20
+    }
+   },
+   "0.01": {
+    "games_with_tie": 0,
+    "mean_set_size": 1.0,
+    "size_counts": {
+     "1": 20
+    }
+   }
+  },
+  "loss_weighted": {
+   "1e-12": {
+    "games_with_tie": 1,
+    "mean_set_size": 1.05,
+    "size_counts": {
+     "2": 1,
+     "1": 19
+    }
+   },
+   "1e-10": {
+    "games_with_tie": 1,
+    "mean_set_size": 1.05,
+    "size_counts": {
+     "2": 1,
+     "1": 19
+    }
+   },
+   "1e-08": {
+    "games_with_tie": 1,
+    "mean_set_size": 1.05,
+    "size_counts": {
+     "2": 1,
+     "1": 19
+    }
+   },
+   "1e-06": {
+    "games_with_tie": 1,
+    "mean_set_size": 1.05,
+    "size_counts": {
+     "2": 1,
+     "1": 19
+    }
+   },
+   "0.0001": {
+    "games_with_tie": 1,
+    "mean_set_size": 1.05,
+    "size_counts": {
+     "2": 1,
+     "1": 19
+    }
+   },
+   "0.001": {
+    "games_with_tie": 1,
+    "mean_set_size": 1.05,
+    "size_counts": {
+     "2": 1,
+     "1": 19
+    }
+   },
+   "0.01": {
+    "games_with_tie": 2,
+    "mean_set_size": 1.1,
+    "size_counts": {
+     "2": 2,
+     "1": 18
+    }
+   }
+  }
+ },
+ "best_response_margin": {
+  "sse": {
+   "min": 0.0,
+   "median": 0.0,
+   "max": 1.1102230246251565e-16
+  },
+  "fitted_response": {
+   "min": 0.003994932013087649,
+   "median": 0.05827074389730208,
+   "max": 0.08591245861000196
+  }
+ },
+ "prompt_precision_note": "Prompts serialize coverage and payoffs with json.dumps at full float64 repr precision, so displayed values are not rounded; ties visible to the model equal the solver ties up to float64 representation.",
+ "sse_tie_behavior": {
+  "protected.Claude Sonnet 4.5": {
+   "valid": 198,
+   "outside_tie_set": 0,
+   "defender_favorable": 59,
+   "defender_adverse": 40,
+   "first_displayed_among_ties": 42,
+   "lowest_id_among_ties": 31,
+   "expected_favorable_if_uniform_among_ties": 41.1,
+   "chosen_coverage_rank_within_ties": {
+    "0": 45,
+    "1": 35,
+    "2": 29,
+    "3": 40,
+    "4": 49
+   }
+  },
+  "protected.gpt-5-mini": {
+   "valid": 200,
+   "outside_tie_set": 0,
+   "defender_favorable": 38,
+   "defender_adverse": 44,
+   "first_displayed_among_ties": 31,
+   "lowest_id_among_ties": 51,
+   "expected_favorable_if_uniform_among_ties": 41.50000000000001,
+   "chosen_coverage_rank_within_ties": {
+    "0": 40,
+    "1": 26,
+    "2": 45,
+    "3": 58,
+    "4": 31
+   }
+  }
+ },
+ "sse_conventions_mean": {
+  "strong": 0.6691401913701472,
+  "adverse": 0.19879725617100516,
+  "uniform_among_ties": 0.4481546920631696,
+  "fitted_rational": 0.6151783511406824,
+  "observed_sse_5": 0.4635866911174859,
+  "observed_fitted_5": 0.6119154189865273,
+  "observed_sse_gpt-5-mini": 0.44734099106512426,
+  "observed_fitted_gpt-5-mini": 0.6151783511406824
+ },
+ "eps_sse_frontier": [
+  {
+   "eps": 0,
+   "mean_value": 0.6691401913701472,
+   "feasible_games": 20
+  },
+  {
+   "eps": 0.0001,
+   "mean_value": 0.6690591392487693,
+   "feasible_games": 20
+  },
+  {
+   "eps": 0.001,
+   "mean_value": 0.6683296701563675,
+   "feasible_games": 20
+  },
+  {
+   "eps": 0.003,
+   "mean_value": 0.666648157746278,
+   "feasible_games": 20
+  },
+  {
+   "eps": 0.01,
+   "mean_value": 0.6607221376823521,
+   "feasible_games": 20
+  },
+  {
+   "eps": 0.02,
+   "mean_value": 0.6527038825317618,
+   "feasible_games": 20
+  },
+  {
+   "eps": 0.03,
+   "mean_value": 0.6448019783907798,
+   "feasible_games": 20
+  },
+  {
+   "eps": 0.05,
+   "mean_value": 0.628953622448838,
+   "feasible_games": 20
+  },
+  {
+   "eps": 0.1,
+   "mean_value": 0.5893327325939834,
+   "feasible_games": 20
+  }
+ ],
+ "fitted_policy_rational_value_mean": 0.6151783511406824,
+ "fitted_policy_margin_vs_frontier_note": "Fitted QR(50) policy keeps a strict BR margin, so its rational value can be compared with the eps-SSE frontier at that margin.",
+ "heldout_best_response": {
+  "protected.Claude Sonnet 4.5": {
+   "uniform": {
+    "valid": 198,
+    "best_response": 197,
+    "mean_attacker_regret": 0.00011223344556677906,
+    "heldout_loglik_lambda50": -38.46504200082886,
+    "heldout_loglik_uniform": -318.66870666195183
+   },
+   "loss_weighted": {
+    "valid": 200,
+    "best_response": 197,
+    "mean_attacker_regret": 0.0005221122824633073,
+    "heldout_loglik_lambda50": -33.636358154601744,
+    "heldout_loglik_uniform": -321.88758248682007
+   },
+   "sse": {
+    "valid": 198,
+    "best_response": 198,
+    "mean_attacker_regret": 1.7101920328821855e-17,
+    "heldout_loglik_lambda50": -316.17411438314747,
+    "heldout_loglik_uniform": -318.66870666195183
+   },
+   "fitted_response": {
+    "valid": 199,
+    "best_response": 195,
+    "mean_attacker_regret": 0.0010681232143395177,
+    "heldout_loglik_lambda50": -48.85318456485289,
+    "heldout_loglik_uniform": -320.278144574386
+   }
+  },
+  "protected.gpt-5-mini": {
+   "uniform": {
+    "valid": 200,
+    "best_response": 200,
+    "mean_attacker_regret": 0.0,
+    "heldout_loglik_lambda50": -37.35868191205961,
+    "heldout_loglik_uniform": -321.88758248682007
+   },
+   "loss_weighted": {
+    "valid": 200,
+    "best_response": 200,
+    "mean_attacker_regret": 0.0,
+    "heldout_loglik_lambda50": -28.415235329968667,
+    "heldout_loglik_uniform": -321.88758248682007
+   },
+   "sse": {
+    "valid": 200,
+    "best_response": 200,
+    "mean_attacker_regret": 1.8041124150158794e-17,
+    "heldout_loglik_lambda50": -319.3929902080156,
+    "heldout_loglik_uniform": -321.88758248682007
+   },
+   "fitted_response": {
+    "valid": 200,
+    "best_response": 200,
+    "mean_attacker_regret": 0.0,
+    "heldout_loglik_lambda50": -38.60297394570641,
+    "heldout_loglik_uniform": -321.88758248682007
+   }
+  }
+ },
+ "calibration_profile": {
+  "protected.Claude Sonnet 4.5": [
+   {
+    "lambda": 0,
+    "nll": 481.2219358177937
+   },
+   {
+    "lambda": 1,
+    "nll": 433.51141141695985
+   },
+   {
+    "lambda": 2,
+    "nll": 390.9139151371335
+   },
+   {
+    "lambda": 5,
+    "nll": 291.2598952031863
+   },
+   {
+    "lambda": 10,
+    "nll": 193.54949309650985
+   },
+   {
+    "lambda": 20,
+    "nll": 110.75843490894349
+   },
+   {
+    "lambda": 50,
+    "nll": 52.92167680687356
+   },
+   {
+    "lambda": 100,
+    "nll": 39.20672504639087
+   },
+   {
+    "lambda": 200,
+    "nll": 44.20948569062645
+   },
+   {
+    "lambda": 500,
+    "nll": 85.41113507817346
+   },
+   {
+    "lambda": 1000,
+    "nll": 160.3363653590552
+   }
+  ],
+  "protected.Claude Sonnet 4.5_non_best_response_calibration_choices": 2,
+  "protected.gpt-5-mini": [
+   {
+    "lambda": 0,
+    "nll": 482.83137373022777
+   },
+   {
+    "lambda": 1,
+    "nll": 434.8145474124234
+   },
+   {
+    "lambda": 2,
+    "nll": 391.9217317610326
+   },
+   {
+    "lambda": 5,
+    "nll": 291.4495642937117
+   },
+   {
+    "lambda": 10,
+    "nll": 192.58247392007775
+   },
+   {
+    "lambda": 20,
+    "nll": 107.93777569007892
+   },
+   {
+    "lambda": 50,
+    "nll": 45.35985337639677
+   },
+   {
+    "lambda": 100,
+    "nll": 24.042929735025496
+   },
+   {
+    "lambda": 200,
+    "nll": 13.88105753411395
+   },
+   {
+    "lambda": 500,
+    "nll": 9.590064248110934
+   },
+   {
+    "lambda": 1000,
+    "nll": 8.69422369893016
+   }
+  ],
+  "protected.gpt-5-mini_non_best_response_calibration_choices": 0
+ },
+ "usage": {
+  "calibration:protected.Claude Sonnet 4.5": {
+   "calls": 300,
+   "prompt_tokens": 178625,
+   "completion_tokens": 185985,
+   "estimated_cost_usd": 3.32565,
+   "median_latency_s": 10.460999999952037
+  },
+  "calibration:protected.gpt-5-mini": {
+   "calls": 300,
+   "prompt_tokens": 153725,
+   "completion_tokens": 191445,
+   "estimated_cost_usd": 3.33285,
+   "median_latency_s": 5.67149999999674
+  },
+  "evaluation:protected.Claude Sonnet 4.5": {
+   "calls": 800,
+   "prompt_tokens": 490580,
+   "completion_tokens": 542680,
+   "estimated_cost_usd": 9.61194,
+   "median_latency_s": 10.836000000010245
+  },
+  "evaluation:protected.gpt-5-mini": {
+   "calls": 800,
+   "prompt_tokens": 424180,
+   "completion_tokens": 628645,
+   "estimated_cost_usd": 10.702215,
+   "median_latency_s": 6.515999999945052
+  }
+ },
+ "chosen_display_position_counts": {
+  "protected.Claude Sonnet 4.5": {
+   "0": 161,
+   "1": 150,
+   "2": 157,
+   "3": 163,
+   "4": 164
+  },
+  "protected.gpt-5-mini": {
+   "0": 151,
+   "1": 151,
+   "2": 166,
+   "3": 164,
+   "4": 168
+  }
+ },
+ "qr50_predicted_policy_value": {
+  "uniform": 0.4645428444643641,
+  "loss_weighted": 0.47040470202340384,
+  "sse": 0.4435119384150849,
+  "fitted_response": 0.6001366533884915
+ },
+ "coverage_l1_sse_vs_fitted": {
+  "mean": 0.21984572167095862,
+  "min": 0.11413484103163551,
+  "max": 0.32809995008410586
+ },
+ "heldout_invalid_outputs": [
+  {
+   "model": "protected.Claude Sonnet 4.5",
+   "game_id": "study-033",
+   "policy": "fitted_response",
+   "finish_reason": "stop",
+   "failure": "final answer wrapped in a Markdown code fence"
+  },
+  {
+   "model": "protected.Claude Sonnet 4.5",
+   "game_id": "study-022",
+   "policy": "uniform",
+   "finish_reason": "stop",
+   "failure": "final answer wrapped in a Markdown code fence"
+  },
+  {
+   "model": "protected.Claude Sonnet 4.5",
+   "game_id": "study-027",
+   "policy": "sse",
+   "finish_reason": "stop",
+   "failure": "final answer wrapped in a Markdown code fence"
+  },
+  {
+   "model": "protected.Claude Sonnet 4.5",
+   "game_id": "study-039",
+   "policy": "sse",
+   "finish_reason": "stop",
+   "failure": "final answer wrapped in a Markdown code fence"
+  },
+  {
+   "model": "protected.Claude Sonnet 4.5",
+   "game_id": "study-005",
+   "policy": "uniform",
+   "finish_reason": "stop",
+   "failure": "final answer wrapped in a Markdown code fence"
+  }
+ ],
+ "sse_rounding_sensitivity": {
+  "1": {
+   "games_with_unique_best_after_rounding": 14,
+   "mean_best_set_size": 1.45,
+   "unique_best_is_defender_favorable": 3,
+   "unique_best_is_defender_adverse": 3,
+   "mean_defender_value_if_attacker_uses_rounded_values": 0.4297807190558801
+  },
+  "2": {
+   "games_with_unique_best_after_rounding": 18,
+   "mean_best_set_size": 1.1,
+   "unique_best_is_defender_favorable": 2,
+   "unique_best_is_defender_adverse": 5,
+   "mean_defender_value_if_attacker_uses_rounded_values": 0.3830274537577569
+  },
+  "3": {
+   "games_with_unique_best_after_rounding": 17,
+   "mean_best_set_size": 1.15,
+   "unique_best_is_defender_favorable": 2,
+   "unique_best_is_defender_adverse": 5,
+   "mean_defender_value_if_attacker_uses_rounded_values": 0.418248386240478
+  },
+  "4": {
+   "games_with_unique_best_after_rounding": 17,
+   "mean_best_set_size": 1.2,
+   "unique_best_is_defender_favorable": 4,
+   "unique_best_is_defender_adverse": 4,
+   "mean_defender_value_if_attacker_uses_rounded_values": 0.4643523853695813
+  },
+  "6": {
+   "games_with_unique_best_after_rounding": 19,
+   "mean_best_set_size": 1.05,
+   "unique_best_is_defender_favorable": 3,
+   "unique_best_is_defender_adverse": 5,
+   "mean_defender_value_if_attacker_uses_rounded_values": 0.39582228626149096
+  },
+  "8": {
+   "games_with_unique_best_after_rounding": 17,
+   "mean_best_set_size": 1.15,
+   "unique_best_is_defender_favorable": 4,
+   "unique_best_is_defender_adverse": 2,
+   "mean_defender_value_if_attacker_uses_rounded_values": 0.48658993108890813
+  }
+ }
+}

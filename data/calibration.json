@@ -1,0 +1,642 @@
+[
+  {
+    "game_id": "study-014",
+    "resources": 2,
+    "defender_uncovered": [
+      -7.0,
+      -7.0,
+      -5.0,
+      -7.0,
+      -8.0
+    ],
+    "defender_covered": [
+      1.0,
+      9.0,
+      10.0,
+      9.0,
+      10.0
+    ],
+    "attacker_uncovered": [
+      2.0,
+      10.0,
+      5.0,
+      10.0,
+      3.0
+    ],
+    "attacker_covered": [
+      -4.0,
+      -10.0,
+      -10.0,
+      -3.0,
+      -2.0
+    ]
+  },
+  {
+    "game_id": "study-007",
+    "resources": 2,
+    "defender_uncovered": [
+      -4.0,
+      -6.0,
+      -6.0,
+      -1.0,
+      -9.0
+    ],
+    "defender_covered": [
+      6.0,
+      1.0,
+      8.0,
+      8.0,
+      3.0
+    ],
+    "attacker_uncovered": [
+      8.0,
+      7.0,
+      6.0,
+      9.0,
+      8.0
+    ],
+    "attacker_covered": [
+      -7.0,
+      -5.0,
+      -5.0,
+      -7.0,
+      -5.0
+    ]
+  },
+  {
+    "game_id": "study-006",
+    "resources": 2,
+    "defender_uncovered": [
+      -5.0,
+      -5.0,
+      -5.0,
+      -8.0,
+      -1.0
+    ],
+    "defender_covered": [
+      1.0,
+      8.0,
+      8.0,
+      5.0,
+      3.0
+    ],
+    "attacker_uncovered": [
+      8.0,
+      3.0,
+      9.0,
+      7.0,
+      6.0
+    ],
+    "attacker_covered": [
+      -7.0,
+      -7.0,
+      -4.0,
+      -3.0,
+      -2.0
+    ]
+  },
+  {
+    "game_id": "study-034",
+    "resources": 2,
+    "defender_uncovered": [
+      -6.0,
+      -10.0,
+      -6.0,
+      -6.0,
+      -7.0
+    ],
+    "defender_covered": [
+      2.0,
+      10.0,
+      7.0,
+      9.0,
+      1.0
+    ],
+    "attacker_uncovered": [
+      5.0,
+      5.0,
+      2.0,
+      1.0,
+      2.0
+    ],
+    "attacker_covered": [
+      -4.0,
+      -5.0,
+      -5.0,
+      -2.0,
+      -8.0
+    ]
+  },
+  {
+    "game_id": "study-011",
+    "resources": 2,
+    "defender_uncovered": [
+      -4.0,
+      -4.0,
+      -5.0,
+      -4.0,
+      -2.0
+    ],
+    "defender_covered": [
+      2.0,
+      9.0,
+      7.0,
+      9.0,
+      6.0
+    ],
+    "attacker_uncovered": [
+      3.0,
+      6.0,
+      2.0,
+      9.0,
+      4.0
+    ],
+    "attacker_covered": [
+      -8.0,
+      -1.0,
+      -5.0,
+      -9.0,
+      -9.0
+    ]
+  },
+  {
+    "game_id": "study-004",
+    "resources": 2,
+    "defender_uncovered": [
+      -9.0,
+      -9.0,
+      -1.0,
+      -7.0,
+      -9.0
+    ],
+    "defender_covered": [
+      8.0,
+      8.0,
+      6.0,
+      1.0,
+      6.0
+    ],
+    "attacker_uncovered": [
+      10.0,
+      6.0,
+      4.0,
+      7.0,
+      1.0
+    ],
+    "attacker_covered": [
+      -6.0,
+      -2.0,
+      -4.0,
+      -2.0,
+      -1.0
+    ]
+  },
+  {
+    "game_id": "study-026",
+    "resources": 2,
+    "defender_uncovered": [
+      -5.0,
+      -8.0,
+      -1.0,
+      -4.0,
+      -1.0
+    ],
+    "defender_covered": [
+      7.0,
+      6.0,
+      10.0,
+      7.0,
+      2.0
+    ],
+    "attacker_uncovered": [
+      9.0,
+      7.0,
+      2.0,
+      7.0,
+      2.0
+    ],
+    "attacker_covered": [
+      -6.0,
+      -6.0,
+      -1.0,
+      -8.0,
+      -2.0
+    ]
+  },
+  {
+    "game_id": "study-008",
+    "resources": 2,
+    "defender_uncovered": [
+      -1.0,
+      -8.0,
+      -7.0,
+      -7.0,
+      -10.0
+    ],
+    "defender_covered": [
+      10.0,
+      5.0,
+      2.0,
+      3.0,
+      1.0
+    ],
+    "attacker_uncovered": [
+      6.0,
+      1.0,
+      3.0,
+      1.0,
+      9.0
+    ],
+    "attacker_covered": [
+      -4.0,
+      -9.0,
+      -9.0,
+      -6.0,
+      -9.0
+    ]
+  },
+  {
+    "game_id": "study-028",
+    "resources": 2,
+    "defender_uncovered": [
+      -8.0,
+      -3.0,
+      -2.0,
+      -3.0,
+      -2.0
+    ],
+    "defender_covered": [
+      8.0,
+      9.0,
+      9.0,
+      1.0,
+      7.0
+    ],
+    "attacker_uncovered": [
+      4.0,
+      7.0,
+      3.0,
+      5.0,
+      3.0
+    ],
+    "attacker_covered": [
+      -1.0,
+      -2.0,
+      -5.0,
+      -10.0,
+      -6.0
+    ]
+  },
+  {
+    "game_id": "study-002",
+    "resources": 2,
+    "defender_uncovered": [
+      -5.0,
+      -1.0,
+      -7.0,
+      -6.0,
+      -4.0
+    ],
+    "defender_covered": [
+      8.0,
+      4.0,
+      9.0,
+      8.0,
+      8.0
+    ],
+    "attacker_uncovered": [
+      3.0,
+      10.0,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "attacker_covered": [
+      -6.0,
+      -9.0,
+      -2.0,
+      -2.0,
+      -5.0
+    ]
+  },
+  {
+    "game_id": "study-019",
+    "resources": 2,
+    "defender_uncovered": [
+      -6.0,
+      -3.0,
+      -6.0,
+      -2.0,
+      -2.0
+    ],
+    "defender_covered": [
+      5.0,
+      10.0,
+      10.0,
+      9.0,
+      9.0
+    ],
+    "attacker_uncovered": [
+      4.0,
+      10.0,
+      9.0,
+      3.0,
+      2.0
+    ],
+    "attacker_covered": [
+      -6.0,
+      -6.0,
+      -5.0,
+      -3.0,
+      -1.0
+    ]
+  },
+  {
+    "game_id": "study-021",
+    "resources": 2,
+    "defender_uncovered": [
+      -2.0,
+      -9.0,
+      -7.0,
+      -3.0,
+      -3.0
+    ],
+    "defender_covered": [
+      1.0,
+      7.0,
+      10.0,
+      9.0,
+      6.0
+    ],
+    "attacker_uncovered": [
+      4.0,
+      8.0,
+      8.0,
+      1.0,
+      10.0
+    ],
+    "attacker_covered": [
+      -1.0,
+      -6.0,
+      -3.0,
+      -9.0,
+      -8.0
+    ]
+  },
+  {
+    "game_id": "study-015",
+    "resources": 2,
+    "defender_uncovered": [
+      -8.0,
+      -7.0,
+      -10.0,
+      -3.0,
+      -4.0
+    ],
+    "defender_covered": [
+      3.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+    ],
+    "attacker_uncovered": [
+      4.0,
+      7.0,
+      5.0,
+      3.0,
+      5.0
+    ],
+    "attacker_covered": [
+      -7.0,
+      -10.0,
+      -9.0,
+      -6.0,
+      -10.0
+    ]
+  },
+  {
+    "game_id": "study-036",
+    "resources": 2,
+    "defender_uncovered": [
+      -1.0,
+      -6.0,
+      -3.0,
+      -1.0,
+      -5.0
+    ],
+    "defender_covered": [
+      5.0,
+      10.0,
+      5.0,
+      5.0,
+      3.0
+    ],
+    "attacker_uncovered": [
+      8.0,
+      7.0,
+      1.0,
+      5.0,
+      8.0
+    ],
+    "attacker_covered": [
+      -9.0,
+      -9.0,
+      -9.0,
+      -1.0,
+      -2.0
+    ]
+  },
+  {
+    "game_id": "study-001",
+    "resources": 2,
+    "defender_uncovered": [
+      -10.0,
+      -1.0,
+      -7.0,
+      -2.0,
+      -2.0
+    ],
+    "defender_covered": [
+      1.0,
+      4.0,
+      2.0,
+      6.0,
+      6.0
+    ],
+    "attacker_uncovered": [
+      9.0,
+      5.0,
+      6.0,
+      7.0,
+      6.0
+    ],
+    "attacker_covered": [
+      -9.0,
+      -1.0,
+      -3.0,
+      -9.0,
+      -4.0
+    ]
+  },
+  {
+    "game_id": "study-030",
+    "resources": 2,
+    "defender_uncovered": [
+      -7.0,
+      -4.0,
+      -7.0,
+      -5.0,
+      -6.0
+    ],
+    "defender_covered": [
+      4.0,
+      6.0,
+      3.0,
+      4.0,
+      2.0
+    ],
+    "attacker_uncovered": [
+      2.0,
+      8.0,
+      3.0,
+      8.0,
+      8.0
+    ],
+    "attacker_covered": [
+      -4.0,
+      -4.0,
+      -4.0,
+      -4.0,
+      -6.0
+    ]
+  },
+  {
+    "game_id": "study-025",
+    "resources": 2,
+    "defender_uncovered": [
+      -3.0,
+      -9.0,
+      -3.0,
+      -6.0,
+      -1.0
+    ],
+    "defender_covered": [
+      5.0,
+      10.0,
+      1.0,
+      10.0,
+      8.0
+    ],
+    "attacker_uncovered": [
+      9.0,
+      10.0,
+      8.0,
+      10.0,
+      1.0
+    ],
+    "attacker_covered": [
+      -8.0,
+      -7.0,
+      -6.0,
+      -3.0,
+      -10.0
+    ]
+  },
+  {
+    "game_id": "study-017",
+    "resources": 2,
+    "defender_uncovered": [
+      -1.0,
+      -7.0,
+      -10.0,
+      -1.0,
+      -9.0
+    ],
+    "defender_covered": [
+      2.0,
+      8.0,
+      4.0,
+      5.0,
+      2.0
+    ],
+    "attacker_uncovered": [
+      9.0,
+      5.0,
+      3.0,
+      1.0,
+      7.0
+    ],
+    "attacker_covered": [
+      -2.0,
+      -9.0,
+      -7.0,
+      -5.0,
+      -1.0
+    ]
+  },
+  {
+    "game_id": "study-029",
+    "resources": 2,
+    "defender_uncovered": [
+      -8.0,
+      -6.0,
+      -1.0,
+      -1.0,
+      -4.0
+    ],
+    "defender_covered": [
+      5.0,
+      4.0,
+      9.0,
+      3.0,
+      9.0
+    ],
+    "attacker_uncovered": [
+      6.0,
+      8.0,
+      5.0,
+      5.0,
+      2.0
+    ],
+    "attacker_covered": [
+      -9.0,
+      -5.0,
+      -3.0,
+      -6.0,
+      -10.0
+    ]
+  },
+  {
+    "game_id": "study-024",
+    "resources": 2,
+    "defender_uncovered": [
+      -6.0,
+      -8.0,
+      -2.0,
+      -10.0,
+      -10.0
+    ],
+    "defender_covered": [
+      7.0,
+      3.0,
+      5.0,
+      10.0,
+      10.0
+    ],
+    "attacker_uncovered": [
+      3.0,
+      9.0,
+      8.0,
+      5.0,
+      7.0
+    ],
+    "attacker_covered": [
+      -1.0,
+      -7.0,
+      -7.0,
+      -1.0,
+      -8.0
+    ]
+  }
+]

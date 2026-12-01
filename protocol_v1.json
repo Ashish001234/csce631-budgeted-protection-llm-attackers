@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "recorded_date": "2026-10-30",
+  "status": "Offline protocol recorded before any project LLM calls; model identifiers and API settings must be locked before calibration collection.",
+  "question": "Does fitted-response defense improve held-out expected defender payoff over SSE?",
+  "hypothesis": "For each of two preselected LLM families, the population mean paired normalized payoff gain exceeds 0.05.",
+  "practical_threshold": 0.05,
+  "normalization": "Within each game and separately for each player, subtract the minimum payoff across all targets and covered/uncovered outcomes, then divide by that player's full payoff range. Apply the same transformation to every policy. Show the LLM the normalized payoffs used by the model.",
+  "analysis_unit": "Game; repetitions are nested within games, not independent experimental units.",
+  "primary_analysis": "Per-model paired mean gain over SSE, equally weighting 20 held-out games. Resample entire paired games 10000 times for a percentile 95% confidence interval. Do not pool models or select the better model after testing.",
+  "interpretation": {
+    "meaningful": "95% CI lower bound strictly above +0.05",
+    "harmful": "95% CI upper bound strictly below 0",
+    "small_positive": "95% CI entirely above 0 and entirely below +0.05",
+    "positive_uncertain_magnitude": "95% CI lower bound above 0 but interval includes +0.05",
+    "inconclusive": "Interval includes 0; report whether its upper bound also rules out +0.05. Do not claim equivalence or no effect."
+  },
+  "threshold_justification": "Five percentage points of the full game payoff range is an a priori design threshold, not a literature-established cutoff. It avoids unstable relative percentage gains near a zero SSE payoff.",
+  "game": {"targets": 5, "resources": 2, "family": "General-sum independent target payoffs: covered reward and uncovered loss for defender; uncovered reward and covered penalty for attacker.", "raw_magnitudes": [1, 10], "distribution": "Independent discrete uniform integers, then normalize separately per player."},
+  "splits": {"calibration": 20, "held_out": 20, "seed": 6312026, "development_seed": 9031, "development_games": 30},
+  "baselines": ["uniform", "loss_weighted", "sse", "fitted_response"],
+  "loss_weighted": "Assign each size-two protected subset probability proportional to the product of its targets' raw uncovered defender loss magnitudes; this always protects exactly two targets.",
+  "sse": "Enumerate candidate attacker best responses, solve one HiGHS LP each, choose best defender payoff. Ties favor defender; separately audit adverse tie-breaking. Solver tolerance 1e-8.",
+  "fit": {"model": "softmax(lambda * expected normalized attacker payoff)", "lambda_bounds": [0, 50], "criterion": "Maximum likelihood on valid calibration target choices; invalid outputs retained separately.", "boundary_rule": "Flag a fit at the upper bound as censored. Do not increase the bound using held-out results."},
+  "fitted_defense": "SLSQP with analytic gradient from uniform, loss-weighted, SSE and 12 seeded random feasible starts. Include SSE as a candidate; retain only feasible successful solutions. Approximate optimum, no global optimality guarantee.",
+  "calls": {"calibration": "20 games x 3 coverages (uniform, loss-weighted, seeded random) x 5 independent calls x 2 models = 600", "test": "20 games x 4 policies x 10 independent calls x 2 models = 1600", "pilot": "Separate development games; additional to the 2200 core calls."},
+  "invalids": "Parse only a JSON object with one integer target_id in 0..4. No semantic repair or selective retries. For each invalid call bound defender payoff by the minimum and maximum expected payoff over the five targets under that policy. For fitted-minus-SSE use fitted lower minus SSE upper and fitted upper minus SSE lower. Report valid-only estimates separately. API transport errors are separately logged; only transport retries are allowed.",
+  "claim_rule": "Require the conservative invalid-response lower-bound analysis to support any claimed meaningful benefit. Report optimistic and pessimistic analyses, model-specific outcomes, and all failures.",
+  "controls": "Fresh contexts, no calibration history in prompts, randomized displayed target order, canonical target IDs, fixed model configurations and decoding settings. Freeze model IDs, prompts and policy files before held-out queries.",
+  "budget": "Verify gateway prices/settings during pilot; cap daily project spend at the smaller of $5 and the remaining shared course quota. No automated paid collection implemented yet.",
+  "fallback": "If budget/access is limited, reduce repeats uniformly before test collection and document a protocol amendment. A one-model study is explicitly reduced scope. Never tune on held-out results; use development/calibration games for debugging.",
+  "deadlines": {"progress_report": "2026-11-06 23:59 CST", "presentation": "2026-11-30 23:59 CST", "final_report": "2026-12-03 23:59 CST"}
+}

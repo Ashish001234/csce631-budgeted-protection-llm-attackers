@@ -1,0 +1,29 @@
+test_bad_usage_keeps_reservation (test_collection_client.CollectionTests.test_bad_usage_keeps_reservation) ... ok
+test_budget_reserves_and_resumes (test_collection_client.CollectionTests.test_budget_reserves_and_resumes) ... ok
+test_corrupt_log_fails_closed (test_collection_client.CollectionTests.test_corrupt_log_fails_closed) ... ok
+test_crash_marker_never_reissued (test_collection_client.CollectionTests.test_crash_marker_never_reissued) ... ok
+test_manifest_deterministic_and_development_only (test_collection_client.CollectionTests.test_manifest_deterministic_and_development_only) ... ok
+test_only_complete_leading_think_envelope_is_separated (test_collection_client.CollectionTests.test_only_complete_leading_think_envelope_is_separated) ... ok
+test_stream_content_not_reasoning (test_collection_client.CollectionTests.test_stream_content_not_reasoning) ... ok
+test_study_collection_not_enabled (test_collection_client.CollectionTests.test_study_collection_not_enabled) ... ok
+test_baselines_feasible_and_qr_not_worse_than_sse (test_security_game.SecurityGameTests.test_baselines_feasible_and_qr_not_worse_than_sse) ... ok
+test_bootstrap_and_null_harm_rules (test_security_game.SecurityGameTests.test_bootstrap_and_null_harm_rules) ... ok
+test_fit_boundary_detection (test_security_game.SecurityGameTests.test_fit_boundary_detection) ... ok
+test_fit_rejects_no_valid_data (test_security_game.SecurityGameTests.test_fit_rejects_no_valid_data) ... ok
+test_general_sum_sse_against_independent_grid (test_security_game.SecurityGameTests.test_general_sum_sse_against_independent_grid) ... ok
+test_gradient_on_feasible_directions (test_security_game.SecurityGameTests.test_gradient_on_feasible_directions) ... ok
+test_invalid_coverage_rejected (test_security_game.SecurityGameTests.test_invalid_coverage_rejected) ... ok
+test_invalid_response_bounds (test_security_game.SecurityGameTests.test_invalid_response_bounds) ... ok
+test_lambda_zero_defense_matches_linear_oracle (test_security_game.SecurityGameTests.test_lambda_zero_defense_matches_linear_oracle) ... ok
+test_mixture_and_simulator (test_security_game.SecurityGameTests.test_mixture_and_simulator) ... ok
+test_parameter_recovery_exact_probabilities (test_security_game.SecurityGameTests.test_parameter_recovery_exact_probabilities) ... ok
+test_qr_zero_and_large_lambda (test_security_game.SecurityGameTests.test_qr_zero_and_large_lambda) ... ok
+test_strict_parser (test_security_game.SecurityGameTests.test_strict_parser) ... ok
+test_symmetric_analytic_sse (test_security_game.SecurityGameTests.test_symmetric_analytic_sse) ... ok
+test_tie_rules_are_distinct (test_security_game.SecurityGameTests.test_tie_rules_are_distinct) ... ok
+test_two_target_hand_solution (test_security_game.SecurityGameTests.test_two_target_hand_solution) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 3.225s
+
+OK

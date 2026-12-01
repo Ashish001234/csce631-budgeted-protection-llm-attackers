@@ -1,0 +1,40 @@
+{
+  "snapshot": {
+    "created_at": "2026-10-30T23:49:09.496733+00:00",
+    "response_models_sha256": "8b8619a9f23402a6993db2e8affb181b2acfaeec03eefbf364ceef75c25bb5e4",
+    "manifest_sha256": "12eaa480485558b761d8e9bc1fd4a1b13090f20ec332250baa4f1bac43f22fc4",
+    "events_sha256": "adef7bd1c3481cfcdc70d1d0716ccc7e1e62accece6e970fe9a985e6cba53ab7",
+    "settings_lock_sha256": "207da650a7b5d79c3e440180d63c0912e33db7f837d4d9b43d7a6fec8356611d",
+    "fit_implementation_sha256": "c95ebc3e0802d2820162d6c0225bf16933e81f18b3df8f1a3effe51abe16584a",
+    "models": {
+      "protected.Claude Sonnet 4.5": {
+        "lambda": 50.0,
+        "negative_log_likelihood": 52.92167680687365,
+        "upper_boundary": true,
+        "valid_choices": 299.0,
+        "completed": 300,
+        "invalid": 1,
+        "observed_cells": 60,
+        "planned_cells": 60,
+        "status": "complete_calibration_fit",
+        "uniform_negative_log_likelihood": 481.221935817796,
+        "interpretation": "Upper-bound fit is censored at 50; do not extend bound using held-out results."
+      },
+      "protected.gpt-5-mini": {
+        "lambda": 50.0,
+        "negative_log_likelihood": 45.35985337639687,
+        "upper_boundary": true,
+        "valid_choices": 300.0,
+        "completed": 300,
+        "invalid": 0,
+        "observed_cells": 60,
+        "planned_cells": 60,
+        "status": "complete_calibration_fit",
+        "uniform_negative_log_likelihood": 482.8313737302301,
+        "interpretation": "Upper-bound fit is censored at 50; do not extend bound using held-out results."
+      }
+    },
+    "scope": "Final calibration response models only. Defender policy files and held-out evaluation are not yet produced."
+  },
+  "sha256": "27fb37be020dca2b9cccf8e425fa94c408a9eeec36620bf4c657d1f58c1c0b3b"
+}
